@@ -76,3 +76,9 @@ re-run skips finished items, so a failure part-way loses nothing and nothing is 
 message may start with "fix", "wip" or "update".
 
 **D5 Tests never use the network.** An autouse fixture makes any socket connection raise.
+
+**E3 Email privacy check (8 Dec 2026).** GitHub's temporary pull-request merge commit for
+PR #1 was authored with the owner's personal address, showing that the account's email
+privacy setting was off. CI's commit check now inspects a pull request's real commits, and
+the owner turned the setting on before the first merge. The real merge commit on `main` is
+checked by CI on push.
