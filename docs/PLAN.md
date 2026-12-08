@@ -1,4 +1,4 @@
-# Phase 0 plan (for owner approval)
+# Phase 0 plan (approved by the owner, 8 Dec 2026)
 
 Planning file: deleted before publication (Phase 8). Evidence and sources are in
 `docs/DECISIONS.md`.

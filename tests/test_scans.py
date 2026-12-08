@@ -29,10 +29,11 @@ def test_windows_user_path_flagged():
     assert not personal.scan_text("see users/guide.md", [])
 
 
-def test_owner_patterns_whole_word_case_insensitive_and_not_echoed():
-    hits = personal.scan_text("Worked at ACMECORP last year", ["AcmeCorp"])
+def test_owner_patterns_whole_word_case_sensitive_and_not_echoed():
+    hits = personal.scan_text("Worked at Acmecorp last year", ["Acmecorp"])
     assert hits == ["owner-supplied pattern"]
-    assert not personal.scan_text("acmecorporate", ["AcmeCorp"])
+    assert not personal.scan_text("acmecorporate", ["Acmecorp"])
+    assert not personal.scan_text("the acmecorp spelling in ordinary prose", ["Acmecorp"])
 
 
 def test_require_patterns_fails_without_secret(monkeypatch):

@@ -70,6 +70,8 @@ re-run skips finished items, so a failure part-way loses nothing and nothing is 
 - **Other owner details:** the employer's name and anything else are read from the encrypted
   repository secret `PERSONAL_PATTERNS`, so the patterns never appear in the repo. CI fails if
   the secret is missing.
+- **Matching:** owner patterns are matched as whole words and case-sensitively, so a company
+  name that is also an ordinary English word does not fail on normal prose.
 - **Output:** hits are reported without echoing the pattern.
 
 **D4 Commit check.** Every commit's author and committer must be a no-reply address, and no
@@ -82,3 +84,19 @@ PR #1 was authored with the owner's personal address, showing that the account's
 privacy setting was off. CI's commit check now inspects a pull request's real commits, and
 the owner turned the setting on before the first merge. The real merge commit on `main` is
 checked by CI on push.
+
+## Owner decisions (8 Dec 2026)
+
+**O1 Plan approved** as written in `docs/PLAN.md`: a two-source target schema, sets of targets
+per field, a confidence threshold frozen on development feeds, development feeds split 5 / 3,
+and no new runs.
+
+**O2 Model: Opus 5.5 through the Message Batches API** (50% off), with prompt caching of the
+schema. Estimated total £5–8 against the £15 cap. Rejected: standard Opus calls (£10–15, too
+close to the cap); Sonnet 5.5 (cheaper, but a weaker model for the headline result).
+
+**O3 Marking method: the one-file offline page**, published to the owner as a private link so
+it works on a phone. Rejected: a fixed chat template, which is error-prone over 120 fields and
+cannot hide the model's verdict.
+
+**O4 Credit.** Owner confirmed the Anthropic account holds more than £15 of credit.

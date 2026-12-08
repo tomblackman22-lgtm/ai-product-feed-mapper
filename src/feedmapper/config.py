@@ -18,6 +18,7 @@ class ConfigError(Exception):
 class Settings:
     model: str
     effort: str
+    use_batch: bool
     pricing: dict[str, dict[str, float]]
     gbp_per_usd: float
     cap_gbp: float
@@ -43,6 +44,7 @@ def load_settings(path: Path | None = None, root: Path = ROOT) -> Settings:
         s = Settings(
             model=str(d["model"]["name"]),
             effort=str(d["model"]["effort"]),
+            use_batch=bool(d["model"]["use_batch"]),
             pricing={
                 k: {"input": float(v["input"]), "output": float(v["output"])}
                 for k, v in d["pricing_usd_per_mtok"].items()

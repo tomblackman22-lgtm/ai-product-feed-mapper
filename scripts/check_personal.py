@@ -4,7 +4,8 @@ Checks:
 1. Any email address not on the allow-list (catches a personal address without naming it here).
 2. Windows user-profile paths.
 3. Owner-supplied literal patterns (e.g. an employer's name) from the PERSONAL_PATTERNS
-   environment variable, one per line. In CI this comes from an encrypted repository secret,
+   environment variable, one per line, matched as whole words and case-sensitively, so a
+   company name that is also an ordinary word only matches in the owner's exact spelling. In CI this comes from an encrypted repository secret,
    so the patterns themselves never appear in the repo.
 
 Usage: python scripts/check_personal.py [--require-patterns] [paths...]
@@ -40,7 +41,7 @@ def scan_text(text: str, patterns: list[str]) -> list[str]:
     if WIN_PATH.search(text):
         hits.append("Windows user path")
     for p in patterns:
-        if re.search(r"(?<![A-Za-z0-9])" + re.escape(p) + r"(?![A-Za-z0-9])", text, re.I):
+        if re.search(r"(?<![A-Za-z0-9])" + re.escape(p) + r"(?![A-Za-z0-9])", text):
             hits.append("owner-supplied pattern")  # never echo the pattern itself
     return hits
 
