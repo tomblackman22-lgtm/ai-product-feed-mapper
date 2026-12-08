@@ -5,8 +5,8 @@ Checks:
 2. Windows user-profile paths.
 3. Owner-supplied literal patterns (e.g. an employer's name) from the PERSONAL_PATTERNS
    environment variable, one per line, matched as whole words and case-sensitively, so a
-   company name that is also an ordinary word only matches in the owner's exact spelling. In CI this comes from an encrypted repository secret,
-   so the patterns themselves never appear in the repo.
+   company name that is also an ordinary word only matches in the owner's exact spelling.
+   In CI the patterns come from an encrypted repository secret, so they never appear in the repo.
 
 Usage: python scripts/check_personal.py [--require-patterns] [paths...]
 """
