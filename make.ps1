@@ -1,0 +1,18 @@
+# PowerShell equivalent of the Makefile. Usage: ./make.ps1 <target>
+param([Parameter(Position = 0)][string]$Target = "check")
+$ErrorActionPreference = "Stop"
+
+function Invoke-Step([string[]]$Cmd) {
+    & uv run -q @Cmd
+    if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+}
+
+switch ($Target) {
+    "lint"      { Invoke-Step @("ruff", "check", "."); Invoke-Step @("ruff", "format", "--check", ".") }
+    "test"      { Invoke-Step @("pytest", "-q") }
+    "personal"  { Invoke-Step @("python", "scripts/check_personal.py") }
+    "commits"   { Invoke-Step @("python", "scripts/check_commits.py") }
+    "preflight" { Invoke-Step @("feedmapper", "preflight") }
+    "check"     { foreach ($t in "lint", "test", "personal", "commits") { & $PSCommandPath $t; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE } } }
+    default     { Write-Error "Unknown target '$Target'. Use: check, lint, test, personal, commits, preflight"; exit 2 }
+}
