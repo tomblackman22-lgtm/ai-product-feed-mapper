@@ -1,0 +1,7 @@
+# Force LF line endings for all text, including CSV, on every platform.
+* text=auto eol=lf
+*.csv text eol=lf
+*.ps1 text eol=lf
+*.png binary
+*.jpg binary
+*.gz binary
