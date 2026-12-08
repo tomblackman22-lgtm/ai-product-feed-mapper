@@ -1,0 +1,22 @@
+# Mapper and cost settings. Every paid run reads the model from here.
+model:
+  name: claude-opus-5-5        # checked 2026-12-08 against Anthropic's current model list
+  effort: medium               # Opus 5.5 default; thinking cannot be disabled on this model
+
+# USD per million tokens, Anthropic first-party rates (checked 2026-12-08).
+# Re-check before each paid phase; the ledger records the rate used for every call.
+pricing_usd_per_mtok:
+  claude-opus-5-5:   {input: 4.00, output: 20.00}
+  claude-sonnet-5-5: {input: 2.00, output: 10.00}
+  claude-haiku-5-5:  {input: 0.10, output: 0.50}
+
+# ASSUMPTION: conversion rate for the cost log. Deliberately rounded up so the cap is conservative.
+gbp_per_usd: 0.80
+
+budget:
+  cap_gbp: 15.00               # stop and ask before total spend passes this
+
+paths:
+  ledger: results/costs.jsonl
+  costs_doc: docs/COSTS.md
+  runs: results/runs
