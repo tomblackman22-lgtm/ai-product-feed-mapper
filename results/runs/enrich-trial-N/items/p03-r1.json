@@ -1,0 +1,83 @@
+{
+ "answer": {
+  "fields": {
+   "actuation-mechanism": {
+    "confidence": 0.6,
+    "source": null,
+    "value": "Mechanical cable"
+   },
+   "bicycle-brake-type": {
+    "confidence": 0.7,
+    "source": null,
+    "value": "V-brake"
+   },
+   "brake-lever-pull-type": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "color": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "countryOfOrigin": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "gtin": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "hydraulic-fluid-type": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "intended-handlebar-style": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "manufacturer": {
+    "confidence": 0.7,
+    "source": null,
+    "value": "Morrack"
+   },
+   "mpn": {
+    "confidence": 0.6,
+    "source": null,
+    "value": "MOR-5863J"
+   },
+   "reach-adjustment-type": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "weight": {
+    "confidence": 0.5,
+    "source": null,
+    "value": "167 g"
+   }
+  },
+  "record": "p03"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2817,
+    "input_tokens": 4,
+    "output_tokens": 1192
+   }
+  }
+ ],
+ "record": "p03",
+ "status": "submitted",
+ "tool_calls": [],
+ "variant": "N"
+}

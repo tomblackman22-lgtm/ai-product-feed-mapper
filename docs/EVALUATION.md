@@ -348,5 +348,5 @@ Development results for the frozen mapper, against the hypotheses:
   report those results as the headline, with these as the development figures.
 
 <!-- auto:spend -->
-Spend so far: £2.18 of the £15 cap, over 9 logged steps.
+Spend so far: £2.20 of the £15 cap, over 27 logged steps.
 <!-- /auto:spend -->

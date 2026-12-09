@@ -1,0 +1,119 @@
+{
+ "answer": {
+  "fields": {
+   "chainring-shape": {
+    "confidence": 0.97,
+    "source": "p05-m",
+    "value": "Oval"
+   },
+   "color": {
+    "confidence": 0.9,
+    "source": "p05-m",
+    "value": "Red"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.9,
+    "source": "p05-m",
+    "value": "Hybrid"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.93,
+    "source": "p05-m",
+    "value": "Germany"
+   },
+   "drivetrain-speed-compatibility": {
+    "confidence": 0.55,
+    "source": "p05-m",
+    "value": "Single-speed"
+   },
+   "gtin": {
+    "confidence": 0.95,
+    "source": "p05-m",
+    "value": "2627028779015"
+   },
+   "manufacturer": {
+    "confidence": 0.98,
+    "source": "p05-m",
+    "value": "Tarnwick"
+   },
+   "mpn": {
+    "confidence": 0.97,
+    "source": "p05-m",
+    "value": "TAR-8552K"
+   },
+   "weight": {
+    "confidence": 0.9,
+    "source": "p05-m",
+    "value": "56 g"
+   }
+  },
+  "record": "p05"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2527,
+    "input_tokens": 4,
+    "output_tokens": 142
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 2527,
+    "cache_write_tokens": 1725,
+    "input_tokens": 2,
+    "output_tokens": 146
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 4252,
+    "cache_write_tokens": 906,
+    "input_tokens": 2,
+    "output_tokens": 838
+   }
+  }
+ ],
+ "record": "p05",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Tarnwick Halo Sport Chainring 42T TAR-8552K"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Tarnwick Halo Sport chainring 42T specifications"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p05-m"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p05-r2"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p05-r1"
+   },
+   "name": "fetch"
+  }
+ ],
+ "variant": "R"
+}

@@ -1,0 +1,68 @@
+{
+ "answer": {
+  "fields": {
+   "chainring-shape": {
+    "confidence": 0.5,
+    "source": null,
+    "value": "Oval"
+   },
+   "color": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "compatible-bike-type": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "countryOfOrigin": {
+    "confidence": 0.4,
+    "source": null,
+    "value": "Germany"
+   },
+   "drivetrain-speed-compatibility": {
+    "confidence": 0.5,
+    "source": null,
+    "value": "10-speed"
+   },
+   "gtin": {
+    "confidence": 0.55,
+    "source": null,
+    "value": "2627028779015"
+   },
+   "manufacturer": {
+    "confidence": 0.8,
+    "source": null,
+    "value": "Tarnwick"
+   },
+   "mpn": {
+    "confidence": 0.5,
+    "source": null,
+    "value": "TAR-8552K"
+   },
+   "weight": {
+    "confidence": 0.4,
+    "source": null,
+    "value": "56 g"
+   }
+  },
+  "record": "p05"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2278,
+    "input_tokens": 4,
+    "output_tokens": 1273
+   }
+  }
+ ],
+ "record": "p05",
+ "status": "submitted",
+ "tool_calls": [],
+ "variant": "N"
+}
