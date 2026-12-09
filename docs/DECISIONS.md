@@ -43,6 +43,8 @@ search restricted to schema.org.
 - **How it reaches the process:** the SDK reads `ANTHROPIC_API_KEY` from the process environment.
 - **This cloud environment:** it is an environment variable on the owner's environment, loaded
   when a session starts, so a session started before the key was added cannot see it.
+- **Correction, Windows (9 Dec 2026):** the desktop session's missing key was not a timing
+  problem. See E4.
 - **Windows:** sign in with `ant auth login`, which the SDK picks up, or set a user environment
   variable `ANTHROPIC_API_KEY`.
 - **Safety:** the key is never read, printed or committed by project code. Network secrets
@@ -100,3 +102,23 @@ it works on a phone. Rejected: a fixed chat template, which is error-prone over 
 cannot hide the model's verdict.
 
 **O4 Credit.** Owner confirmed the Anthropic account holds more than £15 of credit.
+
+## Environment findings (9 Dec 2026)
+
+**E4 The Claude desktop app strips `ANTHROPIC_API_KEY`.** The key is set as a Windows user
+environment variable, yet shells started by the Claude desktop app do not have it. The earlier
+explanation in E1, that the session started before the key was added, was wrong. The owner ran
+`.\make.ps1 preflight` in an ordinary PowerShell window instead:
+`preflight: OK model=claude-opus-5-5 stop=end_turn reply='ready' cost=£0.0001`.
+- **Consequence:** every paid step runs from the owner's own terminal, not from a Claude
+  session. Claude prepares the command and the owner runs it and pastes the summary line.
+- **Not done:** switching to a project-specific key variable, which would let Claude sessions run
+  paid steps. Paid steps stay owner-run, so each spend gets a human look.
+
+**E5 Text files are written as UTF-8 with LF on every platform.** The first Windows preflight
+wrote `docs/COSTS.md` in cp1252 with CRLF, because Python's file calls used the platform
+default. Every `£` became an invalid byte, and `ruff format` then refused to read the file. All
+reads and writes in `src/` now name `encoding="utf-8"`, and writes use `newline="
+"`. Two tests
+guard this: one checks the bytes of a generated `COSTS.md`, and one fails on any `read_text`,
+`write_text` or `open` call in `src/` without `encoding=`.
