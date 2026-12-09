@@ -1,0 +1,160 @@
+{
+ "answer": {
+  "fields": {
+   "color": {
+    "confidence": 0.2,
+    "source": null,
+    "value": null
+   },
+   "compatible-bike-type": {
+    "confidence": 0.6,
+    "source": "p32-r1",
+    "value": "Hybrid"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.5,
+    "source": "p32-r2",
+    "value": "United Kingdom"
+   },
+   "cycling-style": {
+    "confidence": 0.7,
+    "source": "p32-r2",
+    "value": "Triathlon"
+   },
+   "gtin": {
+    "confidence": 0.8,
+    "source": "p32-r1",
+    "value": "2672358787612"
+   },
+   "manufacturer": {
+    "confidence": 0.6,
+    "source": null,
+    "value": "Skerrow"
+   },
+   "mpn": {
+    "confidence": 0.9,
+    "source": "p32-r1",
+    "value": "SKE-5998E"
+   },
+   "saddle-design": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "saddle-material": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "saddle-mounting-type": {
+    "confidence": 0.8,
+    "source": "p32-r1",
+    "value": "Other"
+   },
+   "saddle-padding-material": {
+    "confidence": 0.8,
+    "source": "p32-r1",
+    "value": "Gel"
+   },
+   "saddle-rail-material": {
+    "confidence": 0.2,
+    "source": null,
+    "value": null
+   },
+   "target-gender": {
+    "confidence": 0.5,
+    "source": "p32-r2",
+    "value": "Male"
+   },
+   "weight": {
+    "confidence": 0.3,
+    "source": null,
+    "value": "319 g"
+   }
+  },
+  "record": "p32"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3539,
+    "input_tokens": 4,
+    "output_tokens": 126
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 3539,
+    "cache_write_tokens": 1692,
+    "input_tokens": 2,
+    "output_tokens": 182
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 5231,
+    "cache_write_tokens": 656,
+    "input_tokens": 2,
+    "output_tokens": 162
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 5887,
+    "cache_write_tokens": 1326,
+    "input_tokens": 2,
+    "output_tokens": 1812
+   }
+  }
+ ],
+ "record": "p32",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Skerrow Cradle Comp Saddle SKE-5998E"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Skerrow Cradle Comp saddle specifications"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p32-r1"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p32-r2"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "query": "skerrow.example Cradle Comp SKE-5998E manufacturer"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p32-dm"
+   },
+   "name": "fetch"
+  }
+ ],
+ "variant": "K"
+}

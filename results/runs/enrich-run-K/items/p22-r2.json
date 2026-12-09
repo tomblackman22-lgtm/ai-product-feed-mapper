@@ -1,0 +1,113 @@
+{
+ "answer": {
+  "fields": {
+   "battery-size": {
+    "confidence": 0.85,
+    "source": "p22-m",
+    "value": "AAA"
+   },
+   "battery-type": {
+    "confidence": 0.95,
+    "source": "p22-m",
+    "value": "Contained-undetachable"
+   },
+   "color": {
+    "confidence": 0.6,
+    "source": "p22-m",
+    "value": "Black"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.9,
+    "source": "p22-m",
+    "value": "Downhill"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.7,
+    "source": "p22-m",
+    "value": "Portugal"
+   },
+   "gtin": {
+    "confidence": 0.9,
+    "source": "p22-m",
+    "value": "2419092502084"
+   },
+   "manufacturer": {
+    "confidence": 0.95,
+    "source": "p22-m",
+    "value": "Halvard"
+   },
+   "mpn": {
+    "confidence": 0.95,
+    "source": "p22-m",
+    "value": "HAL-3806G"
+   },
+   "weight": {
+    "confidence": 0.9,
+    "source": "p22-m",
+    "value": "120 g"
+   }
+  },
+  "record": "p22"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 3265,
+    "cache_write_tokens": 0,
+    "input_tokens": 4,
+    "output_tokens": 132
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 4829,
+    "cache_write_tokens": 0,
+    "input_tokens": 2,
+    "output_tokens": 98
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 5428,
+    "cache_write_tokens": 0,
+    "input_tokens": 2,
+    "output_tokens": 667
+   }
+  }
+ ],
+ "record": "p22",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Halvard Lantern Pro Light HAL-3806G"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Halvard Lantern Pro Light specifications"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p22-m"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p22-r1"
+   },
+   "name": "fetch"
+  }
+ ],
+ "variant": "K"
+}

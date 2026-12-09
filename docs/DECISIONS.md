@@ -323,3 +323,8 @@ instead of deleting it. That is the only change (rule E3; a test checks the prom
 that paragraph). K gets the same trial and full runs as R, and is reported next to R, not in place of
 it. Expected side effect: kept values carry no source, so K's citation rate counts them as uncited
 and will drop. That reflects the choice, not a fault.
+
+**D31 Carry variant K forward (9 Dec 2026).** K cut harm by about two thirds against R, with fill,
+correction and look-alike results unchanged, so later phases use K. E2 is still not met: a few
+correct values are still blanked, and the sample is too small to prove a rate that low. Both are
+reported as measured in docs/EVALUATION.md, section 8.

@@ -1,0 +1,125 @@
+{
+ "answer": {
+  "fields": {
+   "battery-size": {
+    "confidence": 0.92,
+    "source": "p33-m",
+    "value": "AA"
+   },
+   "battery-type": {
+    "confidence": 0.9,
+    "source": "p33-m",
+    "value": "Contained-undetachable"
+   },
+   "color": {
+    "confidence": 0.6,
+    "source": "p33-m",
+    "value": "Black"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.93,
+    "source": "p33-m",
+    "value": "Downhill"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.92,
+    "source": "p33-m",
+    "value": "China"
+   },
+   "gtin": {
+    "confidence": 0.95,
+    "source": "p33-m",
+    "value": "2502096178680"
+   },
+   "manufacturer": {
+    "confidence": 0.95,
+    "source": "p33-m",
+    "value": "Veloran Ltd"
+   },
+   "mpn": {
+    "confidence": 0.95,
+    "source": "p33-m",
+    "value": "VEL-4111K"
+   },
+   "weight": {
+    "confidence": 0.85,
+    "source": "p33-m",
+    "value": "206 g"
+   }
+  },
+  "record": "p33"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 3190,
+    "cache_write_tokens": 0,
+    "input_tokens": 4,
+    "output_tokens": 134
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 4676,
+    "cache_write_tokens": 0,
+    "input_tokens": 2,
+    "output_tokens": 216
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 4676,
+    "cache_write_tokens": 1043,
+    "input_tokens": 2,
+    "output_tokens": 581
+   }
+  }
+ ],
+ "record": "p33",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Veloran Glow S Light VEL-4111K"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Veloran Glow S bike light specifications weight battery"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p33-m"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p33-r3"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p33-r2"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p33-r1"
+   },
+   "name": "fetch"
+  }
+ ],
+ "variant": "K"
+}

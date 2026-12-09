@@ -1,0 +1,134 @@
+{
+ "answer": {
+  "fields": {
+   "bicycle-pedal-type": {
+    "confidence": 0.9,
+    "source": "p29-m",
+    "value": "Clipless with platform"
+   },
+   "color": {
+    "confidence": 0.95,
+    "source": "p29-m",
+    "value": "Blue"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.95,
+    "source": "p29-m",
+    "value": "Mountain"
+   },
+   "compatible-cleat-system": {
+    "confidence": 0.85,
+    "source": "p29-m",
+    "value": "Flat / no cleat"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.95,
+    "source": "p29-m",
+    "value": "China"
+   },
+   "gtin": {
+    "confidence": 0.93,
+    "source": "p29-m",
+    "value": "2444153864306"
+   },
+   "manufacturer": {
+    "confidence": 0.95,
+    "source": "p29-m",
+    "value": "Quenby Cycle Works"
+   },
+   "material": {
+    "confidence": 0.85,
+    "source": "p29-m",
+    "value": "Nylon"
+   },
+   "mpn": {
+    "confidence": 0.95,
+    "source": "p29-m",
+    "value": "QUE-9865J"
+   },
+   "pedal-spindle-material": {
+    "confidence": 0.85,
+    "source": "p29-m",
+    "value": "Titanium"
+   },
+   "pedal-spindle-thread-size": {
+    "confidence": 0.9,
+    "source": "p29-m",
+    "value": "M14"
+   },
+   "weight": {
+    "confidence": 0.95,
+    "source": "p29-m",
+    "value": "407 g"
+   }
+  },
+  "record": "p29"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 3924,
+    "cache_write_tokens": 0,
+    "input_tokens": 4,
+    "output_tokens": 118
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 5556,
+    "cache_write_tokens": 0,
+    "input_tokens": 2,
+    "output_tokens": 146
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 6536,
+    "cache_write_tokens": 0,
+    "input_tokens": 2,
+    "output_tokens": 876
+   }
+  }
+ ],
+ "record": "p29",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Quenby Clipper Sport pedals"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Quenby Clipper pedal specifications weight spindle"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p29-m"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p29-r1"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p29-r2"
+   },
+   "name": "fetch"
+  }
+ ],
+ "variant": "K"
+}

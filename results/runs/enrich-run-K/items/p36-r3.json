@@ -1,0 +1,128 @@
+{
+ "answer": {
+  "fields": {
+   "actuation-mechanism": {
+    "confidence": 0.95,
+    "source": "p36-m",
+    "value": "Hydraulic"
+   },
+   "bicycle-brake-type": {
+    "confidence": 0.6,
+    "source": "p36-m",
+    "value": "Rim"
+   },
+   "brake-lever-pull-type": {
+    "confidence": 0.9,
+    "source": "p36-m",
+    "value": "Long pull"
+   },
+   "color": {
+    "confidence": 0.93,
+    "source": "p36-m",
+    "value": "Silver"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.85,
+    "source": "p36-m",
+    "value": "Germany"
+   },
+   "gtin": {
+    "confidence": 0.96,
+    "source": "p36-m",
+    "value": "2650040520259"
+   },
+   "hydraulic-fluid-type": {
+    "confidence": 0.96,
+    "source": "p36-m",
+    "value": "DOT 4"
+   },
+   "intended-handlebar-style": {
+    "confidence": 0.9,
+    "source": "p36-m",
+    "value": "Flat bar"
+   },
+   "manufacturer": {
+    "confidence": 0.97,
+    "source": "p36-m",
+    "value": "Skerrow"
+   },
+   "mpn": {
+    "confidence": 0.97,
+    "source": "p36-m",
+    "value": "SKE-2394D"
+   },
+   "reach-adjustment-type": {
+    "confidence": 0.9,
+    "source": "p36-m",
+    "value": "Not adjustable"
+   },
+   "weight": {
+    "confidence": 0.93,
+    "source": "p36-m",
+    "value": "123 g"
+   }
+  },
+  "record": "p36"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 3202,
+    "cache_write_tokens": 0,
+    "input_tokens": 4,
+    "output_tokens": 149
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 3202,
+    "cache_write_tokens": 1731,
+    "input_tokens": 2,
+    "output_tokens": 98
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 4933,
+    "cache_write_tokens": 697,
+    "input_tokens": 2,
+    "output_tokens": 869
+   }
+  }
+ ],
+ "record": "p36",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Skerrow Trigger Comp Brake Lever SKE-2394D"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Skerrow Trigger Comp hydraulic brake lever dual pull"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p36-m"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p36-r1"
+   },
+   "name": "fetch"
+  }
+ ],
+ "variant": "K"
+}

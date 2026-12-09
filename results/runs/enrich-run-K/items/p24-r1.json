@@ -1,0 +1,135 @@
+{
+ "answer": {
+  "fields": {
+   "bicycle-brake-type": {
+    "confidence": 0.95,
+    "source": "p24-m",
+    "value": "Disc"
+   },
+   "color": {
+    "confidence": 0.9,
+    "source": "p24-m",
+    "value": "Black"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.95,
+    "source": "p24-m",
+    "value": "Downhill"
+   },
+   "compatible-brake-pad": {
+    "confidence": 0.9,
+    "source": "p24-m",
+    "value": "All pad compounds"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.95,
+    "source": "p24-m",
+    "value": "Taiwan"
+   },
+   "gtin": {
+    "confidence": 0.95,
+    "source": "p24-m",
+    "value": "2659719673562"
+   },
+   "manufacturer": {
+    "confidence": 0.97,
+    "source": "p24-m",
+    "value": "Skerrow"
+   },
+   "mpn": {
+    "confidence": 0.97,
+    "source": "p24-m",
+    "value": "SKE-2610D"
+   },
+   "rotor-construction-type": {
+    "confidence": 0.97,
+    "source": "p24-m",
+    "value": "Wave"
+   },
+   "rotor-mounting-interface": {
+    "confidence": 0.93,
+    "source": "p24-m",
+    "value": "Center lock (internal lockring)"
+   },
+   "weight": {
+    "confidence": 0.9,
+    "source": "p24-m",
+    "value": "100 g"
+   }
+  },
+  "record": "p24"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3038,
+    "input_tokens": 4,
+    "output_tokens": 130
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 3038,
+    "cache_write_tokens": 1780,
+    "input_tokens": 2,
+    "output_tokens": 194
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 4818,
+    "cache_write_tokens": 1294,
+    "input_tokens": 2,
+    "output_tokens": 1202
+   }
+  }
+ ],
+ "record": "p24",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Skerrow Ridge Comp disc rotor 203mm"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Skerrow rotor 2659719673563"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p24-m"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p24-r2"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p24-r1"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p24-r3"
+   },
+   "name": "fetch"
+  }
+ ],
+ "variant": "K"
+}

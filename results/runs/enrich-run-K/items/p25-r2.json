@@ -1,0 +1,140 @@
+{
+ "answer": {
+  "fields": {
+   "actuation-mechanism": {
+    "confidence": 0.95,
+    "source": "p25-m",
+    "value": "Cable-actuated hydraulic"
+   },
+   "bicycle-brake-type": {
+    "confidence": 0.85,
+    "source": "p25-m",
+    "value": "Hydraulic disc"
+   },
+   "brake-lever-pull-type": {
+    "confidence": 0.9,
+    "source": "p25-m",
+    "value": "Short pull"
+   },
+   "color": {
+    "confidence": 0.95,
+    "source": "p25-m",
+    "value": "Silver"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.9,
+    "source": "p25-m",
+    "value": "Portugal"
+   },
+   "gtin": {
+    "confidence": 0.8,
+    "source": "p25-m",
+    "value": "2562175000165"
+   },
+   "hydraulic-fluid-type": {
+    "confidence": 0.95,
+    "source": "p25-m",
+    "value": "DOT 5.1"
+   },
+   "intended-handlebar-style": {
+    "confidence": 0.85,
+    "source": "p25-m",
+    "value": "Flat bar"
+   },
+   "manufacturer": {
+    "confidence": 0.8,
+    "source": "p25-m",
+    "value": "Tarnwick"
+   },
+   "mpn": {
+    "confidence": 0.95,
+    "source": "p25-m",
+    "value": "TAR-7728H"
+   },
+   "reach-adjustment-type": {
+    "confidence": 0.95,
+    "source": "p25-m",
+    "value": "With tool"
+   },
+   "weight": {
+    "confidence": 0.85,
+    "source": "p25-m",
+    "value": "99 g"
+   }
+  },
+  "record": "p25"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 3220,
+    "cache_write_tokens": 0,
+    "input_tokens": 4,
+    "output_tokens": 133
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 3220,
+    "cache_write_tokens": 1780,
+    "input_tokens": 2,
+    "output_tokens": 194
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 5000,
+    "cache_write_tokens": 1342,
+    "input_tokens": 2,
+    "output_tokens": 952
+   }
+  }
+ ],
+ "record": "p25",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Tarnwick Reach Comp Brake Lever TAR-7728H"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Tarnwick Components Reach Comp hydraulic brake lever"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p25-m"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p25-r1"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p25-r3"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p25-r2"
+   },
+   "name": "fetch"
+  }
+ ],
+ "variant": "K"
+}

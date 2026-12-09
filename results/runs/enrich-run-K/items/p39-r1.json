@@ -1,0 +1,113 @@
+{
+ "answer": {
+  "fields": {
+   "chain-coating-finish": {
+    "confidence": 0.9,
+    "source": "p39-m",
+    "value": "None"
+   },
+   "chain-connection-type": {
+    "confidence": 0.95,
+    "source": "p39-m",
+    "value": "Quick link (single-use)"
+   },
+   "color": {
+    "confidence": 0.9,
+    "source": "p39-m",
+    "value": "Silver"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.95,
+    "source": "p39-m",
+    "value": "Road"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.95,
+    "source": "p39-m",
+    "value": "Germany"
+   },
+   "gtin": {
+    "confidence": 0.85,
+    "source": "p39-m",
+    "value": "2300973662211"
+   },
+   "manufacturer": {
+    "confidence": 0.8,
+    "source": "p39-m",
+    "value": "Brightling"
+   },
+   "mpn": {
+    "confidence": 0.95,
+    "source": "p39-m",
+    "value": "BRI-5330J"
+   },
+   "weight": {
+    "confidence": 0.95,
+    "source": "p39-m",
+    "value": "314 g"
+   }
+  },
+  "record": "p39"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2590,
+    "input_tokens": 4,
+    "output_tokens": 119
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 2590,
+    "cache_write_tokens": 1631,
+    "input_tokens": 2,
+    "output_tokens": 98
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 4221,
+    "cache_write_tokens": 586,
+    "input_tokens": 2,
+    "output_tokens": 918
+   }
+  }
+ ],
+ "record": "p39",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Brightling Drive Comp Chain 114L"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Brightling Components Drive Comp chain 114 links"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p39-m"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p39-r1"
+   },
+   "name": "fetch"
+  }
+ ],
+ "variant": "K"
+}
