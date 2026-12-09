@@ -1,0 +1,383 @@
+{
+ "synthetic": true,
+ "supplier": "S04",
+ "split": "dev",
+ "seed": 20261209,
+ "generator_version": 1,
+ "categories": [
+  "sg-4-4-1-12-3",
+  "sg-4-4-2-1-3",
+  "sg-4-4-2-13",
+  "sg-4-4-2-22"
+ ],
+ "fields": [
+  {
+   "column": "Product Name",
+   "targets": [
+    "core.name"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Brand / Model",
+   "targets": [
+    "core.brand",
+    "core.model"
+   ],
+   "kinds": [
+    "merged"
+   ]
+  },
+  {
+   "column": "Desc",
+   "targets": [
+    "core.description"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "SKU",
+   "targets": [
+    "core.sku"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Cat.",
+   "targets": [
+    "core.category"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "RRP inc VAT",
+   "targets": [
+    "core.price"
+   ],
+   "kinds": [
+    "abbreviation",
+    "near_duplicate"
+   ]
+  },
+  {
+   "column": "MPN",
+   "targets": [
+    "core.mpn"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Barcode",
+   "targets": [
+    "core.gtin13"
+   ],
+   "kinds": [
+    "jargon"
+   ]
+  },
+  {
+   "column": "Stock Status (Qty)",
+   "targets": [
+    "core.availability",
+    "core.inventoryLevel"
+   ],
+   "kinds": [
+    "merged"
+   ]
+  },
+  {
+   "column": "Img",
+   "targets": [
+    "core.image"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "Weight UOM",
+   "targets": [
+    "core.weight"
+   ],
+   "kinds": [
+    "abbreviation",
+    "split"
+   ]
+  },
+  {
+   "column": "Weight",
+   "targets": [
+    "core.weight"
+   ],
+   "kinds": [
+    "split"
+   ]
+  },
+  {
+   "column": "Intro Dt",
+   "targets": [
+    "core.releaseDate"
+   ],
+   "kinds": [
+    "abbreviation",
+    "inconsistent_values"
+   ]
+  },
+  {
+   "column": "Product URL",
+   "targets": [
+    "core.url"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Profile",
+   "targets": [
+    "attr.grip-shape"
+   ],
+   "kinds": [
+    "jargon"
+   ]
+  },
+  {
+   "column": "Matl",
+   "targets": [
+    "attr.material"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "RRP ex VAT",
+   "targets": [],
+   "kinds": [
+    "abbreviation",
+    "near_duplicate",
+    "no_target"
+   ]
+  },
+  {
+   "column": "Bike Type",
+   "targets": [
+    "attr.compatible-bike-type"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Design",
+   "targets": [
+    "attr.pattern"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Lead Time (days)",
+   "targets": [
+    "core.deliveryLeadTime"
+   ],
+   "kinds": [
+    "unit_in_name"
+   ]
+  },
+  {
+   "column": "Brake Style",
+   "targets": [
+    "attr.bicycle-brake-type"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Saddle Mounting Type",
+   "targets": [
+    "attr.saddle-mounting-type"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Rotor Mounting Interface",
+   "targets": [
+    "attr.rotor-mounting-interface"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Rotor Build",
+   "targets": [
+    "attr.rotor-construction-type"
+   ],
+   "kinds": [
+    "jargon"
+   ]
+  },
+  {
+   "column": "Color",
+   "targets": [
+    "attr.color"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Relief Type",
+   "targets": [
+    "attr.saddle-design"
+   ],
+   "kinds": [
+    "jargon"
+   ]
+  },
+  {
+   "column": "Compatible Brake Pad",
+   "targets": [
+    "attr.compatible-brake-pad"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Foam",
+   "targets": [
+    "attr.saddle-padding-material"
+   ],
+   "kinds": [
+    "jargon"
+   ]
+  },
+  {
+   "column": "Cover Mat",
+   "targets": [
+    "attr.saddle-material"
+   ],
+   "kinds": [
+    "abbreviation",
+    "jargon"
+   ]
+  },
+  {
+   "column": "VAT Code",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  },
+  {
+   "column": "Target Gender",
+   "targets": [
+    "attr.target-gender"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Rail Mat",
+   "targets": [
+    "attr.saddle-rail-material"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "Riding Style",
+   "targets": [
+    "attr.cycling-style"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Wt Category",
+   "targets": [
+    "attr.tube-weight-category"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "Cost Price",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  },
+  {
+   "column": "Valve",
+   "targets": [
+    "attr.valve-type"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Discontinued",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  },
+  {
+   "column": "Carton Qty",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  },
+  {
+   "column": "Last Updated",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  },
+  {
+   "column": "Season Code",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  },
+  {
+   "column": "Notes",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  },
+  {
+   "column": "Margin %",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  }
+ ]
+}

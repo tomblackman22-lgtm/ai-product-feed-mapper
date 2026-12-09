@@ -1,0 +1,445 @@
+{
+ "synthetic": true,
+ "supplier": "S05",
+ "split": "dev",
+ "seed": 20261209,
+ "generator_version": 1,
+ "categories": [
+  "sg-4-4-1-12-3",
+  "sg-4-4-1-30",
+  "sg-4-4-2-1-3",
+  "sg-4-4-2-1-5",
+  "sg-4-4-2-21",
+  "sg-4-4-2-22"
+ ],
+ "fields": [
+  {
+   "column": "EAN",
+   "targets": [
+    "core.gtin13"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Desc Line 1",
+   "targets": [
+    "core.description"
+   ],
+   "kinds": [
+    "abbreviation",
+    "split"
+   ]
+  },
+  {
+   "column": "Product Group",
+   "targets": [
+    "core.category"
+   ],
+   "kinds": [
+    "jargon"
+   ]
+  },
+  {
+   "column": "Item No.",
+   "targets": [
+    "core.sku"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "Outer Carton EAN",
+   "targets": [],
+   "kinds": [
+    "near_duplicate",
+    "no_target"
+   ]
+  },
+  {
+   "column": "Prod Name",
+   "targets": [
+    "core.name"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "Brand",
+   "targets": [
+    "core.brand"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Mfr Part No",
+   "targets": [
+    "core.mpn"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "Desc Line 2",
+   "targets": [
+    "core.description"
+   ],
+   "kinds": [
+    "abbreviation",
+    "split"
+   ]
+  },
+  {
+   "column": "Weight UOM",
+   "targets": [
+    "core.weight"
+   ],
+   "kinds": [
+    "abbreviation",
+    "split"
+   ]
+  },
+  {
+   "column": "RRP",
+   "targets": [
+    "core.price"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "Stock on Order",
+   "targets": [],
+   "kinds": [
+    "near_duplicate",
+    "no_target"
+   ]
+  },
+  {
+   "column": "Image File",
+   "targets": [
+    "core.image"
+   ],
+   "kinds": [
+    "split"
+   ]
+  },
+  {
+   "column": "Avail.",
+   "targets": [
+    "core.availability"
+   ],
+   "kinds": [
+    "abbreviation",
+    "inconsistent_values"
+   ]
+  },
+  {
+   "column": "Weight",
+   "targets": [
+    "core.weight"
+   ],
+   "kinds": [
+    "split"
+   ]
+  },
+  {
+   "column": "Variant Group",
+   "targets": [
+    "core.inProductGroupWithID"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Dims LxWxH (cm)",
+   "targets": [
+    "core.depth",
+    "core.height",
+    "core.width"
+   ],
+   "kinds": [
+    "abbreviation",
+    "merged",
+    "unit_in_name"
+   ]
+  },
+  {
+   "column": "Mfr",
+   "targets": [
+    "core.manufacturer"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "Disp. Days",
+   "targets": [
+    "core.deliveryLeadTime"
+   ],
+   "kinds": [
+    "abbreviation",
+    "unit_in_name"
+   ]
+  },
+  {
+   "column": "Country of Origin",
+   "targets": [
+    "core.countryOfOrigin"
+   ],
+   "kinds": [
+    "inconsistent_values"
+   ]
+  },
+  {
+   "column": "Guarantee (yrs)",
+   "targets": [
+    "core.warranty"
+   ],
+   "kinds": [
+    "jargon",
+    "unit_in_name"
+   ]
+  },
+  {
+   "column": "Image Path",
+   "targets": [
+    "core.image"
+   ],
+   "kinds": [
+    "split"
+   ]
+  },
+  {
+   "column": "Application",
+   "targets": [
+    "attr.compatible-bike-type"
+   ],
+   "kinds": [
+    "jargon"
+   ]
+  },
+  {
+   "column": "Sz",
+   "targets": [
+    "core.size"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "Battery Size",
+   "targets": [
+    "attr.battery-size"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Color",
+   "targets": [
+    "attr.color"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Grip Shape",
+   "targets": [
+    "attr.grip-shape"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Bolt Pattern",
+   "targets": [
+    "attr.rotor-mounting-interface"
+   ],
+   "kinds": [
+    "jargon"
+   ]
+  },
+  {
+   "column": "Pattern",
+   "targets": [
+    "attr.pattern"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Power Source",
+   "targets": [
+    "attr.battery-type"
+   ],
+   "kinds": [
+    "jargon"
+   ]
+  },
+  {
+   "column": "Matl",
+   "targets": [
+    "attr.material"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "Pad Compat",
+   "targets": [
+    "attr.compatible-brake-pad"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "Bicycle Brake Type",
+   "targets": [
+    "attr.bicycle-brake-type"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Brake Pad Backing Plate Material",
+   "targets": [
+    "attr.brake-pad-backing-plate-material"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Rotor Construction Type",
+   "targets": [
+    "attr.rotor-construction-type"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Bead",
+   "targets": [
+    "attr.tire-bead-type"
+   ],
+   "kinds": [
+    "jargon"
+   ]
+  },
+  {
+   "column": "Tread Pattern Type",
+   "targets": [
+    "attr.tread-pattern-type"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Brake Pad Compound",
+   "targets": [
+    "attr.brake-pad-compound"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Trade Price",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  },
+  {
+   "column": "Wt Category",
+   "targets": [
+    "attr.tube-weight-category"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "Last Updated",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  },
+  {
+   "column": "E-Rating",
+   "targets": [
+    "attr.e-bike-certification-class"
+   ],
+   "kinds": [
+    "jargon"
+   ]
+  },
+  {
+   "column": "Valve Type",
+   "targets": [
+    "attr.valve-type"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Riding Style",
+   "targets": [
+    "attr.cycling-style"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "TPI",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  },
+  {
+   "column": "Notes",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  },
+  {
+   "column": "Margin %",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  },
+  {
+   "column": "Valve Length (mm)",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  }
+ ]
+}

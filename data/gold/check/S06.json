@@ -1,0 +1,419 @@
+{
+ "synthetic": true,
+ "supplier": "S06",
+ "split": "check",
+ "seed": 20261209,
+ "generator_version": 1,
+ "categories": [
+  "sg-4-4-1-12-3",
+  "sg-4-4-1-30",
+  "sg-4-4-2-1-5",
+  "sg-4-4-2-21",
+  "sg-4-4-2-4-4",
+  "sg-4-4-2-4-7"
+ ],
+ "fields": [
+  {
+   "column": "Our Ref",
+   "targets": [
+    "core.sku"
+   ],
+   "kinds": [
+    "jargon"
+   ]
+  },
+  {
+   "column": "Title",
+   "targets": [
+    "core.name"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Make",
+   "targets": [
+    "core.brand"
+   ],
+   "kinds": [
+    "jargon"
+   ]
+  },
+  {
+   "column": "EAN",
+   "targets": [
+    "core.gtin13"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Manuf. Code",
+   "targets": [
+    "core.mpn"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "Mdl",
+   "targets": [
+    "core.model"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "Width (cm)",
+   "targets": [
+    "core.width"
+   ],
+   "kinds": [
+    "unit_in_name"
+   ]
+  },
+  {
+   "column": "Length (cm)",
+   "targets": [
+    "core.depth"
+   ],
+   "kinds": [
+    "unit_in_name"
+   ]
+  },
+  {
+   "column": "Category",
+   "targets": [
+    "core.category"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Weight",
+   "targets": [
+    "core.weight"
+   ],
+   "kinds": [
+    "inconsistent_values"
+   ]
+  },
+  {
+   "column": "RRP inc VAT",
+   "targets": [
+    "core.price"
+   ],
+   "kinds": [
+    "abbreviation",
+    "near_duplicate"
+   ]
+  },
+  {
+   "column": "Web Copy",
+   "targets": [
+    "core.description"
+   ],
+   "kinds": [
+    "jargon"
+   ]
+  },
+  {
+   "column": "Image Path",
+   "targets": [
+    "core.image"
+   ],
+   "kinds": [
+    "split"
+   ]
+  },
+  {
+   "column": "Shipping Weight (g)",
+   "targets": [],
+   "kinds": [
+    "near_duplicate",
+    "no_target",
+    "unit_in_name"
+   ]
+  },
+  {
+   "column": "Stock Status (Qty)",
+   "targets": [
+    "core.availability",
+    "core.inventoryLevel"
+   ],
+   "kinds": [
+    "merged"
+   ]
+  },
+  {
+   "column": "Height (cm)",
+   "targets": [
+    "core.height"
+   ],
+   "kinds": [
+    "unit_in_name"
+   ]
+  },
+  {
+   "column": "RRP ex VAT",
+   "targets": [],
+   "kinds": [
+    "abbreviation",
+    "near_duplicate",
+    "no_target"
+   ]
+  },
+  {
+   "column": "Brake Sys",
+   "targets": [
+    "attr.bicycle-brake-type"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "Graphic",
+   "targets": [
+    "attr.pattern"
+   ],
+   "kinds": [
+    "jargon"
+   ]
+  },
+  {
+   "column": "Image File",
+   "targets": [
+    "core.image"
+   ],
+   "kinds": [
+    "split"
+   ]
+  },
+  {
+   "column": "Sz",
+   "targets": [
+    "core.size"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "Colour",
+   "targets": [
+    "attr.color"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Grip Prof.",
+   "targets": [
+    "attr.grip-shape"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "Matl",
+   "targets": [
+    "attr.material"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "Battery Size",
+   "targets": [
+    "attr.battery-size"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Compatible Bike Type",
+   "targets": [
+    "attr.compatible-bike-type"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Battery Type",
+   "targets": [
+    "attr.battery-type"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Compound",
+   "targets": [
+    "attr.brake-pad-compound"
+   ],
+   "kinds": [
+    "jargon"
+   ]
+  },
+  {
+   "column": "Back Plt Mat",
+   "targets": [
+    "attr.brake-pad-backing-plate-material"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "E-Bike Certification Class",
+   "targets": [
+    "attr.e-bike-certification-class"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Tread Pattern Type",
+   "targets": [
+    "attr.tread-pattern-type"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Discipline",
+   "targets": [
+    "attr.cycling-style"
+   ],
+   "kinds": [
+    "jargon"
+   ]
+  },
+  {
+   "column": "Spindle Mat",
+   "targets": [
+    "attr.pedal-spindle-material"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "Tire Bead Type",
+   "targets": [
+    "attr.tire-bead-type"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Chain Fin.",
+   "targets": [
+    "attr.chain-coating-finish"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "Cleat Compat",
+   "targets": [
+    "attr.compatible-cleat-system"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "Season Code",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  },
+  {
+   "column": "Bicycle Pedal Type",
+   "targets": [
+    "attr.bicycle-pedal-type"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Last Updated",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  },
+  {
+   "column": "Cost Price",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  },
+  {
+   "column": "Margin %",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  },
+  {
+   "column": "Joining Method",
+   "targets": [
+    "attr.chain-connection-type"
+   ],
+   "kinds": [
+    "jargon"
+   ]
+  },
+  {
+   "column": "Pedal Spindle Thread Size",
+   "targets": [
+    "attr.pedal-spindle-thread-size"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "Notes",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  },
+  {
+   "column": "Discontinued",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  },
+  {
+   "column": "Buyer Initials",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  }
+ ]
+}

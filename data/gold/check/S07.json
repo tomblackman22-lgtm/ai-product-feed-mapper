@@ -1,0 +1,488 @@
+{
+ "synthetic": true,
+ "supplier": "S07",
+ "split": "check",
+ "seed": 20261209,
+ "generator_version": 1,
+ "categories": [
+  "sg-4-4-1-12-3",
+  "sg-4-4-2-1-3",
+  "sg-4-4-2-13",
+  "sg-4-4-2-22",
+  "sg-4-4-2-4-7"
+ ],
+ "fields": [
+  {
+   "column": "MFR PART NO",
+   "targets": [
+    "core.mpn"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "ITEM NO.",
+   "targets": [
+    "core.sku"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "PRODUCT NAME",
+   "targets": [
+    "core.name"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "MAKE",
+   "targets": [
+    "core.brand"
+   ],
+   "kinds": [
+    "jargon"
+   ]
+  },
+  {
+   "column": "PRODUCT GROUP",
+   "targets": [
+    "core.category"
+   ],
+   "kinds": [
+    "jargon"
+   ]
+  },
+  {
+   "column": "SHORT DESCRIPTION",
+   "targets": [],
+   "kinds": [
+    "near_duplicate",
+    "no_target"
+   ],
+   "accept": [
+    [
+     "core.description"
+    ]
+   ]
+  },
+  {
+   "column": "WEIGHT",
+   "targets": [
+    "core.weight"
+   ],
+   "kinds": [
+    "split"
+   ]
+  },
+  {
+   "column": "MDL",
+   "targets": [
+    "core.model"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "EAN13",
+   "targets": [
+    "core.gtin13"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "WEIGHT UOM",
+   "targets": [
+    "core.weight"
+   ],
+   "kinds": [
+    "abbreviation",
+    "split"
+   ]
+  },
+  {
+   "column": "DIMS LXWXH (CM)",
+   "targets": [
+    "core.depth",
+    "core.height",
+    "core.width"
+   ],
+   "kinds": [
+    "abbreviation",
+    "merged",
+    "unit_in_name"
+   ]
+  },
+  {
+   "column": "MFR",
+   "targets": [
+    "core.manufacturer"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "LONG DESCRIPTION",
+   "targets": [
+    "core.description"
+   ],
+   "kinds": [
+    "near_duplicate"
+   ]
+  },
+  {
+   "column": "STOCK STATUS (QTY)",
+   "targets": [
+    "core.availability",
+    "core.inventoryLevel"
+   ],
+   "kinds": [
+    "merged"
+   ]
+  },
+  {
+   "column": "PRODUCT URL",
+   "targets": [
+    "core.url"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "COUNTRY OF ORIGIN",
+   "targets": [
+    "core.countryOfOrigin"
+   ],
+   "kinds": [
+    "inconsistent_values"
+   ]
+  },
+  {
+   "column": "RETAIL PRICE",
+   "targets": [
+    "core.price"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "CONDITION",
+   "targets": [
+    "core.itemCondition"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "IMG",
+   "targets": [
+    "core.image"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "MATL",
+   "targets": [
+    "attr.material"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "GRIP PROF.",
+   "targets": [
+    "attr.grip-shape"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "INTRO DT",
+   "targets": [
+    "core.releaseDate"
+   ],
+   "kinds": [
+    "abbreviation",
+    "inconsistent_values"
+   ]
+  },
+  {
+   "column": "LEAD TIME (DAYS)",
+   "targets": [
+    "core.deliveryLeadTime"
+   ],
+   "kinds": [
+    "unit_in_name"
+   ]
+  },
+  {
+   "column": "APPLICATION",
+   "targets": [
+    "attr.compatible-bike-type"
+   ],
+   "kinds": [
+    "jargon"
+   ]
+  },
+  {
+   "column": "APPROVED PADS",
+   "targets": [
+    "attr.compatible-brake-pad"
+   ],
+   "kinds": [
+    "jargon"
+   ]
+  },
+  {
+   "column": "WARRANTY",
+   "targets": [
+    "core.warranty"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "BICYCLE BRAKE TYPE",
+   "targets": [
+    "attr.bicycle-brake-type"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "PATTERN",
+   "targets": [
+    "attr.pattern"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "SIZE / COLOUR",
+   "targets": [
+    "attr.color",
+    "core.size"
+   ],
+   "kinds": [
+    "merged"
+   ]
+  },
+  {
+   "column": "ROTOR BUILD",
+   "targets": [
+    "attr.rotor-construction-type"
+   ],
+   "kinds": [
+    "jargon"
+   ]
+  },
+  {
+   "column": "BOLT PATTERN",
+   "targets": [
+    "attr.rotor-mounting-interface"
+   ],
+   "kinds": [
+    "jargon"
+   ]
+  },
+  {
+   "column": "RELIEF TYPE",
+   "targets": [
+    "attr.saddle-design"
+   ],
+   "kinds": [
+    "jargon"
+   ]
+  },
+  {
+   "column": "COVER MAT",
+   "targets": [
+    "attr.saddle-material"
+   ],
+   "kinds": [
+    "abbreviation",
+    "jargon"
+   ]
+  },
+  {
+   "column": "CYCLING STYLE",
+   "targets": [
+    "attr.cycling-style"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "PADDING",
+   "targets": [
+    "attr.saddle-padding-material"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "TUBE WEIGHT CATEGORY",
+   "targets": [
+    "attr.tube-weight-category"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "TARGET GENDER",
+   "targets": [
+    "attr.target-gender"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "CLEAT STD",
+   "targets": [
+    "attr.compatible-cleat-system"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "SEATPOST FIT",
+   "targets": [
+    "attr.saddle-mounting-type"
+   ],
+   "kinds": [
+    "jargon"
+   ]
+  },
+  {
+   "column": "VALVE TYPE",
+   "targets": [
+    "attr.valve-type"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "AXLE MATERIAL",
+   "targets": [
+    "attr.pedal-spindle-material"
+   ],
+   "kinds": [
+    "jargon"
+   ]
+  },
+  {
+   "column": "SADDLE RAIL MATERIAL",
+   "targets": [
+    "attr.saddle-rail-material"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "BICYCLE PEDAL TYPE",
+   "targets": [
+    "attr.bicycle-pedal-type"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "COST PRICE",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  },
+  {
+   "column": "BUYER INITIALS",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  },
+  {
+   "column": "PEDAL SPINDLE THREAD SIZE",
+   "targets": [
+    "attr.pedal-spindle-thread-size"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "MARGIN %",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  },
+  {
+   "column": "CARTON QTY",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  },
+  {
+   "column": "VAT CODE",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  },
+  {
+   "column": "VALVE LENGTH (MM)",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  },
+  {
+   "column": "SEASON CODE",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  },
+  {
+   "column": "MOQ",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  },
+  {
+   "column": "COMMODITY CODE",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "synthetic": true,
+ "note": "All suppliers, brands, products, codes and prices are invented.",
+ "seed": 20261209,
+ "generator_version": 1,
+ "splits": {
+  "dev": [
+   "S01",
+   "S02",
+   "S03",
+   "S04",
+   "S05"
+  ],
+  "check": [
+   "S06",
+   "S07",
+   "S08"
+  ]
+ },
+ "feeds": [
+  {
+   "supplier": "S01",
+   "split": "dev",
+   "columns": 46,
+   "rows": 24
+  },
+  {
+   "supplier": "S02",
+   "split": "dev",
+   "columns": 52,
+   "rows": 24
+  },
+  {
+   "supplier": "S03",
+   "split": "dev",
+   "columns": 45,
+   "rows": 24
+  },
+  {
+   "supplier": "S04",
+   "split": "dev",
+   "columns": 42,
+   "rows": 24
+  },
+  {
+   "supplier": "S05",
+   "split": "dev",
+   "columns": 48,
+   "rows": 24
+  },
+  {
+   "supplier": "S06",
+   "split": "check",
+   "columns": 46,
+   "rows": 24
+  },
+  {
+   "supplier": "S07",
+   "split": "check",
+   "columns": 53,
+   "rows": 24
+  },
+  {
+   "supplier": "S08",
+   "split": "check",
+   "columns": 45,
+   "rows": 24
+  }
+ ]
+}

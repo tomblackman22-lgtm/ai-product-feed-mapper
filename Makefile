@@ -1,5 +1,5 @@
 # Every target has a PowerShell equivalent in make.ps1 (e.g. `./make.ps1 check`).
-.PHONY: check lint test personal commits preflight
+.PHONY: check lint test personal commits preflight feeds
 UV := uv run -q
 
 check: lint test personal commits
@@ -19,3 +19,6 @@ commits:
 
 preflight:
 	$(UV) feedmapper preflight
+
+feeds:
+	$(UV) feedmapper generate

@@ -1,0 +1,404 @@
+{
+ "synthetic": true,
+ "supplier": "S08",
+ "split": "check",
+ "seed": 20261209,
+ "generator_version": 1,
+ "categories": [
+  "sg-4-4-2-1-3",
+  "sg-4-4-2-21",
+  "sg-4-4-2-22",
+  "sg-4-4-2-4-7"
+ ],
+ "fields": [
+  {
+   "column": "stock_code",
+   "targets": [
+    "core.sku"
+   ],
+   "kinds": [
+    "jargon"
+   ]
+  },
+  {
+   "column": "product_name",
+   "targets": [
+    "core.name"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "brand",
+   "targets": [
+    "core.brand"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "mpn",
+   "targets": [
+    "core.mpn"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "web_copy",
+   "targets": [
+    "core.description"
+   ],
+   "kinds": [
+    "jargon"
+   ]
+  },
+  {
+   "column": "category",
+   "targets": [
+    "core.category"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "stock_status",
+   "targets": [
+    "core.availability"
+   ],
+   "kinds": [
+    "inconsistent_values"
+   ]
+  },
+  {
+   "column": "upc",
+   "targets": [
+    "core.gtin12"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "stock_on_order",
+   "targets": [],
+   "kinds": [
+    "near_duplicate",
+    "no_target"
+   ]
+  },
+  {
+   "column": "rrp",
+   "targets": [
+    "core.price"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "currency",
+   "targets": [
+    "core.priceCurrency"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "weight_g",
+   "targets": [
+    "core.weight"
+   ],
+   "kinds": [
+    "unit_in_name"
+   ]
+  },
+  {
+   "column": "image_path",
+   "targets": [
+    "core.image"
+   ],
+   "kinds": [
+    "split"
+   ]
+  },
+  {
+   "column": "sz",
+   "targets": [
+    "core.size"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "search_tags",
+   "targets": [
+    "core.keywords"
+   ],
+   "kinds": [
+    "jargon"
+   ]
+  },
+  {
+   "column": "launch_date",
+   "targets": [
+    "core.releaseDate"
+   ],
+   "kinds": [
+    "inconsistent_values"
+   ]
+  },
+  {
+   "column": "qty_avail",
+   "targets": [
+    "core.inventoryLevel"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "image_file",
+   "targets": [
+    "core.image"
+   ],
+   "kinds": [
+    "split"
+   ]
+  },
+  {
+   "column": "product_url",
+   "targets": [
+    "core.url"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "bicycle_brake_type",
+   "targets": [
+    "attr.bicycle-brake-type"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "constr",
+   "targets": [
+    "attr.rotor-construction-type"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "bolt_pattern",
+   "targets": [
+    "attr.rotor-mounting-interface"
+   ],
+   "kinds": [
+    "jargon"
+   ]
+  },
+  {
+   "column": "bead",
+   "targets": [
+    "attr.tire-bead-type"
+   ],
+   "kinds": [
+    "jargon"
+   ]
+  },
+  {
+   "column": "style_code",
+   "targets": [
+    "core.inProductGroupWithID"
+   ],
+   "kinds": [
+    "jargon"
+   ]
+  },
+  {
+   "column": "compatible_brake_pad",
+   "targets": [
+    "attr.compatible-brake-pad"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "riding_style",
+   "targets": [
+    "attr.cycling-style"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "e-rating",
+   "targets": [
+    "attr.e-bike-certification-class"
+   ],
+   "kinds": [
+    "jargon"
+   ]
+  },
+  {
+   "column": "bike_type",
+   "targets": [
+    "attr.compatible-bike-type"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "tread",
+   "targets": [
+    "attr.tread-pattern-type"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "vlv",
+   "targets": [
+    "attr.valve-type"
+   ],
+   "kinds": [
+    "abbreviation"
+   ]
+  },
+  {
+   "column": "size_colour",
+   "targets": [
+    "attr.color",
+    "core.size"
+   ],
+   "kinds": [
+    "merged"
+   ]
+  },
+  {
+   "column": "discontinued",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  },
+  {
+   "column": "body_material",
+   "targets": [
+    "attr.material"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "thread",
+   "targets": [
+    "attr.pedal-spindle-thread-size"
+   ],
+   "kinds": [
+    "jargon"
+   ]
+  },
+  {
+   "column": "bicycle_pedal_type",
+   "targets": [
+    "attr.bicycle-pedal-type"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "carton_qty",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  },
+  {
+   "column": "tube_weight_category",
+   "targets": [
+    "attr.tube-weight-category"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "vat_code",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  },
+  {
+   "column": "margin",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  },
+  {
+   "column": "compatible_cleat_system",
+   "targets": [
+    "attr.compatible-cleat-system"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "tpi",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  },
+  {
+   "column": "pedal_spindle_material",
+   "targets": [
+    "attr.pedal-spindle-material"
+   ],
+   "kinds": [
+    "clean"
+   ]
+  },
+  {
+   "column": "moq",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  },
+  {
+   "column": "cost_price",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  },
+  {
+   "column": "internal_bin_loc",
+   "targets": [],
+   "kinds": [
+    "no_target"
+   ]
+  }
+ ]
+}
