@@ -1,0 +1,130 @@
+{
+ "answer": {
+  "fields": {
+   "bicycle-brake-type": {
+    "confidence": 0.9,
+    "source": "p23-m",
+    "value": "V-brake"
+   },
+   "brake-pad-backing-plate-material": {
+    "confidence": 0.85,
+    "source": "p23-m",
+    "value": "Aluminum"
+   },
+   "brake-pad-compound": {
+    "confidence": 0.75,
+    "source": "p23-m",
+    "value": "Sintered metal"
+   },
+   "color": {
+    "confidence": 0.5,
+    "source": "p23-m",
+    "value": "Black"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.9,
+    "source": "p23-m",
+    "value": "Downhill"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.93,
+    "source": "p23-m",
+    "value": "Taiwan"
+   },
+   "gtin": {
+    "confidence": 0.9,
+    "source": "p23-m",
+    "value": "2911219903236"
+   },
+   "manufacturer": {
+    "confidence": 0.95,
+    "source": "p23-m",
+    "value": "Tarnwick"
+   },
+   "mpn": {
+    "confidence": 0.95,
+    "source": "p23-m",
+    "value": "TAR-3518H"
+   },
+   "weight": {
+    "confidence": 0.93,
+    "source": "p23-m",
+    "value": "38 g"
+   }
+  },
+  "record": "p23"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 2826,
+    "cache_write_tokens": 0,
+    "input_tokens": 4,
+    "output_tokens": 128
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 4558,
+    "cache_write_tokens": 0,
+    "input_tokens": 2,
+    "output_tokens": 258
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 4558,
+    "cache_write_tokens": 1263,
+    "input_tokens": 2,
+    "output_tokens": 1125
+   }
+  }
+ ],
+ "record": "p23",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Tarnwick Endure S Brake Pads TAR-3518H"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Tarnwick Endure S ceramic disc brake pads"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p23-m"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p23-r3"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p23-r2"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p23-r1"
+   },
+   "name": "fetch"
+  }
+ ],
+ "variant": "K"
+}

@@ -279,6 +279,106 @@ def dev_hypotheses(s: Settings) -> str:
     )
 
 
+# ---------------------------------------------------------------- enrichment (Phase 5)
+
+ENRICH_METRICS = (
+    ("fill", "Missing values filled correctly"),
+    ("fill_precision", "Filled values that are right"),
+    ("correction", "Wrong given values corrected"),
+    ("harm", "Correct given values damaged"),
+    ("wrong_product", "Values taken from the look-alike product"),
+    ("citation_valid", "Cited pages that state the value"),
+)
+
+
+def enrich(run: str, v: str) -> dict:
+    return load(f"enrich-{run}-{v}")
+
+
+def _kn(x: dict) -> str:
+    return "–" if not x["n"] else f"{x['k']}/{x['n']}"
+
+
+NL = chr(10)
+ENRICH_VARIANTS = (("R", "Research"), ("K", "Research, keeping unconfirmed values"), ("N", "No research"))
+
+
+def enrich_trial(s: Settings) -> str:
+    rows = ["| Measure | " + " | ".join(label for _, label in ENRICH_VARIANTS) + " |", "|---|---|---|---|"]
+    xs = [enrich("trial", v)["repeats"][0] for v, _ in ENRICH_VARIANTS]
+    for key, label in ENRICH_METRICS:
+        rows.append(f"| {label} | " + " | ".join(f"{_kn(x[key])} ({pct(x[key]['rate'])})" for x in xs) + " |")
+    return NL.join(rows)
+
+
+def enrich_headline(s: Settings) -> str:
+    rows = [
+        "| Measure | " + " | ".join(f"{label}, runs 1 / 2 / 3" for _, label in ENRICH_VARIANTS) + " |",
+        "|---|---|---|---|",
+    ]
+    runs = [enrich("run", v)["repeats"] for v, _ in ENRICH_VARIANTS]
+    for key, label in ENRICH_METRICS:
+        cells = [" / ".join(_kn(x[key]) for x in rs) + f" ({span([x[key]['rate'] for x in rs])})" for rs in runs]
+        rows.append(f"| {label} | " + " | ".join(cells) + " |")
+    for key, label in (("model_calls", "Model calls"), ("tool_uses", "Searches and page reads")):
+        cells = [" / ".join(str(x["run"][key]) for x in rs) for rs in runs]
+        rows.append(f"| {label} | " + " | ".join(cells) + " |")
+    return NL.join(rows)
+
+
+def enrich_harm(s: Settings) -> str:
+    rows = [
+        "| Run | Correct value blanked | Correct value changed to a wrong one | Total damaged |",
+        "|---|---|---|---|",
+    ]
+    for v in ("R", "K"):
+        for i, x in enumerate(enrich("run", v)["repeats"], 1):
+            o = x["outcomes"]
+            rows.append(f"| {v}{i} | {o.get('lost', 0)} | {o.get('harmed', 0)} | {x['harm']['k']}/{x['harm']['n']} |")
+    return NL.join(rows)
+
+
+def _enrich_targets(s: Settings, v: str) -> list[tuple[str, bool]]:
+    t = s.review_threshold
+    r, n = enrich("run", v)["repeats"], enrich("run", "N")["repeats"]
+    cs = [at_threshold(x, t) for x in r]
+    acc = [c["accepted"]["rate"] for c in cs]
+    cov = [c["fill_coverage"]["rate"] for c in cs]
+    harm = [x["harm"]["rate"] for x in r]
+    harm_hi = [x["harm"]["wilson95"][1] for x in r]
+    wp = [x["wrong_product"]["rate"] for x in r]
+    wp_hi = [x["wrong_product"]["wilson95"][1] for x in r]
+    gaps = [a["fill"]["rate"] - b["fill"]["rate"] for a, b in zip(r, n, strict=True)]
+    return [
+        (f"{span(acc)} right, {span(cov)} of missing values filled", min(acc) >= 0.95 and min(cov) >= 0.80),
+        (f"{span(harm)} (upper 95% bound up to {pct(max(harm_hi))})", max(harm) <= 0.01),
+        (f"{span(wp)} (upper 95% bound up to {pct(max(wp_hi))})", max(wp) <= 0.02),
+        (f"{min(gaps) * 100:.1f}–{max(gaps) * 100:.1f} points more", min(gaps) >= 0.20),
+    ]
+
+
+def enrich_hypotheses(s: Settings) -> str:
+    t = s.review_threshold
+    tests = [
+        ("E1", f"At confidence {t} or more: at least 95% of values right, and at least 80% of missing values filled"),
+        ("E2", "Harm at or below 1%"),
+        ("E3", "Look-alike values at or below 2%"),
+        ("E4", "At least 20 points more missing values filled correctly than with no research"),
+    ]
+    r, k = _enrich_targets(s, "R"), _enrich_targets(s, "K")
+
+    def cell(res: tuple[str, bool]) -> str:
+        return f"{res[0]}: {'**Met**' if res[1] else '**Not met**'}"
+
+    rows = [
+        "| Target | Test | Research (R), three runs | Research keeping unconfirmed values (K), three runs |",
+        "|---|---|---|---|",
+    ]
+    for (name, test), a, b in zip(tests, r, k, strict=True):
+        rows.append(f"| {name} | {test} | {cell(a)} | {cell(b)} |")
+    return NL.join(rows)
+
+
 def spend(s: Settings) -> str:
     es = costs(s)
     return (
@@ -302,6 +402,10 @@ RENDERERS: dict[str, Callable[[Settings], str]] = {
     "dev-confidence": dev_confidence,
     "dev-agreement": dev_agreement,
     "dev-hypotheses": dev_hypotheses,
+    "enrich-trial": enrich_trial,
+    "enrich-headline": enrich_headline,
+    "enrich-harm": enrich_harm,
+    "enrich-hypotheses": enrich_hypotheses,
     "spend": spend,
 }
 

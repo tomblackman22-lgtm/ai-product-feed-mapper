@@ -1,0 +1,135 @@
+{
+ "answer": {
+  "fields": {
+   "bicycle-brake-type": {
+    "confidence": 0.9,
+    "source": "p35-r3",
+    "value": "Hydraulic disc"
+   },
+   "color": {
+    "confidence": 0.3,
+    "source": null,
+    "value": "Silver"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.85,
+    "source": "p35-r1",
+    "value": "Road"
+   },
+   "compatible-brake-pad": {
+    "confidence": 0.7,
+    "source": "p35-r1",
+    "value": "Resin/organic pads only"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.6,
+    "source": "p35-r1",
+    "value": "China"
+   },
+   "gtin": {
+    "confidence": 0.55,
+    "source": "p35-r2",
+    "value": "2629139651341"
+   },
+   "manufacturer": {
+    "confidence": 0.3,
+    "source": null,
+    "value": "Tarnwick Components"
+   },
+   "mpn": {
+    "confidence": 0.8,
+    "source": "p35-r3",
+    "value": "TAR-4118G"
+   },
+   "rotor-construction-type": {
+    "confidence": 0.4,
+    "source": "p35-r1",
+    "value": "One-piece"
+   },
+   "rotor-mounting-interface": {
+    "confidence": 0.55,
+    "source": "p35-r2",
+    "value": "Center lock (external lockring)"
+   },
+   "weight": {
+    "confidence": 0.8,
+    "source": "p35-r2",
+    "value": "189 g"
+   }
+  },
+  "record": "p35"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2996,
+    "input_tokens": 4,
+    "output_tokens": 148
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 2996,
+    "cache_write_tokens": 1842,
+    "input_tokens": 2,
+    "output_tokens": 251
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 4838,
+    "cache_write_tokens": 1302,
+    "input_tokens": 2,
+    "output_tokens": 1676
+   }
+  }
+ ],
+ "record": "p35",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Tarnwick Ridge Pro Disc Rotor 180mm TAR-4118G"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Tarnwick Components Ridge Pro rotor"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p35-r1"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p35-r2"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p35-r3"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p35-dm"
+   },
+   "name": "fetch"
+  }
+ ],
+ "variant": "K"
+}

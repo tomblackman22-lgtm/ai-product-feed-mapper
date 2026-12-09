@@ -1,0 +1,134 @@
+{
+ "answer": {
+  "fields": {
+   "actuation-mechanism": {
+    "confidence": 0.97,
+    "source": "p03-m",
+    "value": "Cable-actuated hydraulic"
+   },
+   "bicycle-brake-type": {
+    "confidence": 0.97,
+    "source": "p03-m",
+    "value": "V-brake"
+   },
+   "brake-lever-pull-type": {
+    "confidence": 0.97,
+    "source": "p03-m",
+    "value": "Dual pull"
+   },
+   "color": {
+    "confidence": 0.9,
+    "source": "p03-m",
+    "value": "Gray"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.85,
+    "source": "p03-m",
+    "value": "Portugal"
+   },
+   "gtin": {
+    "confidence": 0.93,
+    "source": "p03-m",
+    "value": "2075592004871"
+   },
+   "hydraulic-fluid-type": {
+    "confidence": 0.8,
+    "source": "p03-m",
+    "value": "Mineral oil"
+   },
+   "intended-handlebar-style": {
+    "confidence": 0.97,
+    "source": "p03-m",
+    "value": "Flat bar"
+   },
+   "manufacturer": {
+    "confidence": 0.98,
+    "source": "p03-m",
+    "value": "Morrack"
+   },
+   "mpn": {
+    "confidence": 0.98,
+    "source": "p03-m",
+    "value": "MOR-5863J"
+   },
+   "reach-adjustment-type": {
+    "confidence": 0.9,
+    "source": "p03-m",
+    "value": "Not adjustable"
+   },
+   "weight": {
+    "confidence": 0.95,
+    "source": "p03-m",
+    "value": "167 g"
+   }
+  },
+  "record": "p03"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 3066,
+    "cache_write_tokens": 0,
+    "input_tokens": 4,
+    "output_tokens": 137
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 3066,
+    "cache_write_tokens": 1669,
+    "input_tokens": 2,
+    "output_tokens": 146
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 4735,
+    "cache_write_tokens": 1018,
+    "input_tokens": 2,
+    "output_tokens": 674
+   }
+  }
+ ],
+ "record": "p03",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Morrack Trigger X Brake Lever MOR-5863J"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Morrack Trigger X brake lever specifications"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p03-m"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p03-r1"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p03-r2"
+   },
+   "name": "fetch"
+  }
+ ],
+ "variant": "R"
+}

@@ -1,0 +1,68 @@
+{
+ "answer": {
+  "fields": {
+   "chainring-shape": {
+    "confidence": 0.85,
+    "source": null,
+    "value": "Round"
+   },
+   "color": {
+    "confidence": 0.75,
+    "source": null,
+    "value": "Black"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.7,
+    "source": null,
+    "value": "Mountain"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "drivetrain-speed-compatibility": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "gtin": {
+    "confidence": 0.6,
+    "source": null,
+    "value": "2943122635522"
+   },
+   "manufacturer": {
+    "confidence": 0.6,
+    "source": null,
+    "value": "Pellow"
+   },
+   "mpn": {
+    "confidence": 0.6,
+    "source": null,
+    "value": "PEL-7573B"
+   },
+   "weight": {
+    "confidence": 0.5,
+    "source": null,
+    "value": "118 g"
+   }
+  },
+  "record": "p16"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 2239,
+    "cache_write_tokens": 0,
+    "input_tokens": 4,
+    "output_tokens": 1160
+   }
+  }
+ ],
+ "record": "p16",
+ "status": "submitted",
+ "tool_calls": [],
+ "variant": "N"
+}

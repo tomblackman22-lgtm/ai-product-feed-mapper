@@ -1,0 +1,147 @@
+{
+ "answer": {
+  "fields": {
+   "color": {
+    "confidence": 0.85,
+    "source": "p09-r1",
+    "value": "Black"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.8,
+    "source": "p09-r3",
+    "value": "Hybrid"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.45,
+    "source": "p09-r1",
+    "value": "Germany"
+   },
+   "gtin": {
+    "confidence": 0.85,
+    "source": "p09-r1",
+    "value": "2183419416469"
+   },
+   "manufacturer": {
+    "confidence": 0.85,
+    "source": "p09-r1",
+    "value": "Corvane"
+   },
+   "mpn": {
+    "confidence": 0.9,
+    "source": "p09-r2",
+    "value": "COR-8364K"
+   },
+   "tube-weight-category": {
+    "confidence": 0.4,
+    "source": "p09-r1",
+    "value": "Heavy duty"
+   },
+   "valve-type": {
+    "confidence": 0.8,
+    "source": "p09-r2",
+    "value": "Presta"
+   },
+   "weight": {
+    "confidence": 0.7,
+    "source": "p09-r1",
+    "value": "94 g"
+   }
+  },
+  "record": "p09"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 2412,
+    "cache_write_tokens": 0,
+    "input_tokens": 4,
+    "output_tokens": 149
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 2412,
+    "cache_write_tokens": 1771,
+    "input_tokens": 2,
+    "output_tokens": 277
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 4183,
+    "cache_write_tokens": 1790,
+    "input_tokens": 2,
+    "output_tokens": 254
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 5973,
+    "cache_write_tokens": 1410,
+    "input_tokens": 2,
+    "output_tokens": 1380
+   }
+  }
+ ],
+ "record": "p09",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Corvane Airline Sport inner tube 26x1.75-2.125 COR-8364K"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Corvane Airline Sport inner tube 26 Presta weight"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "corvane.example COR-8364K inner tube 26x1.75-2.125"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p09-r1"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p09-r2"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p09-r3"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p09-dm"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "query": "Corvane inner tube 26 x 1.75-2.125 presta black hybrid 94 g"
+   },
+   "name": "search"
+  }
+ ],
+ "variant": "R"
+}

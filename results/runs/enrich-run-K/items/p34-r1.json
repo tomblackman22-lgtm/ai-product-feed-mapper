@@ -1,0 +1,118 @@
+{
+ "answer": {
+  "fields": {
+   "bicycle-brake-type": {
+    "confidence": 0.9,
+    "source": "p34-m",
+    "value": "Disc"
+   },
+   "brake-pad-backing-plate-material": {
+    "confidence": 0.85,
+    "source": "p34-m",
+    "value": "Aluminum"
+   },
+   "brake-pad-compound": {
+    "confidence": 0.85,
+    "source": "p34-m",
+    "value": "Ceramic"
+   },
+   "color": {
+    "confidence": 0.8,
+    "source": "p34-m",
+    "value": "Black"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.9,
+    "source": "p34-m",
+    "value": "Mountain"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.9,
+    "source": "p34-m",
+    "value": "Portugal"
+   },
+   "gtin": {
+    "confidence": 0.95,
+    "source": "p34-m",
+    "value": "2575035951880"
+   },
+   "manufacturer": {
+    "confidence": 0.6,
+    "source": "p34-m",
+    "value": "Brightling"
+   },
+   "mpn": {
+    "confidence": 0.95,
+    "source": "p34-m",
+    "value": "BRI-7527H"
+   },
+   "weight": {
+    "confidence": 0.9,
+    "source": "p34-m",
+    "value": "58 g"
+   }
+  },
+  "record": "p34"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2810,
+    "input_tokens": 4,
+    "output_tokens": 138
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 2810,
+    "cache_write_tokens": 1732,
+    "input_tokens": 2,
+    "output_tokens": 98
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 4542,
+    "cache_write_tokens": 618,
+    "input_tokens": 2,
+    "output_tokens": 838
+   }
+  }
+ ],
+ "record": "p34",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Brightling Trail Comp brake pads BRI-7527H"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Brightling Components Trail Comp disc brake pads"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p34-m"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p34-r1"
+   },
+   "name": "fetch"
+  }
+ ],
+ "variant": "K"
+}

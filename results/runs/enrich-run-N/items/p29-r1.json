@@ -1,0 +1,83 @@
+{
+ "answer": {
+  "fields": {
+   "bicycle-pedal-type": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "color": {
+    "confidence": 0.5,
+    "source": null,
+    "value": "Blue"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.5,
+    "source": null,
+    "value": "Mountain"
+   },
+   "compatible-cleat-system": {
+    "confidence": 0.4,
+    "source": null,
+    "value": "Other"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.5,
+    "source": null,
+    "value": "China"
+   },
+   "gtin": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "manufacturer": {
+    "confidence": 0.6,
+    "source": null,
+    "value": "Quenby"
+   },
+   "material": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "mpn": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "pedal-spindle-material": {
+    "confidence": 0.5,
+    "source": null,
+    "value": "Stainless steel"
+   },
+   "pedal-spindle-thread-size": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "weight": {
+    "confidence": 0.5,
+    "source": null,
+    "value": "407 g"
+   }
+  },
+  "record": "p29"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3595,
+    "input_tokens": 4,
+    "output_tokens": 1156
+   }
+  }
+ ],
+ "record": "p29",
+ "status": "submitted",
+ "tool_calls": [],
+ "variant": "N"
+}

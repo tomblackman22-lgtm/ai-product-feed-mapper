@@ -1,0 +1,135 @@
+{
+ "answer": {
+  "fields": {
+   "color": {
+    "confidence": 0.85,
+    "source": "p31-r1",
+    "value": "Black"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.6,
+    "source": "p31-r1",
+    "value": "Mountain"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.3,
+    "source": null,
+    "value": "Germany"
+   },
+   "gtin": {
+    "confidence": 0.85,
+    "source": "p31-r1",
+    "value": "2255337362699"
+   },
+   "manufacturer": {
+    "confidence": 0.5,
+    "source": "p31-r1",
+    "value": "arden precision co"
+   },
+   "mpn": {
+    "confidence": 0.85,
+    "source": "p31-r2",
+    "value": "PEL-3803A"
+   },
+   "tube-weight-category": {
+    "confidence": 0.35,
+    "source": null,
+    "value": "Ultralight"
+   },
+   "valve-type": {
+    "confidence": 0.6,
+    "source": "p31-r1",
+    "value": "Woods"
+   },
+   "weight": {
+    "confidence": 0.85,
+    "source": "p31-r2",
+    "value": "155 g"
+   }
+  },
+  "record": "p31"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2483,
+    "input_tokens": 4,
+    "output_tokens": 130
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 2483,
+    "cache_write_tokens": 1773,
+    "input_tokens": 2,
+    "output_tokens": 200
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 4256,
+    "cache_write_tokens": 1393,
+    "input_tokens": 2,
+    "output_tokens": 101
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 5649,
+    "cache_write_tokens": 910,
+    "input_tokens": 2,
+    "output_tokens": 1448
+   }
+  }
+ ],
+ "record": "p31",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Pellow Loop S inner tube 700x28-35 PEL-3803A"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Pellow Loop S inner tube specifications weight valve"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p31-r1"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p31-r2"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "query": "Pellow Loop S inner tube manufacturer official"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Pellow inner tube Loop S PEL-3803A Pellow bicycle"
+   },
+   "name": "search"
+  }
+ ],
+ "variant": "K"
+}

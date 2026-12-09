@@ -1,0 +1,140 @@
+{
+ "answer": {
+  "fields": {
+   "color": {
+    "confidence": 0.95,
+    "source": "p19-m",
+    "value": "Black"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.9,
+    "source": "p19-m",
+    "value": "Road"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.97,
+    "source": "p19-m",
+    "value": "Italy"
+   },
+   "cycling-style": {
+    "confidence": 0.95,
+    "source": "p19-m",
+    "value": "Road racing"
+   },
+   "e-bike-speed-rating": {
+    "confidence": 0.7,
+    "source": "p19-m",
+    "value": "Not rated"
+   },
+   "gtin": {
+    "confidence": 0.85,
+    "source": "p19-m",
+    "value": "2115440171796"
+   },
+   "manufacturer": {
+    "confidence": 0.97,
+    "source": "p19-m",
+    "value": "Morrack"
+   },
+   "mpn": {
+    "confidence": 0.97,
+    "source": "p19-m",
+    "value": "MOR-7274B"
+   },
+   "puncture-protection-technology": {
+    "confidence": 0.95,
+    "source": "p19-m",
+    "value": "Kevlar belt"
+   },
+   "tire-bead-type": {
+    "confidence": 0.95,
+    "source": "p19-m",
+    "value": "Rigid"
+   },
+   "tread-pattern-type": {
+    "confidence": 0.6,
+    "source": "p19-m",
+    "value": "All-terrain"
+   },
+   "weight": {
+    "confidence": 0.93,
+    "source": "p19-m",
+    "value": "507 g"
+   }
+  },
+  "record": "p19"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 3119,
+    "cache_write_tokens": 0,
+    "input_tokens": 4,
+    "output_tokens": 131
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 4984,
+    "cache_write_tokens": 0,
+    "input_tokens": 2,
+    "output_tokens": 194
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 6342,
+    "cache_write_tokens": 0,
+    "input_tokens": 2,
+    "output_tokens": 1075
+   }
+  }
+ ],
+ "record": "p19",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Morrack Gravelline S Tubeless Ready tyre 27.5x2.30"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Morrack Gravelline S MOR-7274B"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p19-m"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p19-r2"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p19-r3"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p19-r1"
+   },
+   "name": "fetch"
+  }
+ ],
+ "variant": "R"
+}

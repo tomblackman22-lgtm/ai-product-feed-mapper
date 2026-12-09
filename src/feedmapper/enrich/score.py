@@ -187,11 +187,15 @@ def load_world(data_dir=None) -> tuple[list[dict], dict, dict[str, str]]:
     return records, truth, pages
 
 
-def score_all(answers: dict[str, dict], data_dir=None) -> tuple[list[FieldResult], dict]:
-    """Score one answer per record (a record with no answer keeps its fields unchanged)."""
+def score_all(answers: dict[str, dict], data_dir=None, only=None) -> tuple[list[FieldResult], dict]:
+    """Score one answer per record (a record with no answer keeps its fields unchanged).
+
+    `only` limits scoring to those record ids, e.g. the trial's ten products."""
     records, truth, pages = load_world(data_dir)
     results = []
     for rec in records:
+        if only is not None and rec["id"] not in only:
+            continue
         ans = answers.get(rec["id"], {"record": rec["id"], "fields": {}})
         results += score_record(ans, rec, truth["records"][rec["id"]], pages, truth["pages"])
     return results, summarise(results)

@@ -1,0 +1,125 @@
+{
+ "answer": {
+  "fields": {
+   "color": {
+    "confidence": 0.9,
+    "source": "p09-r1",
+    "value": "Black"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.85,
+    "source": "p09-r1",
+    "value": "Hybrid"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.5,
+    "source": "p09-r1",
+    "value": "Germany"
+   },
+   "gtin": {
+    "confidence": 0.9,
+    "source": "p09-r1",
+    "value": "2183419416469"
+   },
+   "manufacturer": {
+    "confidence": 0.95,
+    "source": "p09-r1",
+    "value": "Corvane"
+   },
+   "mpn": {
+    "confidence": 0.95,
+    "source": "p09-r1",
+    "value": "COR-8364K"
+   },
+   "tube-weight-category": {
+    "confidence": 0.2,
+    "source": null,
+    "value": null
+   },
+   "valve-type": {
+    "confidence": 0.75,
+    "source": "p09-r2",
+    "value": "Presta"
+   },
+   "weight": {
+    "confidence": 0.8,
+    "source": "p09-r1",
+    "value": "94 g"
+   }
+  },
+  "record": "p09"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2412,
+    "input_tokens": 4,
+    "output_tokens": 134
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 2412,
+    "cache_write_tokens": 1756,
+    "input_tokens": 2,
+    "output_tokens": 260
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 4168,
+    "cache_write_tokens": 1245,
+    "input_tokens": 2,
+    "output_tokens": 1373
+   }
+  }
+ ],
+ "record": "p09",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Corvane Airline Sport inner tube 26x1.75-2.125 COR-8364K"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Corvane Airline Sport inner tube presta weight"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p09-r1"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p09-r2"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p09-r3"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p09-dm"
+   },
+   "name": "fetch"
+  }
+ ],
+ "variant": "R"
+}

@@ -1,0 +1,93 @@
+{
+ "answer": {
+  "fields": {
+   "color": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "compatible-bike-type": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "countryOfOrigin": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "cycling-style": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "gtin": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "manufacturer": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "mpn": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "saddle-design": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "saddle-material": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "saddle-mounting-type": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "saddle-padding-material": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "saddle-rail-material": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "target-gender": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "weight": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   }
+  },
+  "record": "p10"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3192,
+    "input_tokens": 4,
+    "output_tokens": 825
+   }
+  }
+ ],
+ "record": "p10",
+ "status": "submitted",
+ "tool_calls": [],
+ "variant": "N"
+}

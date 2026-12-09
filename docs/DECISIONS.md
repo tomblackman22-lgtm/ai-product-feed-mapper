@@ -275,3 +275,56 @@ the project now instead of finishing the held-out test. The new plan is `docs/PL
 against truth known by construction on a synthetic offline web, so no owner answer key is needed.
 The development mapping results stand, labelled as development figures only. The 41 held-out
 answers written before the switch are not used.
+
+## Phase 5 (9 Dec 2026)
+
+**D25 The agent's loop.** For each record the model gets two tools, `search` and `fetch`, over the
+synthetic web, and submits through a third, `submit_enrichment`. That tool's schema is strict and
+lists exactly the record's wanted fields. Opus 5.5 rejects forced tool choice, so the instructions
+ask for the submit call, and a turn that ends without it gets up to two reminders. A product gets at
+most 16 model calls. Each assistant turn goes back exactly as it came, thinking included.
+Automatic prompt caching keeps the earlier turns cheap. The allowed values for each attribute are
+in the prompt, as a person doing the job would be given them; the truth never is. A static test
+checks that the agent and its tools import nothing that knows the truth.
+
+**D26 The no-research baseline is the same agent without the two web tools.** The instructions,
+record and submit tool are identical, so the only difference is looking things up (hypothesis E4,
+rule E3).
+
+**D27 The plan's cost estimate was too low.** `feedmapper enrich estimate`, using generous
+assumptions (8 calls a product, 2,000 output tokens a call), puts the 10-product research trial at
+about £3.81 and a full research run (40 products × 3) at about £46: far past the cap, against the
+plan's £6–11. The plan underestimated output and thinking per call. The trial measures the real
+figure. A decision on the full runs (fewer products or repeats, a cheaper model, or a higher cap)
+waits for that measurement and the owner. Each product is checked against the cap before it is paid
+for, using its upper bound.
+
+**D28 Enrichment runs on Haiku 5.5 (owner, 9 Dec 2026).** After D27, the owner chose the cheapest
+option. Haiku 5.5 costs $0.10 / $0.50 per million tokens against Opus 5.5's $4 / $20, so the same
+estimate gives about £0.10 for the research trial and about £1.14 for a full research run (at most
+£3.54). Enrichment has its own model setting (`enrich.model` in config/settings.yaml); the mapper
+keeps Opus 5.5, so the Phase 1–3 mapping results are unchanged. The results are reported as Haiku
+5.5 results: a weaker model may fill fewer fields or pick the decoy more often. That is part of
+what the runs measure, not a reason to change the targets in PLAN §10.
+
+**D29 The submit tool uses plain strings, with "" for unknown.** The first trial calls were
+rejected with a 400. Strict tool schemas may have at most 16 union-typed parameters, and
+`string | null` for each field's value and source gave a 10-field product 20. Records want up to 14
+fields. Value and source are now plain strings, and an empty string means "not established".
+`clean_answer` already turns blank strings into null, so scoring is unchanged. A test checks that
+the schema for the largest record has no union types.
+
+**D30 Variant K: keep given values that cannot be confirmed (owner, 9 Dec 2026).** The full runs
+missed E2 (harm). Nearly all the harm was the research agent blanking correct given values that no
+page confirms, because the instructions said to return "" whenever a value cannot be established
+and said nothing about values already in the record. Variant K is R plus one paragraph: keep such
+a value unchanged, with low confidence and no source, so the review threshold sends it to a person
+instead of deleting it. That is the only change (rule E3; a test checks the prompts differ by exactly
+that paragraph). K gets the same trial and full runs as R, and is reported next to R, not in place of
+it. Expected side effect: kept values carry no source, so K's citation rate counts them as uncited
+and will drop. That reflects the choice, not a fault.
+
+**D31 Carry variant K forward (9 Dec 2026).** K cut harm by about two thirds against R, with fill,
+correction and look-alike results unchanged, so later phases use K. E2 is still not met: a few
+correct values are still blanked, and the sample is too small to prove a rate that low. Both are
+reported as measured in docs/EVALUATION.md, section 8.

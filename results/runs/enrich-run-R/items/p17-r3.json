@@ -1,0 +1,125 @@
+{
+ "answer": {
+  "fields": {
+   "chain-coating-finish": {
+    "confidence": 0.9,
+    "source": "p17-m",
+    "value": "None"
+   },
+   "chain-connection-type": {
+    "confidence": 0.9,
+    "source": "p17-m",
+    "value": "Rivet"
+   },
+   "color": {
+    "confidence": 0.7,
+    "source": "p17-m",
+    "value": "Black"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.9,
+    "source": "p17-m",
+    "value": "Road"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.75,
+    "source": "p17-m",
+    "value": "United Kingdom"
+   },
+   "gtin": {
+    "confidence": 0.9,
+    "source": "p17-m",
+    "value": "2871284487409"
+   },
+   "manufacturer": {
+    "confidence": 0.85,
+    "source": "p17-m",
+    "value": "Veloran Ltd"
+   },
+   "mpn": {
+    "confidence": 0.95,
+    "source": "p17-m",
+    "value": "VEL-8414E"
+   },
+   "weight": {
+    "confidence": 0.85,
+    "source": "p17-m",
+    "value": "247 g"
+   }
+  },
+  "record": "p17"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 2498,
+    "cache_write_tokens": 0,
+    "input_tokens": 4,
+    "output_tokens": 122
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 4060,
+    "cache_write_tokens": 0,
+    "input_tokens": 2,
+    "output_tokens": 194
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 5090,
+    "cache_write_tokens": 0,
+    "input_tokens": 2,
+    "output_tokens": 571
+   }
+  }
+ ],
+ "record": "p17",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Veloran Drive S Chain 118L VEL-8414E"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Veloran Components Drive S chain 118 links"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p17-m"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p17-r1"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p17-r3"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p17-r2"
+   },
+   "name": "fetch"
+  }
+ ],
+ "variant": "R"
+}

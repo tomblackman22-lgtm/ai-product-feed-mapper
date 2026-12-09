@@ -1,0 +1,68 @@
+{
+ "answer": {
+  "fields": {
+   "color": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "compatible-bike-type": {
+    "confidence": 0.7,
+    "source": null,
+    "value": "Mountain"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.5,
+    "source": null,
+    "value": "China"
+   },
+   "gtin": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "manufacturer": {
+    "confidence": 0.6,
+    "source": null,
+    "value": "Corvane"
+   },
+   "mpn": {
+    "confidence": 0.5,
+    "source": null,
+    "value": "COR-8364K"
+   },
+   "tube-weight-category": {
+    "confidence": 0.4,
+    "source": null,
+    "value": "Ultralight"
+   },
+   "valve-type": {
+    "confidence": 0.5,
+    "source": null,
+    "value": "Presta"
+   },
+   "weight": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   }
+  },
+  "record": "p09"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2163,
+    "input_tokens": 4,
+    "output_tokens": 901
+   }
+  }
+ ],
+ "record": "p09",
+ "status": "submitted",
+ "tool_calls": [],
+ "variant": "N"
+}

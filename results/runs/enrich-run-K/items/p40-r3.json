@@ -1,0 +1,178 @@
+{
+ "answer": {
+  "fields": {
+   "bicycle-pedal-type": {
+    "confidence": 0.7,
+    "source": "p40-r1",
+    "value": "Platform/flat"
+   },
+   "color": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "compatible-bike-type": {
+    "confidence": 0.85,
+    "source": "p40-r1",
+    "value": "Road"
+   },
+   "compatible-cleat-system": {
+    "confidence": 0.5,
+    "source": null,
+    "value": "Flat / no cleat"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.8,
+    "source": "p40-r2",
+    "value": "China"
+   },
+   "gtin": {
+    "confidence": 0.2,
+    "source": null,
+    "value": "2975361806036"
+   },
+   "manufacturer": {
+    "confidence": 0.3,
+    "source": null,
+    "value": "Quenby Cycle Works"
+   },
+   "material": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "mpn": {
+    "confidence": 0.6,
+    "source": "p40-r2",
+    "value": "QUE-4816J"
+   },
+   "pedal-spindle-material": {
+    "confidence": 0.85,
+    "source": "p40-r2",
+    "value": "Stainless steel"
+   },
+   "pedal-spindle-thread-size": {
+    "confidence": 0.85,
+    "source": "p40-r2",
+    "value": "1/2 inch"
+   },
+   "weight": {
+    "confidence": 0.8,
+    "source": "p40-r2",
+    "value": "251 g"
+   }
+  },
+  "record": "p40"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 3952,
+    "cache_write_tokens": 0,
+    "input_tokens": 4,
+    "output_tokens": 126
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 3952,
+    "cache_write_tokens": 1642,
+    "input_tokens": 2,
+    "output_tokens": 151
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 5594,
+    "cache_write_tokens": 1331,
+    "input_tokens": 2,
+    "output_tokens": 166
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 6925,
+    "cache_write_tokens": 996,
+    "input_tokens": 2,
+    "output_tokens": 155
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 7921,
+    "cache_write_tokens": 1691,
+    "input_tokens": 2,
+    "output_tokens": 1345
+   }
+  }
+ ],
+ "record": "p40",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Quenby Grip X pedals"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Quenby Cycle Works Grip X pedal specifications"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p40-r1"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p40-r2"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "query": "Quenby QUE-4816J"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "https://quenby.example/products/que-4816j"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "query": "Quenby Grip X platform pedals 1/2 inch stainless spindle manufacturer"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "2975361806036 pedals"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Quenby Grip X pedals colour weight Quenby Cycle Works"
+   },
+   "name": "search"
+  }
+ ],
+ "variant": "K"
+}

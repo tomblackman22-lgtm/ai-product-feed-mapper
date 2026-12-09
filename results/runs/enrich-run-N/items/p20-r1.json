@@ -1,0 +1,68 @@
+{
+ "answer": {
+  "fields": {
+   "color": {
+    "confidence": 0.5,
+    "source": null,
+    "value": "Black"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.8,
+    "source": null,
+    "value": "Mountain"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "gtin": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "manufacturer": {
+    "confidence": 0.5,
+    "source": null,
+    "value": "Skerrow"
+   },
+   "mpn": {
+    "confidence": 0.5,
+    "source": null,
+    "value": "SKE-7251E"
+   },
+   "tube-weight-category": {
+    "confidence": 0.4,
+    "source": null,
+    "value": "Standard"
+   },
+   "valve-type": {
+    "confidence": 0.2,
+    "source": null,
+    "value": null
+   },
+   "weight": {
+    "confidence": 0.4,
+    "source": null,
+    "value": "233 g"
+   }
+  },
+  "record": "p20"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2172,
+    "input_tokens": 4,
+    "output_tokens": 1296
+   }
+  }
+ ],
+ "record": "p20",
+ "status": "submitted",
+ "tool_calls": [],
+ "variant": "N"
+}

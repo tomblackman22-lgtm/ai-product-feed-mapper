@@ -1,0 +1,172 @@
+{
+ "answer": {
+  "fields": {
+   "bicycle-pedal-type": {
+    "confidence": 0.55,
+    "source": "p18-r1",
+    "value": "Clipless with platform"
+   },
+   "color": {
+    "confidence": 0.6,
+    "source": "p18-r2",
+    "value": "White"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.4,
+    "source": "p18-r2",
+    "value": "Electric"
+   },
+   "compatible-cleat-system": {
+    "confidence": 0.35,
+    "source": "p18-r2",
+    "value": "Other"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.6,
+    "source": "p18-r1",
+    "value": "China"
+   },
+   "gtin": {
+    "confidence": 0.3,
+    "source": null,
+    "value": "2488282394372"
+   },
+   "manufacturer": {
+    "confidence": 0.8,
+    "source": "p18-r2",
+    "value": "Corvane"
+   },
+   "material": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "mpn": {
+    "confidence": 0.9,
+    "source": "p18-r2",
+    "value": "COR-1859J"
+   },
+   "pedal-spindle-material": {
+    "confidence": 0.6,
+    "source": "p18-r1",
+    "value": "Chromoly steel"
+   },
+   "pedal-spindle-thread-size": {
+    "confidence": 0.9,
+    "source": "p18-r2",
+    "value": "M14"
+   },
+   "weight": {
+    "confidence": 0.3,
+    "source": null,
+    "value": "443 g"
+   }
+  },
+  "record": "p18"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3948,
+    "input_tokens": 4,
+    "output_tokens": 122
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 3948,
+    "cache_write_tokens": 1662,
+    "input_tokens": 2,
+    "output_tokens": 99
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 5610,
+    "cache_write_tokens": 546,
+    "input_tokens": 2,
+    "output_tokens": 139
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 6156,
+    "cache_write_tokens": 1661,
+    "input_tokens": 2,
+    "output_tokens": 170
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 7817,
+    "cache_write_tokens": 997,
+    "input_tokens": 2,
+    "output_tokens": 1493
+   }
+  }
+ ],
+ "record": "p18",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Corvane Clipper Elite pedals COR-1859J"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Corvane Clipper Elite pedals specifications"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p18-r2"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p18-r1"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "query": "Corvane Clipper Elite pedal manufacturer"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Corvane COR-1859J"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "https://corvane.example/products/cor-1859j"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "query": "Corvane Clipper Elite pedals weight gtin 2488282394372"
+   },
+   "name": "search"
+  }
+ ],
+ "variant": "K"
+}

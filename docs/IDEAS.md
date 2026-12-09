@@ -18,3 +18,10 @@
   answers, so it is a separate project. Related needs from the same notes: more than one price
   field (RRP with a sale price, and the sale's dates), a cost-price field hidden from customers, and
   custom attributes for fields the schema lacks.
+
+## A harder synthetic web (from the Phase 5 trial, 9 Dec 2026)
+The research trial scored 51/51 with no decoy picked, so the test world may be too easy to separate
+good agents from great ones. A harder version could hide some values only on retailer pages that
+disagree with each other, leave the manufacturer page out for some products, or make decoy pages
+rank first. The planned runs stay on the current world (agreed before any results), so this would be
+a second, separately reported world.

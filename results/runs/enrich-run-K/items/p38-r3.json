@@ -1,0 +1,125 @@
+{
+ "answer": {
+  "fields": {
+   "chainring-shape": {
+    "confidence": 0.95,
+    "source": "p38-m",
+    "value": "Oval"
+   },
+   "color": {
+    "confidence": 0.8,
+    "source": "p38-m",
+    "value": "Silver"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.95,
+    "source": "p38-m",
+    "value": "Downhill"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.96,
+    "source": "p38-m",
+    "value": "Italy"
+   },
+   "drivetrain-speed-compatibility": {
+    "confidence": 0.93,
+    "source": "p38-m",
+    "value": "11-speed"
+   },
+   "gtin": {
+    "confidence": 0.96,
+    "source": "p38-m",
+    "value": "2360221289553"
+   },
+   "manufacturer": {
+    "confidence": 0.97,
+    "source": "p38-m",
+    "value": "Corvane"
+   },
+   "mpn": {
+    "confidence": 0.97,
+    "source": "p38-m",
+    "value": "COR-6398E"
+   },
+   "weight": {
+    "confidence": 0.95,
+    "source": "p38-m",
+    "value": "83 g"
+   }
+  },
+  "record": "p38"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 2568,
+    "cache_write_tokens": 0,
+    "input_tokens": 4,
+    "output_tokens": 124
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 4222,
+    "cache_write_tokens": 0,
+    "input_tokens": 2,
+    "output_tokens": 194
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 5290,
+    "cache_write_tokens": 0,
+    "input_tokens": 2,
+    "output_tokens": 567
+   }
+  }
+ ],
+ "record": "p38",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Corvane Crest Elite Chainring 52T COR-6398E"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Corvane Crest Elite chainring 52T"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p38-m"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p38-r1"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p38-r2"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p38-r3"
+   },
+   "name": "fetch"
+  }
+ ],
+ "variant": "K"
+}

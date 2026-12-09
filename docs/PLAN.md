@@ -188,7 +188,9 @@ yes.
 | 8 | Docs | No |
 | 9 | Pre-publication check (owner), HANDBACK.md | No |
 
-**Cost.** Each product takes several model turns, so runs cost more than mapping did. A rough
-estimate on Opus 5.5 with caching, for 30 products × 3 repeats, is £6–11. With £12.82 left under the
-cap, the 10-product trial measures the real cost before any full run. If the runs would take total
-spend past £15, I stop and ask; the fallbacks are fewer products, or Sonnet 5.5 at half the price.
+**Cost.** Each product takes several model turns, so runs cost more than mapping did. The first
+estimate here (£6–11 on Opus 5.5) was far too low: `feedmapper enrich estimate` put a full research
+run on Opus at about £46 (D27). Enrichment therefore runs on Haiku 5.5, the cheapest current model
+(D28): about £0.10 for the research trial and £1.14 for a full research run (40 products × 3). The
+10-product trial measures the real cost before any full run. If the runs would take total spend past
+£15, I stop and ask.

@@ -1,0 +1,140 @@
+{
+ "answer": {
+  "fields": {
+   "color": {
+    "confidence": 0.93,
+    "source": "p08-m",
+    "value": "Black"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.8,
+    "source": "p08-m",
+    "value": "Road"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.9,
+    "source": "p08-m",
+    "value": "Portugal"
+   },
+   "cycling-style": {
+    "confidence": 0.85,
+    "source": "p08-m",
+    "value": "Cross-country cycling"
+   },
+   "e-bike-speed-rating": {
+    "confidence": 0.93,
+    "source": "p08-m",
+    "value": "E50"
+   },
+   "gtin": {
+    "confidence": 0.95,
+    "source": "p08-m",
+    "value": "2424776912936"
+   },
+   "manufacturer": {
+    "confidence": 0.97,
+    "source": "p08-m",
+    "value": "Brightling"
+   },
+   "mpn": {
+    "confidence": 0.97,
+    "source": "p08-m",
+    "value": "BRI-9194E"
+   },
+   "puncture-protection-technology": {
+    "confidence": 0.93,
+    "source": "p08-m",
+    "value": "Kevlar belt"
+   },
+   "tire-bead-type": {
+    "confidence": 0.85,
+    "source": "p08-m",
+    "value": "Folding"
+   },
+   "tread-pattern-type": {
+    "confidence": 0.9,
+    "source": "p08-m",
+    "value": "Knobby"
+   },
+   "weight": {
+    "confidence": 0.95,
+    "source": "p08-m",
+    "value": "748 g"
+   }
+  },
+  "record": "p08"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3175,
+    "input_tokens": 4,
+    "output_tokens": 154
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 3175,
+    "cache_write_tokens": 1822,
+    "input_tokens": 2,
+    "output_tokens": 194
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 4997,
+    "cache_write_tokens": 1301,
+    "input_tokens": 2,
+    "output_tokens": 867
+   }
+  }
+ ],
+ "record": "p08",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Brightling Trace Sport Tubeless Ready Tyre 700x28 BRI-9194E"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Brightling Trace Sport tyre 700x28 specifications"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p08-m"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p08-r3"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p08-r2"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p08-r1"
+   },
+   "name": "fetch"
+  }
+ ],
+ "variant": "K"
+}

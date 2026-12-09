@@ -1,0 +1,83 @@
+{
+ "answer": {
+  "fields": {
+   "actuation-mechanism": {
+    "confidence": 0.45,
+    "source": "p14",
+    "value": "Mechanical cable"
+   },
+   "bicycle-brake-type": {
+    "confidence": 0.55,
+    "source": "p14",
+    "value": "Disc"
+   },
+   "brake-lever-pull-type": {
+    "confidence": 0.5,
+    "source": "p14",
+    "value": "Short pull"
+   },
+   "color": {
+    "confidence": 0.7,
+    "source": "p14",
+    "value": "Black"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "gtin": {
+    "confidence": 0.1,
+    "source": null,
+    "value": null
+   },
+   "hydraulic-fluid-type": {
+    "confidence": 0.2,
+    "source": null,
+    "value": null
+   },
+   "intended-handlebar-style": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "manufacturer": {
+    "confidence": 0.6,
+    "source": "p14",
+    "value": "Tarnwick"
+   },
+   "mpn": {
+    "confidence": 0.6,
+    "source": "p14",
+    "value": "TAR-1190C"
+   },
+   "reach-adjustment-type": {
+    "confidence": 0.5,
+    "source": "p14",
+    "value": "Tool-free"
+   },
+   "weight": {
+    "confidence": 0.5,
+    "source": "p14",
+    "value": "104 g"
+   }
+  },
+  "record": "p14"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 2881,
+    "cache_write_tokens": 0,
+    "input_tokens": 4,
+    "output_tokens": 1792
+   }
+  }
+ ],
+ "record": "p14",
+ "status": "submitted",
+ "tool_calls": [],
+ "variant": "N"
+}

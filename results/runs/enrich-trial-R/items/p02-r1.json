@@ -1,0 +1,135 @@
+{
+ "answer": {
+  "fields": {
+   "bicycle-brake-type": {
+    "confidence": 0.93,
+    "source": "p02-m",
+    "value": "Hydraulic disc"
+   },
+   "color": {
+    "confidence": 0.95,
+    "source": "p02-m",
+    "value": "Black"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.93,
+    "source": "p02-m",
+    "value": "Hybrid"
+   },
+   "compatible-brake-pad": {
+    "confidence": 0.93,
+    "source": "p02-m",
+    "value": "Resin/organic pads only"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.96,
+    "source": "p02-m",
+    "value": "Italy"
+   },
+   "gtin": {
+    "confidence": 0.95,
+    "source": "p02-m",
+    "value": "2290784547480"
+   },
+   "manufacturer": {
+    "confidence": 0.97,
+    "source": "p02-m",
+    "value": "Brightling"
+   },
+   "mpn": {
+    "confidence": 0.97,
+    "source": "p02-m",
+    "value": "BRI-5814F"
+   },
+   "rotor-construction-type": {
+    "confidence": 0.94,
+    "source": "p02-m",
+    "value": "One-piece"
+   },
+   "rotor-mounting-interface": {
+    "confidence": 0.94,
+    "source": "p02-m",
+    "value": "Center lock (external lockring)"
+   },
+   "weight": {
+    "confidence": 0.95,
+    "source": "p02-m",
+    "value": "181 g"
+   }
+  },
+  "record": "p02"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2887,
+    "input_tokens": 4,
+    "output_tokens": 143
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 2887,
+    "cache_write_tokens": 1762,
+    "input_tokens": 2,
+    "output_tokens": 194
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 4649,
+    "cache_write_tokens": 1239,
+    "input_tokens": 2,
+    "output_tokens": 659
+   }
+  }
+ ],
+ "record": "p02",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Brightling Orbit Comp Disc Rotor 140mm BRI-5814F"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Brightling Orbit Comp disc brake rotor"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p02-m"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p02-r2"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p02-r1"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p02-r3"
+   },
+   "name": "fetch"
+  }
+ ],
+ "variant": "R"
+}

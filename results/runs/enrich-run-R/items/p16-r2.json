@@ -1,0 +1,119 @@
+{
+ "answer": {
+  "fields": {
+   "chainring-shape": {
+    "confidence": 0.92,
+    "source": "p16-m",
+    "value": "Oval"
+   },
+   "color": {
+    "confidence": 0.9,
+    "source": "p16-m",
+    "value": "Silver"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.9,
+    "source": "p16-m",
+    "value": "Road"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.85,
+    "source": "p16-m",
+    "value": "Taiwan"
+   },
+   "drivetrain-speed-compatibility": {
+    "confidence": 0.8,
+    "source": "p16-m",
+    "value": "Single-speed"
+   },
+   "gtin": {
+    "confidence": 0.97,
+    "source": "p16-m",
+    "value": "2943122635522"
+   },
+   "manufacturer": {
+    "confidence": 0.9,
+    "source": "p16-m",
+    "value": "Arden Precision Co"
+   },
+   "mpn": {
+    "confidence": 0.97,
+    "source": "p16-m",
+    "value": "PEL-7573B"
+   },
+   "weight": {
+    "confidence": 0.85,
+    "source": "p16-m",
+    "value": "99 g"
+   }
+  },
+  "record": "p16"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 2488,
+    "cache_write_tokens": 0,
+    "input_tokens": 4,
+    "output_tokens": 123
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 2488,
+    "cache_write_tokens": 1651,
+    "input_tokens": 2,
+    "output_tokens": 146
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 4139,
+    "cache_write_tokens": 871,
+    "input_tokens": 2,
+    "output_tokens": 749
+   }
+  }
+ ],
+ "record": "p16",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Pellow Spoke X Chainring 50T PEL-7573B"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Pellow Spoke X chainring 50T"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p16-m"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p16-r2"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p16-r1"
+   },
+   "name": "fetch"
+  }
+ ],
+ "variant": "R"
+}

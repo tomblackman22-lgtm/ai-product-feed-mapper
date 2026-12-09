@@ -1,0 +1,1617 @@
+{
+ "run": "run",
+ "variant": "K",
+ "repeats": [
+  {
+   "fields": 416,
+   "outcomes": {
+    "corrected": 55,
+    "filled_right": 174,
+    "filled_wrong": 1,
+    "kept": 169,
+    "kept_wrong": 4,
+    "left_blank": 10,
+    "lost": 3
+   },
+   "fill": {
+    "k": 174,
+    "n": 185,
+    "rate": 0.9405,
+    "wilson95": [
+     0.8967,
+     0.9665
+    ]
+   },
+   "fill_findable": {
+    "k": 173,
+    "n": 177,
+    "rate": 0.9774,
+    "wilson95": [
+     0.9433,
+     0.9912
+    ]
+   },
+   "fill_precision": {
+    "k": 174,
+    "n": 175,
+    "rate": 0.9943,
+    "wilson95": [
+     0.9683,
+     0.999
+    ]
+   },
+   "correction": {
+    "k": 55,
+    "n": 59,
+    "rate": 0.9322,
+    "wilson95": [
+     0.8382,
+     0.9733
+    ]
+   },
+   "harm": {
+    "k": 3,
+    "n": 172,
+    "rate": 0.0174,
+    "wilson95": [
+     0.0059,
+     0.05
+    ]
+   },
+   "wrong_product": {
+    "k": 0,
+    "n": 208,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0181
+    ]
+   },
+   "left_blank": {
+    "k": 10,
+    "n": 185,
+    "rate": 0.0541,
+    "wilson95": [
+     0.0296,
+     0.0966
+    ]
+   },
+   "citation_valid": {
+    "k": 391,
+    "n": 403,
+    "rate": 0.9702,
+    "wilson95": [
+     0.9487,
+     0.9829
+    ]
+   },
+   "confidence": {
+    "curve": [
+     {
+      "threshold": 0.0,
+      "accepted": {
+       "k": 398,
+       "n": 403,
+       "rate": 0.9876,
+       "wilson95": [
+        0.9713,
+        0.9947
+       ]
+      },
+      "fill_coverage": {
+       "k": 174,
+       "n": 177,
+       "rate": 0.9831,
+       "wilson95": [
+        0.9514,
+        0.9942
+       ]
+      }
+     },
+     {
+      "threshold": 0.05,
+      "accepted": {
+       "k": 398,
+       "n": 403,
+       "rate": 0.9876,
+       "wilson95": [
+        0.9713,
+        0.9947
+       ]
+      },
+      "fill_coverage": {
+       "k": 174,
+       "n": 177,
+       "rate": 0.9831,
+       "wilson95": [
+        0.9514,
+        0.9942
+       ]
+      }
+     },
+     {
+      "threshold": 0.1,
+      "accepted": {
+       "k": 398,
+       "n": 403,
+       "rate": 0.9876,
+       "wilson95": [
+        0.9713,
+        0.9947
+       ]
+      },
+      "fill_coverage": {
+       "k": 174,
+       "n": 177,
+       "rate": 0.9831,
+       "wilson95": [
+        0.9514,
+        0.9942
+       ]
+      }
+     },
+     {
+      "threshold": 0.15,
+      "accepted": {
+       "k": 398,
+       "n": 403,
+       "rate": 0.9876,
+       "wilson95": [
+        0.9713,
+        0.9947
+       ]
+      },
+      "fill_coverage": {
+       "k": 174,
+       "n": 177,
+       "rate": 0.9831,
+       "wilson95": [
+        0.9514,
+        0.9942
+       ]
+      }
+     },
+     {
+      "threshold": 0.2,
+      "accepted": {
+       "k": 398,
+       "n": 403,
+       "rate": 0.9876,
+       "wilson95": [
+        0.9713,
+        0.9947
+       ]
+      },
+      "fill_coverage": {
+       "k": 174,
+       "n": 177,
+       "rate": 0.9831,
+       "wilson95": [
+        0.9514,
+        0.9942
+       ]
+      }
+     },
+     {
+      "threshold": 0.25,
+      "accepted": {
+       "k": 398,
+       "n": 403,
+       "rate": 0.9876,
+       "wilson95": [
+        0.9713,
+        0.9947
+       ]
+      },
+      "fill_coverage": {
+       "k": 174,
+       "n": 177,
+       "rate": 0.9831,
+       "wilson95": [
+        0.9514,
+        0.9942
+       ]
+      }
+     },
+     {
+      "threshold": 0.3,
+      "accepted": {
+       "k": 398,
+       "n": 403,
+       "rate": 0.9876,
+       "wilson95": [
+        0.9713,
+        0.9947
+       ]
+      },
+      "fill_coverage": {
+       "k": 174,
+       "n": 177,
+       "rate": 0.9831,
+       "wilson95": [
+        0.9514,
+        0.9942
+       ]
+      }
+     },
+     {
+      "threshold": 0.35,
+      "accepted": {
+       "k": 392,
+       "n": 394,
+       "rate": 0.9949,
+       "wilson95": [
+        0.9817,
+        0.9986
+       ]
+      },
+      "fill_coverage": {
+       "k": 174,
+       "n": 177,
+       "rate": 0.9831,
+       "wilson95": [
+        0.9514,
+        0.9942
+       ]
+      }
+     },
+     {
+      "threshold": 0.4,
+      "accepted": {
+       "k": 390,
+       "n": 391,
+       "rate": 0.9974,
+       "wilson95": [
+        0.9857,
+        0.9995
+       ]
+      },
+      "fill_coverage": {
+       "k": 174,
+       "n": 177,
+       "rate": 0.9831,
+       "wilson95": [
+        0.9514,
+        0.9942
+       ]
+      }
+     },
+     {
+      "threshold": 0.45,
+      "accepted": {
+       "k": 389,
+       "n": 389,
+       "rate": 1.0,
+       "wilson95": [
+        0.9902,
+        1.0
+       ]
+      },
+      "fill_coverage": {
+       "k": 174,
+       "n": 177,
+       "rate": 0.9831,
+       "wilson95": [
+        0.9514,
+        0.9942
+       ]
+      }
+     },
+     {
+      "threshold": 0.5,
+      "accepted": {
+       "k": 389,
+       "n": 389,
+       "rate": 1.0,
+       "wilson95": [
+        0.9902,
+        1.0
+       ]
+      },
+      "fill_coverage": {
+       "k": 174,
+       "n": 177,
+       "rate": 0.9831,
+       "wilson95": [
+        0.9514,
+        0.9942
+       ]
+      }
+     },
+     {
+      "threshold": 0.55,
+      "accepted": {
+       "k": 382,
+       "n": 382,
+       "rate": 1.0,
+       "wilson95": [
+        0.99,
+        1.0
+       ]
+      },
+      "fill_coverage": {
+       "k": 170,
+       "n": 177,
+       "rate": 0.9605,
+       "wilson95": [
+        0.9206,
+        0.9807
+       ]
+      }
+     },
+     {
+      "threshold": 0.6,
+      "accepted": {
+       "k": 378,
+       "n": 378,
+       "rate": 1.0,
+       "wilson95": [
+        0.9899,
+        1.0
+       ]
+      },
+      "fill_coverage": {
+       "k": 167,
+       "n": 177,
+       "rate": 0.9435,
+       "wilson95": [
+        0.8991,
+        0.969
+       ]
+      }
+     },
+     {
+      "threshold": 0.65,
+      "accepted": {
+       "k": 365,
+       "n": 365,
+       "rate": 1.0,
+       "wilson95": [
+        0.9896,
+        1.0
+       ]
+      },
+      "fill_coverage": {
+       "k": 156,
+       "n": 177,
+       "rate": 0.8814,
+       "wilson95": [
+        0.8254,
+        0.9211
+       ]
+      }
+     },
+     {
+      "threshold": 0.7,
+      "accepted": {
+       "k": 364,
+       "n": 364,
+       "rate": 1.0,
+       "wilson95": [
+        0.9896,
+        1.0
+       ]
+      },
+      "fill_coverage": {
+       "k": 155,
+       "n": 177,
+       "rate": 0.8757,
+       "wilson95": [
+        0.819,
+        0.9165
+       ]
+      }
+     },
+     {
+      "threshold": 0.75,
+      "accepted": {
+       "k": 355,
+       "n": 355,
+       "rate": 1.0,
+       "wilson95": [
+        0.9893,
+        1.0
+       ]
+      },
+      "fill_coverage": {
+       "k": 153,
+       "n": 177,
+       "rate": 0.8644,
+       "wilson95": [
+        0.8062,
+        0.9072
+       ]
+      }
+     },
+     {
+      "threshold": 0.8,
+      "accepted": {
+       "k": 348,
+       "n": 348,
+       "rate": 1.0,
+       "wilson95": [
+        0.9891,
+        1.0
+       ]
+      },
+      "fill_coverage": {
+       "k": 148,
+       "n": 177,
+       "rate": 0.8362,
+       "wilson95": [
+        0.7746,
+        0.8834
+       ]
+      }
+     },
+     {
+      "threshold": 0.85,
+      "accepted": {
+       "k": 319,
+       "n": 319,
+       "rate": 1.0,
+       "wilson95": [
+        0.9881,
+        1.0
+       ]
+      },
+      "fill_coverage": {
+       "k": 136,
+       "n": 177,
+       "rate": 0.7684,
+       "wilson95": [
+        0.7009,
+        0.8244
+       ]
+      }
+     },
+     {
+      "threshold": 0.9,
+      "accepted": {
+       "k": 264,
+       "n": 264,
+       "rate": 1.0,
+       "wilson95": [
+        0.9857,
+        1.0
+       ]
+      },
+      "fill_coverage": {
+       "k": 107,
+       "n": 177,
+       "rate": 0.6045,
+       "wilson95": [
+        0.531,
+        0.6736
+       ]
+      }
+     },
+     {
+      "threshold": 0.95,
+      "accepted": {
+       "k": 122,
+       "n": 122,
+       "rate": 1.0,
+       "wilson95": [
+        0.9695,
+        1.0
+       ]
+      },
+      "fill_coverage": {
+       "k": 31,
+       "n": 177,
+       "rate": 0.1751,
+       "wilson95": [
+        0.1262,
+        0.2379
+       ]
+      }
+     },
+     {
+      "threshold": 1.0,
+      "accepted": {
+       "k": 0,
+       "n": 0,
+       "rate": null,
+       "wilson95": [
+        0.0,
+        1.0
+       ]
+      },
+      "fill_coverage": {
+       "k": 0,
+       "n": 177,
+       "rate": 0.0,
+       "wilson95": [
+        0.0,
+        0.0212
+       ]
+      }
+     }
+    ],
+    "e1_lowest_threshold_at_95pct": 0.0,
+    "e1_fill_coverage_at_that_threshold": 0.9831
+   },
+   "run": {
+    "products": 40,
+    "submitted": 40,
+    "model_calls": 129,
+    "tool_uses": 216
+   }
+  },
+  {
+   "fields": 416,
+   "outcomes": {
+    "corrected": 55,
+    "filled_right": 175,
+    "harmed": 1,
+    "kept": 169,
+    "kept_wrong": 4,
+    "left_blank": 10,
+    "lost": 2
+   },
+   "fill": {
+    "k": 175,
+    "n": 185,
+    "rate": 0.9459,
+    "wilson95": [
+     0.9034,
+     0.9704
+    ]
+   },
+   "fill_findable": {
+    "k": 173,
+    "n": 177,
+    "rate": 0.9774,
+    "wilson95": [
+     0.9433,
+     0.9912
+    ]
+   },
+   "fill_precision": {
+    "k": 175,
+    "n": 175,
+    "rate": 1.0,
+    "wilson95": [
+     0.9785,
+     1.0
+    ]
+   },
+   "correction": {
+    "k": 55,
+    "n": 59,
+    "rate": 0.9322,
+    "wilson95": [
+     0.8382,
+     0.9733
+    ]
+   },
+   "harm": {
+    "k": 3,
+    "n": 172,
+    "rate": 0.0174,
+    "wilson95": [
+     0.0059,
+     0.05
+    ]
+   },
+   "wrong_product": {
+    "k": 0,
+    "n": 207,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0182
+    ]
+   },
+   "left_blank": {
+    "k": 10,
+    "n": 185,
+    "rate": 0.0541,
+    "wilson95": [
+     0.0296,
+     0.0966
+    ]
+   },
+   "citation_valid": {
+    "k": 392,
+    "n": 404,
+    "rate": 0.9703,
+    "wilson95": [
+     0.9488,
+     0.9829
+    ]
+   },
+   "confidence": {
+    "curve": [
+     {
+      "threshold": 0.0,
+      "accepted": {
+       "k": 399,
+       "n": 404,
+       "rate": 0.9876,
+       "wilson95": [
+        0.9714,
+        0.9947
+       ]
+      },
+      "fill_coverage": {
+       "k": 175,
+       "n": 177,
+       "rate": 0.9887,
+       "wilson95": [
+        0.9597,
+        0.9969
+       ]
+      }
+     },
+     {
+      "threshold": 0.05,
+      "accepted": {
+       "k": 399,
+       "n": 404,
+       "rate": 0.9876,
+       "wilson95": [
+        0.9714,
+        0.9947
+       ]
+      },
+      "fill_coverage": {
+       "k": 175,
+       "n": 177,
+       "rate": 0.9887,
+       "wilson95": [
+        0.9597,
+        0.9969
+       ]
+      }
+     },
+     {
+      "threshold": 0.1,
+      "accepted": {
+       "k": 399,
+       "n": 404,
+       "rate": 0.9876,
+       "wilson95": [
+        0.9714,
+        0.9947
+       ]
+      },
+      "fill_coverage": {
+       "k": 175,
+       "n": 177,
+       "rate": 0.9887,
+       "wilson95": [
+        0.9597,
+        0.9969
+       ]
+      }
+     },
+     {
+      "threshold": 0.15,
+      "accepted": {
+       "k": 399,
+       "n": 404,
+       "rate": 0.9876,
+       "wilson95": [
+        0.9714,
+        0.9947
+       ]
+      },
+      "fill_coverage": {
+       "k": 175,
+       "n": 177,
+       "rate": 0.9887,
+       "wilson95": [
+        0.9597,
+        0.9969
+       ]
+      }
+     },
+     {
+      "threshold": 0.2,
+      "accepted": {
+       "k": 399,
+       "n": 404,
+       "rate": 0.9876,
+       "wilson95": [
+        0.9714,
+        0.9947
+       ]
+      },
+      "fill_coverage": {
+       "k": 175,
+       "n": 177,
+       "rate": 0.9887,
+       "wilson95": [
+        0.9597,
+        0.9969
+       ]
+      }
+     },
+     {
+      "threshold": 0.25,
+      "accepted": {
+       "k": 399,
+       "n": 403,
+       "rate": 0.9901,
+       "wilson95": [
+        0.9748,
+        0.9961
+       ]
+      },
+      "fill_coverage": {
+       "k": 175,
+       "n": 177,
+       "rate": 0.9887,
+       "wilson95": [
+        0.9597,
+        0.9969
+       ]
+      }
+     },
+     {
+      "threshold": 0.3,
+      "accepted": {
+       "k": 399,
+       "n": 403,
+       "rate": 0.9901,
+       "wilson95": [
+        0.9748,
+        0.9961
+       ]
+      },
+      "fill_coverage": {
+       "k": 175,
+       "n": 177,
+       "rate": 0.9887,
+       "wilson95": [
+        0.9597,
+        0.9969
+       ]
+      }
+     },
+     {
+      "threshold": 0.35,
+      "accepted": {
+       "k": 396,
+       "n": 398,
+       "rate": 0.995,
+       "wilson95": [
+        0.9819,
+        0.9986
+       ]
+      },
+      "fill_coverage": {
+       "k": 175,
+       "n": 177,
+       "rate": 0.9887,
+       "wilson95": [
+        0.9597,
+        0.9969
+       ]
+      }
+     },
+     {
+      "threshold": 0.4,
+      "accepted": {
+       "k": 396,
+       "n": 398,
+       "rate": 0.995,
+       "wilson95": [
+        0.9819,
+        0.9986
+       ]
+      },
+      "fill_coverage": {
+       "k": 175,
+       "n": 177,
+       "rate": 0.9887,
+       "wilson95": [
+        0.9597,
+        0.9969
+       ]
+      }
+     },
+     {
+      "threshold": 0.45,
+      "accepted": {
+       "k": 392,
+       "n": 392,
+       "rate": 1.0,
+       "wilson95": [
+        0.9903,
+        1.0
+       ]
+      },
+      "fill_coverage": {
+       "k": 175,
+       "n": 177,
+       "rate": 0.9887,
+       "wilson95": [
+        0.9597,
+        0.9969
+       ]
+      }
+     },
+     {
+      "threshold": 0.5,
+      "accepted": {
+       "k": 391,
+       "n": 391,
+       "rate": 1.0,
+       "wilson95": [
+        0.9903,
+        1.0
+       ]
+      },
+      "fill_coverage": {
+       "k": 174,
+       "n": 177,
+       "rate": 0.9831,
+       "wilson95": [
+        0.9514,
+        0.9942
+       ]
+      }
+     },
+     {
+      "threshold": 0.55,
+      "accepted": {
+       "k": 382,
+       "n": 382,
+       "rate": 1.0,
+       "wilson95": [
+        0.99,
+        1.0
+       ]
+      },
+      "fill_coverage": {
+       "k": 169,
+       "n": 177,
+       "rate": 0.9548,
+       "wilson95": [
+        0.9134,
+        0.9769
+       ]
+      }
+     },
+     {
+      "threshold": 0.6,
+      "accepted": {
+       "k": 382,
+       "n": 382,
+       "rate": 1.0,
+       "wilson95": [
+        0.99,
+        1.0
+       ]
+      },
+      "fill_coverage": {
+       "k": 169,
+       "n": 177,
+       "rate": 0.9548,
+       "wilson95": [
+        0.9134,
+        0.9769
+       ]
+      }
+     },
+     {
+      "threshold": 0.65,
+      "accepted": {
+       "k": 365,
+       "n": 365,
+       "rate": 1.0,
+       "wilson95": [
+        0.9896,
+        1.0
+       ]
+      },
+      "fill_coverage": {
+       "k": 157,
+       "n": 177,
+       "rate": 0.887,
+       "wilson95": [
+        0.8319,
+        0.9257
+       ]
+      }
+     },
+     {
+      "threshold": 0.7,
+      "accepted": {
+       "k": 364,
+       "n": 364,
+       "rate": 1.0,
+       "wilson95": [
+        0.9896,
+        1.0
+       ]
+      },
+      "fill_coverage": {
+       "k": 156,
+       "n": 177,
+       "rate": 0.8814,
+       "wilson95": [
+        0.8254,
+        0.9211
+       ]
+      }
+     },
+     {
+      "threshold": 0.75,
+      "accepted": {
+       "k": 349,
+       "n": 349,
+       "rate": 1.0,
+       "wilson95": [
+        0.9891,
+        1.0
+       ]
+      },
+      "fill_coverage": {
+       "k": 149,
+       "n": 177,
+       "rate": 0.8418,
+       "wilson95": [
+        0.7809,
+        0.8882
+       ]
+      }
+     },
+     {
+      "threshold": 0.8,
+      "accepted": {
+       "k": 346,
+       "n": 346,
+       "rate": 1.0,
+       "wilson95": [
+        0.989,
+        1.0
+       ]
+      },
+      "fill_coverage": {
+       "k": 148,
+       "n": 177,
+       "rate": 0.8362,
+       "wilson95": [
+        0.7746,
+        0.8834
+       ]
+      }
+     },
+     {
+      "threshold": 0.85,
+      "accepted": {
+       "k": 317,
+       "n": 317,
+       "rate": 1.0,
+       "wilson95": [
+        0.988,
+        1.0
+       ]
+      },
+      "fill_coverage": {
+       "k": 137,
+       "n": 177,
+       "rate": 0.774,
+       "wilson95": [
+        0.707,
+        0.8294
+       ]
+      }
+     },
+     {
+      "threshold": 0.9,
+      "accepted": {
+       "k": 255,
+       "n": 255,
+       "rate": 1.0,
+       "wilson95": [
+        0.9852,
+        1.0
+       ]
+      },
+      "fill_coverage": {
+       "k": 104,
+       "n": 177,
+       "rate": 0.5876,
+       "wilson95": [
+        0.5139,
+        0.6575
+       ]
+      }
+     },
+     {
+      "threshold": 0.95,
+      "accepted": {
+       "k": 145,
+       "n": 145,
+       "rate": 1.0,
+       "wilson95": [
+        0.9742,
+        1.0
+       ]
+      },
+      "fill_coverage": {
+       "k": 39,
+       "n": 177,
+       "rate": 0.2203,
+       "wilson95": [
+        0.1656,
+        0.287
+       ]
+      }
+     },
+     {
+      "threshold": 1.0,
+      "accepted": {
+       "k": 0,
+       "n": 0,
+       "rate": null,
+       "wilson95": [
+        0.0,
+        1.0
+       ]
+      },
+      "fill_coverage": {
+       "k": 0,
+       "n": 177,
+       "rate": 0.0,
+       "wilson95": [
+        0.0,
+        0.0212
+       ]
+      }
+     }
+    ],
+    "e1_lowest_threshold_at_95pct": 0.0,
+    "e1_fill_coverage_at_that_threshold": 0.9887
+   },
+   "run": {
+    "products": 40,
+    "submitted": 40,
+    "model_calls": 132,
+    "tool_uses": 222
+   }
+  },
+  {
+   "fields": 416,
+   "outcomes": {
+    "corrected": 55,
+    "filled_right": 174,
+    "filled_wrong": 1,
+    "kept": 170,
+    "kept_wrong": 4,
+    "left_blank": 10,
+    "lost": 2
+   },
+   "fill": {
+    "k": 174,
+    "n": 185,
+    "rate": 0.9405,
+    "wilson95": [
+     0.8967,
+     0.9665
+    ]
+   },
+   "fill_findable": {
+    "k": 172,
+    "n": 177,
+    "rate": 0.9718,
+    "wilson95": [
+     0.9356,
+     0.9879
+    ]
+   },
+   "fill_precision": {
+    "k": 174,
+    "n": 175,
+    "rate": 0.9943,
+    "wilson95": [
+     0.9683,
+     0.999
+    ]
+   },
+   "correction": {
+    "k": 55,
+    "n": 59,
+    "rate": 0.9322,
+    "wilson95": [
+     0.8382,
+     0.9733
+    ]
+   },
+   "harm": {
+    "k": 2,
+    "n": 172,
+    "rate": 0.0116,
+    "wilson95": [
+     0.0032,
+     0.0414
+    ]
+   },
+   "wrong_product": {
+    "k": 0,
+    "n": 207,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0182
+    ]
+   },
+   "left_blank": {
+    "k": 10,
+    "n": 185,
+    "rate": 0.0541,
+    "wilson95": [
+     0.0296,
+     0.0966
+    ]
+   },
+   "citation_valid": {
+    "k": 389,
+    "n": 404,
+    "rate": 0.9629,
+    "wilson95": [
+     0.9396,
+     0.9774
+    ]
+   },
+   "confidence": {
+    "curve": [
+     {
+      "threshold": 0.0,
+      "accepted": {
+       "k": 399,
+       "n": 404,
+       "rate": 0.9876,
+       "wilson95": [
+        0.9714,
+        0.9947
+       ]
+      },
+      "fill_coverage": {
+       "k": 174,
+       "n": 177,
+       "rate": 0.9831,
+       "wilson95": [
+        0.9514,
+        0.9942
+       ]
+      }
+     },
+     {
+      "threshold": 0.05,
+      "accepted": {
+       "k": 399,
+       "n": 404,
+       "rate": 0.9876,
+       "wilson95": [
+        0.9714,
+        0.9947
+       ]
+      },
+      "fill_coverage": {
+       "k": 174,
+       "n": 177,
+       "rate": 0.9831,
+       "wilson95": [
+        0.9514,
+        0.9942
+       ]
+      }
+     },
+     {
+      "threshold": 0.1,
+      "accepted": {
+       "k": 399,
+       "n": 404,
+       "rate": 0.9876,
+       "wilson95": [
+        0.9714,
+        0.9947
+       ]
+      },
+      "fill_coverage": {
+       "k": 174,
+       "n": 177,
+       "rate": 0.9831,
+       "wilson95": [
+        0.9514,
+        0.9942
+       ]
+      }
+     },
+     {
+      "threshold": 0.15,
+      "accepted": {
+       "k": 399,
+       "n": 404,
+       "rate": 0.9876,
+       "wilson95": [
+        0.9714,
+        0.9947
+       ]
+      },
+      "fill_coverage": {
+       "k": 174,
+       "n": 177,
+       "rate": 0.9831,
+       "wilson95": [
+        0.9514,
+        0.9942
+       ]
+      }
+     },
+     {
+      "threshold": 0.2,
+      "accepted": {
+       "k": 399,
+       "n": 404,
+       "rate": 0.9876,
+       "wilson95": [
+        0.9714,
+        0.9947
+       ]
+      },
+      "fill_coverage": {
+       "k": 174,
+       "n": 177,
+       "rate": 0.9831,
+       "wilson95": [
+        0.9514,
+        0.9942
+       ]
+      }
+     },
+     {
+      "threshold": 0.25,
+      "accepted": {
+       "k": 398,
+       "n": 403,
+       "rate": 0.9876,
+       "wilson95": [
+        0.9713,
+        0.9947
+       ]
+      },
+      "fill_coverage": {
+       "k": 174,
+       "n": 177,
+       "rate": 0.9831,
+       "wilson95": [
+        0.9514,
+        0.9942
+       ]
+      }
+     },
+     {
+      "threshold": 0.3,
+      "accepted": {
+       "k": 398,
+       "n": 403,
+       "rate": 0.9876,
+       "wilson95": [
+        0.9713,
+        0.9947
+       ]
+      },
+      "fill_coverage": {
+       "k": 174,
+       "n": 177,
+       "rate": 0.9831,
+       "wilson95": [
+        0.9514,
+        0.9942
+       ]
+      }
+     },
+     {
+      "threshold": 0.35,
+      "accepted": {
+       "k": 394,
+       "n": 397,
+       "rate": 0.9924,
+       "wilson95": [
+        0.978,
+        0.9974
+       ]
+      },
+      "fill_coverage": {
+       "k": 174,
+       "n": 177,
+       "rate": 0.9831,
+       "wilson95": [
+        0.9514,
+        0.9942
+       ]
+      }
+     },
+     {
+      "threshold": 0.4,
+      "accepted": {
+       "k": 392,
+       "n": 394,
+       "rate": 0.9949,
+       "wilson95": [
+        0.9817,
+        0.9986
+       ]
+      },
+      "fill_coverage": {
+       "k": 174,
+       "n": 177,
+       "rate": 0.9831,
+       "wilson95": [
+        0.9514,
+        0.9942
+       ]
+      }
+     },
+     {
+      "threshold": 0.45,
+      "accepted": {
+       "k": 389,
+       "n": 390,
+       "rate": 0.9974,
+       "wilson95": [
+        0.9856,
+        0.9995
+       ]
+      },
+      "fill_coverage": {
+       "k": 174,
+       "n": 177,
+       "rate": 0.9831,
+       "wilson95": [
+        0.9514,
+        0.9942
+       ]
+      }
+     },
+     {
+      "threshold": 0.5,
+      "accepted": {
+       "k": 387,
+       "n": 388,
+       "rate": 0.9974,
+       "wilson95": [
+        0.9855,
+        0.9995
+       ]
+      },
+      "fill_coverage": {
+       "k": 173,
+       "n": 177,
+       "rate": 0.9774,
+       "wilson95": [
+        0.9433,
+        0.9912
+       ]
+      }
+     },
+     {
+      "threshold": 0.55,
+      "accepted": {
+       "k": 376,
+       "n": 377,
+       "rate": 0.9973,
+       "wilson95": [
+        0.9851,
+        0.9995
+       ]
+      },
+      "fill_coverage": {
+       "k": 163,
+       "n": 177,
+       "rate": 0.9209,
+       "wilson95": [
+        0.8716,
+        0.9523
+       ]
+      }
+     },
+     {
+      "threshold": 0.6,
+      "accepted": {
+       "k": 375,
+       "n": 376,
+       "rate": 0.9973,
+       "wilson95": [
+        0.9851,
+        0.9995
+       ]
+      },
+      "fill_coverage": {
+       "k": 163,
+       "n": 177,
+       "rate": 0.9209,
+       "wilson95": [
+        0.8716,
+        0.9523
+       ]
+      }
+     },
+     {
+      "threshold": 0.65,
+      "accepted": {
+       "k": 359,
+       "n": 359,
+       "rate": 1.0,
+       "wilson95": [
+        0.9894,
+        1.0
+       ]
+      },
+      "fill_coverage": {
+       "k": 151,
+       "n": 177,
+       "rate": 0.8531,
+       "wilson95": [
+        0.7935,
+        0.8977
+       ]
+      }
+     },
+     {
+      "threshold": 0.7,
+      "accepted": {
+       "k": 359,
+       "n": 359,
+       "rate": 1.0,
+       "wilson95": [
+        0.9894,
+        1.0
+       ]
+      },
+      "fill_coverage": {
+       "k": 151,
+       "n": 177,
+       "rate": 0.8531,
+       "wilson95": [
+        0.7935,
+        0.8977
+       ]
+      }
+     },
+     {
+      "threshold": 0.75,
+      "accepted": {
+       "k": 350,
+       "n": 350,
+       "rate": 1.0,
+       "wilson95": [
+        0.9891,
+        1.0
+       ]
+      },
+      "fill_coverage": {
+       "k": 144,
+       "n": 177,
+       "rate": 0.8136,
+       "wilson95": [
+        0.7497,
+        0.8641
+       ]
+      }
+     },
+     {
+      "threshold": 0.8,
+      "accepted": {
+       "k": 345,
+       "n": 345,
+       "rate": 1.0,
+       "wilson95": [
+        0.989,
+        1.0
+       ]
+      },
+      "fill_coverage": {
+       "k": 144,
+       "n": 177,
+       "rate": 0.8136,
+       "wilson95": [
+        0.7497,
+        0.8641
+       ]
+      }
+     },
+     {
+      "threshold": 0.85,
+      "accepted": {
+       "k": 312,
+       "n": 312,
+       "rate": 1.0,
+       "wilson95": [
+        0.9878,
+        1.0
+       ]
+      },
+      "fill_coverage": {
+       "k": 128,
+       "n": 177,
+       "rate": 0.7232,
+       "wilson95": [
+        0.653,
+        0.7838
+       ]
+      }
+     },
+     {
+      "threshold": 0.9,
+      "accepted": {
+       "k": 260,
+       "n": 260,
+       "rate": 1.0,
+       "wilson95": [
+        0.9854,
+        1.0
+       ]
+      },
+      "fill_coverage": {
+       "k": 103,
+       "n": 177,
+       "rate": 0.5819,
+       "wilson95": [
+        0.5083,
+        0.6521
+       ]
+      }
+     },
+     {
+      "threshold": 0.95,
+      "accepted": {
+       "k": 132,
+       "n": 132,
+       "rate": 1.0,
+       "wilson95": [
+        0.9717,
+        1.0
+       ]
+      },
+      "fill_coverage": {
+       "k": 34,
+       "n": 177,
+       "rate": 0.1921,
+       "wilson95": [
+        0.1408,
+        0.2564
+       ]
+      }
+     },
+     {
+      "threshold": 1.0,
+      "accepted": {
+       "k": 0,
+       "n": 0,
+       "rate": null,
+       "wilson95": [
+        0.0,
+        1.0
+       ]
+      },
+      "fill_coverage": {
+       "k": 0,
+       "n": 177,
+       "rate": 0.0,
+       "wilson95": [
+        0.0,
+        0.0212
+       ]
+      }
+     }
+    ],
+    "e1_lowest_threshold_at_95pct": 0.0,
+    "e1_fill_coverage_at_that_threshold": 0.9831
+   },
+   "run": {
+    "products": 40,
+    "submitted": 40,
+    "model_calls": 131,
+    "tool_uses": 223
+   }
+  }
+ ]
+}

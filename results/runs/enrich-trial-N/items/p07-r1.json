@@ -1,0 +1,83 @@
+{
+ "answer": {
+  "fields": {
+   "bicycle-pedal-type": {
+    "confidence": 0.5,
+    "source": null,
+    "value": "Clipless with platform"
+   },
+   "color": {
+    "confidence": 0.6,
+    "source": null,
+    "value": "White"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "compatible-cleat-system": {
+    "confidence": 0.5,
+    "source": null,
+    "value": "Universal"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.5,
+    "source": null,
+    "value": "Taiwan"
+   },
+   "gtin": {
+    "confidence": 0.7,
+    "source": null,
+    "value": "2654578973921"
+   },
+   "manufacturer": {
+    "confidence": 0.6,
+    "source": null,
+    "value": "Corvane"
+   },
+   "material": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "mpn": {
+    "confidence": 0.6,
+    "source": null,
+    "value": "COR-2818B"
+   },
+   "pedal-spindle-material": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "pedal-spindle-thread-size": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "weight": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   }
+  },
+  "record": "p07"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3600,
+    "input_tokens": 4,
+    "output_tokens": 1307
+   }
+  }
+ ],
+ "record": "p07",
+ "status": "submitted",
+ "tool_calls": [],
+ "variant": "N"
+}
