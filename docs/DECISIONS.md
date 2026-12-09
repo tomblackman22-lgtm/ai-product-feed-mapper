@@ -123,3 +123,17 @@ reads and writes in `src/` now name `encoding="utf-8"`, and writes use `newline=
 "`. Two tests
 guard this: one checks the bytes of a generated `COSTS.md`, and one fails on any `read_text`,
 `write_text` or `open` call in `src/` without `encoding=`.
+
+## Phase 1 decisions (9 Dec 2026)
+
+**P1 Target schema: 61 fields,** 28 core fields from schema.org 30.1 and 33 attributes
+from Shopify taxonomy 2026-08, over 10 cycling categories. That is fewer than the planned
+~70 because the taxonomy gives each category few attributes, and categories whose attributes
+duplicate existing ones were left out. Details are in `docs/DATA.md`.
+
+**P2 schema.org source.** The schema.org website is blocked by this environment's network
+policy, so the release file comes from the schema.org project's GitHub repository instead.
+It is the same file, and its checksum is recorded. No network rule was changed for this.
+
+**P3 Gold isolation** is enforced by a static check of every module and by a runtime audit
+hook on `data/gold/`. Later phases run mapper tests inside the hook.
