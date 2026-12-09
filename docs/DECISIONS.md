@@ -328,3 +328,24 @@ and will drop. That reflects the choice, not a fault.
 correction and look-alike results unchanged, so later phases use K. E2 is still not met: a few
 correct values are still blanked, and the sample is too small to prove a rate that low. Both are
 reported as measured in docs/EVALUATION.md, section 8.
+
+**D32 Platform files and their validators follow each platform's published import rules (9 Dec 2026).**
+The three output files are written by plain code. Their columns and rules come from the import
+documentation, read 9 Dec 2026: Shopify (help.shopify.com/en/manual/products/import-export/using-csv),
+WooCommerce (woocommerce.com/document/product-csv-importer-exporter) and Google Merchant Center
+(support.google.com/merchants/answer/7052112). Taxonomy attributes go into Shopify category metafields
+(`product.metafields.shopify.<attribute>`), WooCommerce attributes and Google `product_detail`.
+Manufacturer, part number and country of origin go into custom metafields or `meta:` columns where the
+format has no column of its own. Choices the documents did not settle:
+- the WooCommerce weight header, written as "Weight (kg)", the form its exporter uses;
+- the Google file type, written as tab-separated text.
+
+Categories come from keyword rules on the supplier's category label and product name. A product the
+rules cannot place goes to review, and is written as a draft. Price, stock and SKU come from a synthetic
+offers file that `feedmapper world` writes from the same seed, without disturbing the existing files.
+
+**D33 The Google feed leaves the synthetic barcodes out (9 Dec 2026).** The synthetic barcodes use GS1
+prefix 2 (restricted circulation) so that they can never match a real product (docs/DATA.md). Google does not
+accept that prefix. The Google feed therefore leaves `gtin` empty and identifies each product by brand
+and `mpn`. Shopify and WooCommerce still get the barcode. The validator rejects prefix-2 barcodes, so
+the rule is enforced, not just assumed.

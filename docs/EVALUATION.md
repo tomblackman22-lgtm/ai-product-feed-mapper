@@ -448,6 +448,66 @@ uses it.
 - **The same family wrote the test and took it.** The pages were written by a Claude-built
   generator and read by a Claude model.
 
+## 9. Platform outputs and the review queue (Phase 6, 9 Dec 2026)
+
+`feedmapper publish` turns the enriched records into three import files: a Shopify product CSV, a
+WooCommerce product CSV and a Google Merchant product feed. Plain code writes them; there are no
+model calls and nothing is paid. Price, stock and SKU come from a synthetic supplier offers file,
+because researching prices is not the agent's job.
+
+A value goes out only if the agent gave it at or above the review threshold, and it is readable
+and allowed: a real weight, a barcode with a valid check digit, a country that can be coded, a
+value the taxonomy lists. Everything else goes to `results/outputs/review-queue.csv` with the
+reason. A person writes accept, reject or a replacement value in `data/review/decisions.csv`, and
+the next publish applies it.
+
+Each file is read back and checked against the rules in its platform's import documentation
+(decision D32). A test breaks each rule on purpose and checks that the validator catches it.
+
+<!-- auto:publish-formats -->
+| Platform file | Products | Problems found by its validator |
+|---|---|---|
+| `shopify-products.csv` | 40 | 0 |
+| `woocommerce-products.csv` | 40 | 0 |
+| `google-merchant-products.tsv` | 40 | 0 |
+<!-- /auto:publish-formats -->
+
+Measured against the synthetic truth:
+
+<!-- auto:publish-summary -->
+Source: `enrich-run-K`, run 1; review threshold 0.75.
+
+| Measure | Result |
+|---|---|
+| Published values that are right | 355/355 (100.0%; lower 95% bound 98.9%) |
+| Wanted values published | 355/416 (85.3%) |
+| Values sent to a person | 61 |
+| Of those, the agent's proposal was right | 43 |
+| Products put in the right category | 40/40 (100.0%) |
+| Review decisions applied | 0 |
+<!-- /auto:publish-summary -->
+
+<!-- auto:publish-queue -->
+| Reason sent to a person | Values |
+|---|---|
+| confidence below 0.75 | 48 |
+| no value found | 13 |
+<!-- /auto:publish-queue -->
+
+What this shows and what it does not:
+
+- **The threshold does its job.** Nothing wrong went out in this run, because every wrong value in
+  the K run sat below the threshold or was blank. This is one run of three, on the generous synthetic
+  web described above. The lower bound in the table is the more honest figure.
+- **Most of the queue is cheap to clear.** For most queued values the agent's proposal was right, so
+  a person mostly confirms. A few rows have no proposal at all and need real research.
+- **Google gets no barcodes.** The synthetic barcodes use GS1 prefix 2, so that they can never match
+  a real product, and Google rejects that prefix. The Google feed therefore carries brand and part
+  number instead (decision D33). With real barcodes, the same code would include them.
+- **Not tested on the platforms themselves.** The files have not been uploaded to a live Shopify,
+  WooCommerce or Merchant Center account. The validators cover the documented rules, not every check
+  each platform runs on import.
+
 <!-- auto:spend -->
 Spend so far: £2.50 of the £15 cap, over 397 logged steps.
 <!-- /auto:spend -->

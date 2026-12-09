@@ -379,6 +379,45 @@ def enrich_hypotheses(s: Settings) -> str:
     return NL.join(rows)
 
 
+# ---------------------------------------------------------------- platform outputs (Phase 6)
+
+
+def publish_formats(s: Settings) -> str:
+    d = load("publish")
+    rows = ["| Platform file | Products | Problems found by its validator |", "|---|---|---|"]
+    for f in d["formats"].values():
+        rows.append(f"| `{f['file']}` | {f['rows']} | {len(f['problems'])} |")
+    return NL.join(rows)
+
+
+def publish_summary(s: Settings) -> str:
+    d = load("publish")
+    pub, cov, cat, q = d["published"], d["coverage"], d["category"], d["queue"]
+    src = d["source"]
+    return NL.join(
+        [
+            f"Source: `{src['run']}`, run {src['repeat']}; review threshold {src['threshold']}.",
+            "",
+            "| Measure | Result |",
+            "|---|---|",
+            f"| Published values that are right | {_kn(pub)} ({pct(pub['rate'])}; lower 95% bound "
+            f"{pct(pub['wilson95'][0])}) |",
+            f"| Wanted values published | {_kn(cov)} ({pct(cov['rate'])}) |",
+            f"| Values sent to a person | {q['rows']} |",
+            f"| Of those, the agent's proposal was right | {d['queue_proposed_right']} |",
+            f"| Products put in the right category | {_kn(cat)} ({pct(cat['rate'])}) |",
+            f"| Review decisions applied | {d['decisions_applied']} |",
+        ]
+    )
+
+
+def publish_queue(s: Settings) -> str:
+    rows = ["| Reason sent to a person | Values |", "|---|---|"]
+    for reason, n in load("publish")["queue"]["reasons"].items():
+        rows.append(f"| {reason} | {n} |")
+    return NL.join(rows)
+
+
 def spend(s: Settings) -> str:
     es = costs(s)
     return (
@@ -406,6 +445,9 @@ RENDERERS: dict[str, Callable[[Settings], str]] = {
     "enrich-headline": enrich_headline,
     "enrich-harm": enrich_harm,
     "enrich-hypotheses": enrich_hypotheses,
+    "publish-formats": publish_formats,
+    "publish-summary": publish_summary,
+    "publish-queue": publish_queue,
     "spend": spend,
 }
 
