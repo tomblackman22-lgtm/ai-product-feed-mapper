@@ -192,3 +192,29 @@ every results file so the difference is visible.
 `docs/EVALUATION.md` comes from `results/eval/baseline-dev.json`, which records the mapper,
 its parameters and a SHA-256 fingerprint of the feeds and gold files it scored. A test fails if the
 committed file differs from a fresh run, so a stale number cannot survive a change.
+
+## Phase 3 (9 Dec 2026)
+
+**D14 The prompt states the house conventions, not the alternatives.** A person given this job
+would be told that `sku` is the supplier's code, that `price` includes VAT, and that trade prices
+have no target. Those rules are in the prompt, identical for every variant. The alternatives
+table is not: it records where the answer key accepts either reading, and giving it to the model
+would leak the marking.
+
+**D15 Structured output with enums.** The reply format is a JSON schema in `output_config.format`,
+listing the feed's column names and the target ids. This removes a class of failure (invented
+fields, misspelt columns) that would otherwise be scored as mapping errors. Missing and duplicate
+columns can still occur, and are counted.
+
+**D16 The trial uses one standard call per variant; the runs use batches.** The trial exists to be
+read quickly, and a batch can take up to 24 hours. Its request is built by the same function as a
+batch request, with ten columns. Server-side refusal fallbacks are not used, because the Batches
+API does not accept them; a refused reply is resubmitted like any other failure.
+
+**D17 Effort stays at `medium`.** It is the model's default, and changing it would be a fourth
+variable. If the trial shows replies cut off by `max_tokens` (32,000), that is the first thing to
+look at.
+
+**D18 Cost estimate before any paid step.** `feedmapper estimate` gives an upper bound, ignoring
+the cache saving: £0.15 per trial and £2.43–2.57 per variant for three runs, £7.92 in all. Every
+paid command checks the ledger against the £15 cap before calling.

@@ -101,3 +101,50 @@ Merged columns can never be right: the baseline returns one target at most.
 
 Reading the failures also showed one bug, now fixed. The unit list included the single letters `h`
 and `m`, so the header `H mm` normalised to an empty string. The fix did not change any score.
+
+## 4. AI mapper: method
+
+`src/feedmapper/mappers/ai.py` builds the request and parses the reply; `src/feedmapper/runner.py`
+makes the calls, saves every reply, scores it and logs the cost.
+
+**One call per feed.** The system prompt holds the task, the house conventions from
+`docs/DATA.md` section 3, and the list of target fields. The user message lists the supplier's
+columns. The reply is constrained by a JSON schema to one entry per column: a set of target ids
+(empty for "no match"), a confidence from 0 to 1, and a one-line reason. The schema lists the
+exact column names and target ids, so the model cannot invent either. The prompt never contains
+the gold files or the table of accepted alternatives.
+
+**Three variants, one change each** (brief, section H):
+
+| Variant | Sees | Change from the one before |
+|---|---|---|
+| A | Column names, target ids and labels | – |
+| B | As A, plus up to five sample values per column | Sample values |
+| C | As B, plus each target field's description | Target descriptions |
+
+A test checks that A and B share a system prompt, that B and C share a user message, and that
+nothing else differs.
+
+**Settings.** Model `claude-opus-5-5` at effort `medium`, through the Message Batches API at half
+price, with the system prompt cached. Every results file records the model, effort and a hash of
+the system prompt.
+
+**Order of work** (measurement rules 1 to 4):
+1. **Trial.** Each variant maps ten columns of one tuning feed in a single standard call. Every
+   wrong answer is read before any full run.
+2. **Runs.** Each variant maps all eight development feeds three times in one batch: 24 calls.
+   Each repeat is scored on its own (`results/eval/dev-<variant>-r<n>.json`), and
+   `dev-<variant>.json` holds the range over the three.
+3. **Freeze.** The chosen mapper is tagged `mapper-v1` before any held-out feed exists. Its
+   confidence threshold for H2 and H3 is chosen here, on development feeds only.
+
+**Confidence analysis.** For each threshold from 0 to 1 in steps of 0.05, every results file
+records how many columns sit at or above it and how many of those are right (H2). It also records
+the accuracy if every column below it went to a person who is always right, and the share that
+would be checked (H3). For comparison, the baseline's similarity score reaches 95% accuracy only
+for the top 5.4% of columns, and 99% overall would need 91.7% of columns checked
+(`results/eval/baseline-dev.json`).
+
+**Failure handling.** A reply that errors, expires, is refused or is cut off is saved to read and
+resubmitted on the next run of the same command. A column missing from a reply is scored as "no
+match" with confidence 0 and counted in the file's `issues`.
