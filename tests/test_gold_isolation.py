@@ -8,10 +8,7 @@ Two checks:
 """
 
 import ast
-import builtins
-import io
 import pkgutil
-from contextlib import contextmanager
 from pathlib import Path
 
 import pytest
@@ -19,6 +16,7 @@ import pytest
 import feedmapper
 import feedmapper.mappers
 from feedmapper.feeds import DEV_DIR, GoldAccessError, feed_paths, load_feed
+from tests.gold_guard import gold_blocked
 
 SRC = Path(feedmapper.__file__).parent
 FORBIDDEN = {"feedmapper.gold", "feedmapper.generator"}
@@ -83,26 +81,6 @@ def test_mapper_modules_never_name_a_gold_path():
             if isinstance(n, ast.Constant) and isinstance(n.value, str) and id(n) not in docstrings
         ]
         assert not [s for s in literals if "gold" in s.lower()], name
-
-
-@contextmanager
-def gold_blocked():
-    """Make any attempt to open a file under a gold/ directory fail loudly."""
-    real_open, real_io_open = builtins.open, io.open
-
-    def guard(opener):
-        def wrapped(file, *args, **kwargs):
-            if isinstance(file, str | Path) and "gold" in (p.lower() for p in Path(file).resolve().parts):
-                raise AssertionError(f"gold file opened: {file}")
-            return opener(file, *args, **kwargs)
-
-        return wrapped
-
-    builtins.open, io.open = guard(real_open), guard(real_io_open)
-    try:
-        yield
-    finally:
-        builtins.open, io.open = real_open, real_io_open
 
 
 def test_feeds_load_with_gold_blocked():
