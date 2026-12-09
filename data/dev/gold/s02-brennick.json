@@ -1,0 +1,515 @@
+{
+ "supplier": "s02-brennick",
+ "synthetic": true,
+ "seed": 1,
+ "generator_version": "1",
+ "columns": [
+  {
+   "column": "MPN",
+   "targets": [
+    "mpn"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "mpn"
+  },
+  {
+   "column": "BRAND / MODEL",
+   "targets": [
+    "brand",
+    "model"
+   ],
+   "alternatives": [],
+   "mess": [
+    "merged"
+   ],
+   "concept": "brand_model"
+  },
+  {
+   "column": "SKU",
+   "targets": [
+    "sku"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "sku"
+  },
+  {
+   "column": "CAT",
+   "targets": [
+    "category"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "category"
+  },
+  {
+   "column": "EAN13",
+   "targets": [
+    "gtin"
+   ],
+   "alternatives": [],
+   "mess": [
+    "near_duplicate"
+   ],
+   "concept": "gtin_pair"
+  },
+  {
+   "column": "BARCODE",
+   "targets": [
+    "gtin"
+   ],
+   "alternatives": [],
+   "mess": [
+    "near_duplicate"
+   ],
+   "concept": "gtin_pair"
+  },
+  {
+   "column": "PRODUCT NAME",
+   "targets": [
+    "name"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "name"
+  },
+  {
+   "column": "MANUF.",
+   "targets": [
+    "manufacturer"
+   ],
+   "alternatives": [
+    [
+     "brand"
+    ]
+   ],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "manufacturer"
+  },
+  {
+   "column": "TRADE PRICE",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "no_target",
+    "inconsistent_values"
+   ],
+   "concept": "trade"
+  },
+  {
+   "column": "QTY AVAIL",
+   "targets": [
+    "inventoryLevel"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "inventoryLevel"
+  },
+  {
+   "column": "AVAIL",
+   "targets": [
+    "availability"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "availability"
+  },
+  {
+   "column": "MOQ",
+   "targets": [
+    "eligibleQuantity"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "eligibleQuantity"
+  },
+  {
+   "column": "CURR",
+   "targets": [
+    "priceCurrency"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "priceCurrency"
+  },
+  {
+   "column": "GP%",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "no_target"
+   ],
+   "concept": "margin"
+  },
+  {
+   "column": "COGS",
+   "targets": [
+    "size"
+   ],
+   "alternatives": [
+    []
+   ],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "cassette_range"
+  },
+  {
+   "column": "RRP INC VAT",
+   "targets": [
+    "price"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "price"
+  },
+  {
+   "column": "LINK COUNT",
+   "targets": [
+    "size"
+   ],
+   "alternatives": [
+    []
+   ],
+   "mess": [],
+   "concept": "chain_links"
+  },
+  {
+   "column": "ORIGIN",
+   "targets": [
+    "countryOfOrigin"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "countryOfOrigin"
+  },
+  {
+   "column": "LEAD TIME",
+   "targets": [
+    "deliveryLeadTime"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "deliveryLeadTime"
+  },
+  {
+   "column": "COND",
+   "targets": [
+    "itemCondition"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "itemCondition"
+  },
+  {
+   "column": "SUITABLE FOR",
+   "targets": [
+    "compatible-bike-type"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "compatible-bike-type"
+  },
+  {
+   "column": "TOOTH COUNT",
+   "targets": [
+    "size"
+   ],
+   "alternatives": [
+    []
+   ],
+   "mess": [],
+   "concept": "chainring_teeth"
+  },
+  {
+   "column": "DRIVETRAIN",
+   "targets": [
+    "drivetrain-speed-compatibility"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "drivetrain-speed-compatibility"
+  },
+  {
+   "column": "SPD",
+   "targets": [
+    "cassette-speed-compatibility"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "cassette-speed-compatibility"
+  },
+  {
+   "column": "OVAL/ROUND",
+   "targets": [
+    "chainring-shape"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "chainring-shape"
+  },
+  {
+   "column": "JOINER",
+   "targets": [
+    "chain-connection-type"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "chain-connection-type"
+  },
+  {
+   "column": "PKG WIDTH (MM)",
+   "targets": [
+    "width"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "unit_in_name"
+   ],
+   "concept": "width"
+  },
+  {
+   "column": "L MM",
+   "targets": [
+    "depth"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "jargon"
+   ],
+   "concept": "depth"
+  },
+  {
+   "column": "H MM",
+   "targets": [
+    "height"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "unit_in_name"
+   ],
+   "concept": "height"
+  },
+  {
+   "column": "WEIGHT KG",
+   "targets": [
+    "weight"
+   ],
+   "alternatives": [],
+   "mess": [
+    "unit_in_name",
+    "inconsistent_values"
+   ],
+   "concept": "weight"
+  },
+  {
+   "column": "PLATING",
+   "targets": [
+    "chain-coating-finish"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "chain-coating-finish"
+  },
+  {
+   "column": "COL",
+   "targets": [
+    "color"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "color"
+  },
+  {
+   "column": "DESC LINE 1",
+   "targets": [
+    "description"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "desc_split"
+  },
+  {
+   "column": "DESC LINE 2",
+   "targets": [
+    "description"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "desc_split"
+  },
+  {
+   "column": "KEYWORDS",
+   "targets": [
+    "keywords"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "keywords"
+  },
+  {
+   "column": "IMG 1",
+   "targets": [
+    "image"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "image"
+  },
+  {
+   "column": "WEB LINK",
+   "targets": [
+    "url"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "url"
+  },
+  {
+   "column": "PACK QTY",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "no_target"
+   ],
+   "concept": "pack_qty"
+  },
+  {
+   "column": "COMMODITY CODE",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "no_target"
+   ],
+   "concept": "hs_code"
+  },
+  {
+   "column": "BUYER",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "no_target"
+   ],
+   "concept": "buyer"
+  },
+  {
+   "column": "SUPP CODE",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "supplier_id"
+  },
+  {
+   "column": "BIN LOC",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "bin"
+  },
+  {
+   "column": "PROMO FLAG",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "no_target"
+   ],
+   "concept": "promo"
+  },
+  {
+   "column": "INT. NOTES",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "notes"
+  },
+  {
+   "column": "EOL",
+   "targets": [],
+   "alternatives": [
+    [
+     "availability"
+    ]
+   ],
+   "mess": [
+    "abbreviation",
+    "jargon",
+    "no_target"
+   ],
+   "concept": "discontinued"
+  },
+  {
+   "column": "CTN QTY",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "carton_qty"
+  },
+  {
+   "column": "VAT CODE",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "vat"
+  }
+ ]
+}

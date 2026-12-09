@@ -1,0 +1,550 @@
+{
+ "supplier": "s01-alder",
+ "synthetic": true,
+ "seed": 1,
+ "generator_version": "1",
+ "columns": [
+  {
+   "column": "UPC/EAN",
+   "targets": [
+    "gtin"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "gtin"
+  },
+  {
+   "column": "Cat No",
+   "targets": [
+    "sku"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "jargon"
+   ],
+   "concept": "sku"
+  },
+  {
+   "column": "Manuf.",
+   "targets": [
+    "manufacturer"
+   ],
+   "alternatives": [
+    [
+     "brand"
+    ]
+   ],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "manufacturer"
+  },
+  {
+   "column": "Mfr",
+   "targets": [
+    "brand"
+   ],
+   "alternatives": [
+    [
+     "manufacturer"
+    ]
+   ],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "brand"
+  },
+  {
+   "column": "Vendor Part No",
+   "targets": [
+    "mpn"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "mpn"
+  },
+  {
+   "column": "Series",
+   "targets": [
+    "model"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "model"
+  },
+  {
+   "column": "Dept > Category",
+   "targets": [
+    "category"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "category"
+  },
+  {
+   "column": "Short Desc",
+   "targets": [
+    "name"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "jargon"
+   ],
+   "concept": "name"
+  },
+  {
+   "column": "QOH",
+   "targets": [
+    "inventoryLevel"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "jargon"
+   ],
+   "concept": "inventoryLevel"
+  },
+  {
+   "column": "Availability",
+   "targets": [
+    "availability"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "availability"
+  },
+  {
+   "column": "RRP inc VAT",
+   "targets": [
+    "price"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "near_duplicate",
+    "inconsistent_values"
+   ],
+   "concept": "price_pair"
+  },
+  {
+   "column": "Retail ex VAT",
+   "targets": [
+    "price"
+   ],
+   "alternatives": [
+    []
+   ],
+   "mess": [
+    "near_duplicate",
+    "inconsistent_values"
+   ],
+   "concept": "price_pair"
+  },
+  {
+   "column": "GP%",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "no_target"
+   ],
+   "concept": "margin"
+  },
+  {
+   "column": "Col",
+   "targets": [
+    "color"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "color"
+  },
+  {
+   "column": "MOQ",
+   "targets": [
+    "eligibleQuantity"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "eligibleQuantity"
+  },
+  {
+   "column": "COO",
+   "targets": [
+    "countryOfOrigin"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "countryOfOrigin"
+  },
+  {
+   "column": "Trd £",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "no_target"
+   ],
+   "concept": "trade"
+  },
+  {
+   "column": "Bar Type",
+   "targets": [
+    "intended-handlebar-style"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "intended-handlebar-style"
+  },
+  {
+   "column": "Diameter",
+   "targets": [
+    "size"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "rotor_diameter"
+  },
+  {
+   "column": "Brake System",
+   "targets": [
+    "bicycle-brake-type"
+   ],
+   "alternatives": [],
+   "mess": [
+    "inconsistent_values"
+   ],
+   "concept": "bicycle-brake-type"
+  },
+  {
+   "column": "Cond",
+   "targets": [
+    "itemCondition"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "itemCondition"
+  },
+  {
+   "column": "Reach Adj.",
+   "targets": [
+    "reach-adjustment-type"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "reach-adjustment-type"
+  },
+  {
+   "column": "Hydraulic/Cable",
+   "targets": [
+    "actuation-mechanism"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "actuation-mechanism"
+  },
+  {
+   "column": "Application",
+   "targets": [
+    "compatible-bike-type"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "compatible-bike-type"
+  },
+  {
+   "column": "Rotor Mount",
+   "targets": [
+    "rotor-mounting-interface"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "rotor-mounting-interface"
+  },
+  {
+   "column": "Backing Plate Material",
+   "targets": [
+    "brake-pad-backing-plate-material"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "brake-pad-backing-plate-material"
+  },
+  {
+   "column": "Fluid",
+   "targets": [
+    "hydraulic-fluid-type"
+   ],
+   "alternatives": [
+    [
+     "brake-fluid-base"
+    ]
+   ],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "hydraulic-fluid-type"
+  },
+  {
+   "column": "Pad Compat.",
+   "targets": [
+    "compatible-brake-pad"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "compatible-brake-pad"
+  },
+  {
+   "column": "Pull Ratio",
+   "targets": [
+    "brake-lever-pull-type"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "brake-lever-pull-type"
+  },
+  {
+   "column": "Rotor Type",
+   "targets": [
+    "rotor-construction-type"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "rotor-construction-type"
+  },
+  {
+   "column": "Dims LxWxH (mm)",
+   "targets": [
+    "depth",
+    "height",
+    "width"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "merged"
+   ],
+   "concept": "dims"
+  },
+  {
+   "column": "Net Weight",
+   "targets": [
+    "weight"
+   ],
+   "alternatives": [],
+   "mess": [
+    "split"
+   ],
+   "concept": "weight_split"
+  },
+  {
+   "column": "UOM",
+   "targets": [
+    "weight"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "split",
+    "jargon"
+   ],
+   "concept": "weight_split"
+  },
+  {
+   "column": "Desc Line 1",
+   "targets": [
+    "description"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "desc_split"
+  },
+  {
+   "column": "Desc Line 2",
+   "targets": [
+    "description"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "desc_split"
+  },
+  {
+   "column": "Keywords",
+   "targets": [
+    "keywords"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "keywords"
+  },
+  {
+   "column": "Img 1",
+   "targets": [
+    "image"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "image"
+  },
+  {
+   "column": "Product URL",
+   "targets": [
+    "url"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "url"
+  },
+  {
+   "column": "Supp Code",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "supplier_id"
+  },
+  {
+   "column": "Int. Notes",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "notes"
+  },
+  {
+   "column": "Pack Qty",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "no_target"
+   ],
+   "concept": "pack_qty"
+  },
+  {
+   "column": "Ctn Qty",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "carton_qty"
+  },
+  {
+   "column": "Tariff Code",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "no_target"
+   ],
+   "concept": "hs_code"
+  },
+  {
+   "column": "Promo Y/N",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "promo"
+  },
+  {
+   "column": "Bin Loc",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "bin"
+  },
+  {
+   "column": "VAT Rate",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "no_target"
+   ],
+   "concept": "vat"
+  },
+  {
+   "column": "EOL",
+   "targets": [],
+   "alternatives": [
+    [
+     "availability"
+    ]
+   ],
+   "mess": [
+    "abbreviation",
+    "jargon",
+    "no_target"
+   ],
+   "concept": "discontinued"
+  },
+  {
+   "column": "Buyer Ref",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "buyer"
+  },
+  {
+   "column": "Upd Date",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "updated"
+  }
+ ]
+}

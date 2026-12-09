@@ -1,0 +1,124 @@
+{
+ "notice": "SYNTHETIC DATA. Every supplier, brand, product, code and price here is invented.",
+ "synthetic": true,
+ "seed": 1,
+ "generator_version": "1",
+ "concepts": 100,
+ "suppliers": [
+  {
+   "slug": "s01-alder",
+   "name": "Alder Cycle Supply",
+   "split": "tune",
+   "categories": [
+    "pads",
+    "rotors",
+    "levers"
+   ],
+   "rows": 48,
+   "columns": 49,
+   "feed": "feeds/s01-alder.csv",
+   "gold": "gold/s01-alder.json"
+  },
+  {
+   "slug": "s02-brennick",
+   "name": "Brennick Distribution",
+   "split": "tune",
+   "categories": [
+    "cassettes",
+    "chainrings",
+    "chains"
+   ],
+   "rows": 40,
+   "columns": 47,
+   "feed": "feeds/s02-brennick.csv",
+   "gold": "gold/s02-brennick.json"
+  },
+  {
+   "slug": "s03-coldharbour",
+   "name": "Coldharbour Bike Parts",
+   "split": "tune",
+   "categories": [
+    "tyres",
+    "tubes"
+   ],
+   "rows": 55,
+   "columns": 46,
+   "feed": "feeds/s03-coldharbour.csv",
+   "gold": "gold/s03-coldharbour.json"
+  },
+  {
+   "slug": "s04-dunmore",
+   "name": "Dunmore Trade Cycles",
+   "split": "tune",
+   "categories": [
+    "saddles",
+    "pedals"
+   ],
+   "rows": 42,
+   "columns": 54,
+   "feed": "feeds/s04-dunmore.csv",
+   "gold": "gold/s04-dunmore.json"
+  },
+  {
+   "slug": "s05-elsworth",
+   "name": "Elsworth Components",
+   "split": "tune",
+   "categories": [
+    "pads",
+    "rotors",
+    "cassettes",
+    "chains",
+    "tyres",
+    "lights"
+   ],
+   "rows": 60,
+   "columns": 64,
+   "feed": "feeds/s05-elsworth.csv",
+   "gold": "gold/s05-elsworth.json"
+  },
+  {
+   "slug": "s06-farrowlane",
+   "name": "Farrow Lane Cycles",
+   "split": "check",
+   "categories": [
+    "lights",
+    "tubes",
+    "pads"
+   ],
+   "rows": 45,
+   "columns": 45,
+   "feed": "feeds/s06-farrowlane.csv",
+   "gold": "gold/s06-farrowlane.json"
+  },
+  {
+   "slug": "s07-grisedale",
+   "name": "Grisedale Bike Co",
+   "split": "check",
+   "categories": [
+    "chainrings",
+    "pedals",
+    "levers",
+    "saddles"
+   ],
+   "rows": 50,
+   "columns": 60,
+   "feed": "feeds/s07-grisedale.csv",
+   "gold": "gold/s07-grisedale.json"
+  },
+  {
+   "slug": "s08-hartcliffe",
+   "name": "Hartcliffe Spares",
+   "split": "check",
+   "categories": [
+    "tyres",
+    "rotors",
+    "cassettes",
+    "chains"
+   ],
+   "rows": 52,
+   "columns": 58,
+   "feed": "feeds/s08-hartcliffe.csv",
+   "gold": "gold/s08-hartcliffe.json"
+  }
+ ]
+}

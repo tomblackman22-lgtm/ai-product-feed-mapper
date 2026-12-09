@@ -1,0 +1,706 @@
+{
+ "supplier": "s05-elsworth",
+ "synthetic": true,
+ "seed": 1,
+ "generator_version": "1",
+ "columns": [
+  {
+   "column": "manuf.",
+   "targets": [
+    "manufacturer"
+   ],
+   "alternatives": [
+    [
+     "brand"
+    ]
+   ],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "manufacturer"
+  },
+  {
+   "column": "ean13",
+   "targets": [
+    "gtin"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "gtin"
+  },
+  {
+   "column": "product type",
+   "targets": [
+    "category"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "category"
+  },
+  {
+   "column": "cat no",
+   "targets": [
+    "sku"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "jargon"
+   ],
+   "concept": "sku"
+  },
+  {
+   "column": "item name",
+   "targets": [
+    "name"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "name"
+  },
+  {
+   "column": "mpn",
+   "targets": [
+    "mpn"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "mpn"
+  },
+  {
+   "column": "make & model",
+   "targets": [
+    "brand",
+    "model"
+   ],
+   "alternatives": [],
+   "mess": [
+    "merged"
+   ],
+   "concept": "brand_model"
+  },
+  {
+   "column": "rrp inc vat",
+   "targets": [
+    "price"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "price"
+  },
+  {
+   "column": "dealer net",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "trade"
+  },
+  {
+   "column": "size/colour",
+   "targets": [
+    "color",
+    "size"
+   ],
+   "alternatives": [],
+   "mess": [
+    "merged"
+   ],
+   "concept": "size_colour"
+  },
+  {
+   "column": "min qty",
+   "targets": [
+    "eligibleQuantity"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "eligibleQuantity"
+  },
+  {
+   "column": "avail",
+   "targets": [
+    "availability"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "availability"
+  },
+  {
+   "column": "stock qty",
+   "targets": [
+    "inventoryLevel"
+   ],
+   "alternatives": [],
+   "mess": [
+    "near_duplicate"
+   ],
+   "concept": "stock_pair"
+  },
+  {
+   "column": "avail qty",
+   "targets": [
+    "inventoryLevel"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "near_duplicate"
+   ],
+   "concept": "stock_pair"
+  },
+  {
+   "column": "ccy",
+   "targets": [
+    "priceCurrency"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "jargon"
+   ],
+   "concept": "priceCurrency"
+  },
+  {
+   "column": "lead time (days)",
+   "targets": [
+    "deliveryLeadTime"
+   ],
+   "alternatives": [],
+   "mess": [
+    "unit_in_name"
+   ],
+   "concept": "deliveryLeadTime"
+  },
+  {
+   "column": "joiner",
+   "targets": [
+    "chain-connection-type"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "chain-connection-type"
+  },
+  {
+   "column": "margin %",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "unit_in_name",
+    "no_target"
+   ],
+   "concept": "margin"
+  },
+  {
+   "column": "cogs",
+   "targets": [
+    "size"
+   ],
+   "alternatives": [
+    []
+   ],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "cassette_range"
+  },
+  {
+   "column": "etrto",
+   "targets": [
+    "size"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "tyre_size"
+  },
+  {
+   "column": "gears",
+   "targets": [
+    "cassette-speed-compatibility"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "cassette-speed-compatibility"
+  },
+  {
+   "column": "coo",
+   "targets": [
+    "countryOfOrigin"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "countryOfOrigin"
+  },
+  {
+   "column": "construction",
+   "targets": [
+    "rotor-construction-type"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "rotor-construction-type"
+  },
+  {
+   "column": "condition",
+   "targets": [
+    "itemCondition"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "itemCondition"
+  },
+  {
+   "column": "pad cmpd",
+   "targets": [
+    "brake-pad-compound"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "inconsistent_values"
+   ],
+   "concept": "brake-pad-compound"
+  },
+  {
+   "column": "lnks",
+   "targets": [
+    "size"
+   ],
+   "alternatives": [
+    []
+   ],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "chain_links"
+  },
+  {
+   "column": "max pressure (psi)",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "unit_in_name",
+    "no_target"
+   ],
+   "concept": "max_psi"
+  },
+  {
+   "column": "application",
+   "targets": [
+    "compatible-bike-type"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "compatible-bike-type"
+  },
+  {
+   "column": "weight (g)",
+   "targets": [
+    "weight"
+   ],
+   "alternatives": [],
+   "mess": [
+    "unit_in_name"
+   ],
+   "concept": "weight"
+  },
+  {
+   "column": "plating",
+   "targets": [
+    "chain-coating-finish"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon",
+    "inconsistent_values"
+   ],
+   "concept": "chain-coating-finish"
+  },
+  {
+   "column": "backplate",
+   "targets": [
+    "brake-pad-backing-plate-material"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "brake-pad-backing-plate-material"
+  },
+  {
+   "column": "ece-r75",
+   "targets": [
+    "e-bike-speed-rating"
+   ],
+   "alternatives": [
+    [
+     "e-bike-certification-class"
+    ]
+   ],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "e-bike-speed-rating"
+  },
+  {
+   "column": "breaker",
+   "targets": [
+    "puncture-protection-technology"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "puncture-protection-technology"
+  },
+  {
+   "column": "discipline",
+   "targets": [
+    "cycling-style"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon",
+    "inconsistent_values"
+   ],
+   "concept": "cycling-style"
+  },
+  {
+   "column": "compatible pads",
+   "targets": [
+    "compatible-brake-pad"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "compatible-brake-pad"
+  },
+  {
+   "column": "profile",
+   "targets": [
+    "tread-pattern-type"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "tread-pattern-type"
+  },
+  {
+   "column": "rotor dia (mm)",
+   "targets": [
+    "size"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "unit_in_name"
+   ],
+   "concept": "rotor_diameter"
+  },
+  {
+   "column": "pkg height (mm)",
+   "targets": [
+    "height"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "unit_in_name"
+   ],
+   "concept": "height"
+  },
+  {
+   "column": "output (lm)",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "no_target"
+   ],
+   "concept": "lumens"
+  },
+  {
+   "column": "cell type",
+   "targets": [
+    "battery-size"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "battery-size"
+  },
+  {
+   "column": "w mm",
+   "targets": [
+    "width"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "unit_in_name"
+   ],
+   "concept": "width"
+  },
+  {
+   "column": "burn time",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "runtime"
+  },
+  {
+   "column": "battery type",
+   "targets": [
+    "battery-type"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "battery-type"
+  },
+  {
+   "column": "mount",
+   "targets": [
+    "rotor-mounting-interface"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "rotor-mounting-interface"
+  },
+  {
+   "column": "bead type",
+   "targets": [
+    "tire-bead-type"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "tire-bead-type"
+  },
+  {
+   "column": "brk type",
+   "targets": [
+    "bicycle-brake-type"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "bicycle-brake-type"
+  },
+  {
+   "column": "casing",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "tpi"
+  },
+  {
+   "column": "l mm",
+   "targets": [
+    "depth"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "jargon"
+   ],
+   "concept": "depth"
+  },
+  {
+   "column": "desc line 1",
+   "targets": [
+    "description"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "desc_split"
+  },
+  {
+   "column": "desc line 2",
+   "targets": [
+    "description"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "desc_split"
+  },
+  {
+   "column": "web link",
+   "targets": [
+    "url"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "url"
+  },
+  {
+   "column": "keywords",
+   "targets": [
+    "keywords"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "keywords"
+  },
+  {
+   "column": "img 1",
+   "targets": [
+    "image"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "image"
+  },
+  {
+   "column": "internal bin loc",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "bin"
+  },
+  {
+   "column": "int. notes",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "notes"
+  },
+  {
+   "column": "supp code",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "supplier_id"
+  },
+  {
+   "column": "ctn qty",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "carton_qty"
+  },
+  {
+   "column": "buyer ref",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "buyer"
+  },
+  {
+   "column": "discontinued",
+   "targets": [],
+   "alternatives": [
+    [
+     "availability"
+    ]
+   ],
+   "mess": [
+    "no_target"
+   ],
+   "concept": "discontinued"
+  },
+  {
+   "column": "last updated",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "no_target"
+   ],
+   "concept": "updated"
+  },
+  {
+   "column": "on offer",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "promo"
+  },
+  {
+   "column": "vat rate",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "no_target"
+   ],
+   "concept": "vat"
+  },
+  {
+   "column": "commodity code",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "no_target"
+   ],
+   "concept": "hs_code"
+  },
+  {
+   "column": "units per pack",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "no_target"
+   ],
+   "concept": "pack_qty"
+  }
+ ]
+}

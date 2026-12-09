@@ -84,9 +84,9 @@ message may start with "fix", "wip" or "update".
 **E3 Email privacy check (8 Dec 2026).** GitHub's temporary pull-request merge commit for
 PR #1 was authored with the owner's personal address, showing that the account's email
 privacy setting was off. CI's commit check now inspects a pull request's real commits, and
-the owner turned the setting on before the first merge. On 9 Dec 2026 the owner also confirmed that "Block command line
-pushes that expose my email" is ticked. The real merge commit on `main` is
-checked by CI on push.
+the owner turned the setting on before the first merge. On 9 Dec 2026 the owner also
+confirmed that "Block command line pushes that expose my email" is ticked. The real merge
+commit on `main` is checked by CI on push.
 
 ## Owner decisions (8 Dec 2026)
 
@@ -119,7 +119,58 @@ explanation in E1, that the session started before the key was added, was wrong.
 **E5 Text files are written as UTF-8 with LF on every platform.** The first Windows preflight
 wrote `docs/COSTS.md` in cp1252 with CRLF, because Python's file calls used the platform
 default. Every `£` became an invalid byte, and `ruff format` then refused to read the file. All
-reads and writes in `src/` now name `encoding="utf-8"`, and writes use `newline="
-"`. Two tests
-guard this: one checks the bytes of a generated `COSTS.md`, and one fails on any `read_text`,
+reads and writes in `src/` now name `encoding="utf-8"`, and writes use `newline="\n"`. Two
+tests guard this: one checks the bytes of a generated `COSTS.md`, and one fails on any `read_text`,
 `write_text` or `open` call in `src/` without `encoding=`.
+
+## Phase 1: target schema and development feeds (9 Dec 2026)
+
+**D6 Sources pinned by hash.**
+- **Shopify v2026-08.** This is the release GitHub marks "Latest". v2026-10 and v2026-11 are
+  pre-releases, so they are not used.
+- **schema.org v30.1.** The properties file at the v30.1 tag is byte-identical to
+  `schema.org/version/latest` as downloaded on 9 Dec 2026.
+- **How the build works.** `scripts/build_target_schema.py` refuses any file whose SHA-256 differs
+  from `config/schema_subset.yaml`. Its downloads go to `data/_cache/`, which git ignores. Its
+  output is committed, so nothing else in the project, including CI and a fresh clone, needs the
+  network.
+
+**D7 Target schema: 11 categories, 66 fields (25 core, 41 attributes).** The plan proposed 8–10
+categories. Brake levers were added for five attributes no other category has (actuation, pull
+type, fluid, bar style, reach adjustment). Findings while building it:
+- **No size attributes.** Shopify's cycling attributes are almost all lists of named values
+  (compound, bead, valve). There is nothing for rotor diameter, tyre width or cassette range, so
+  supplier columns like these can only map to schema.org's `size` or `width`.
+- **Inherited attributes.** Shopify gives a category its parents' attributes, so brake levers carry
+  pad compound and brake pads carry battery size. The subset keeps Shopify's lists as published
+  rather than editing them.
+- **Swapped descriptions.** The descriptions of `e-bike-certification-class` and
+  `e-bike-speed-rating` each describe the other field. Both are accepted for an e-bike rating
+  column (docs/DATA.md, section 3).
+- **Extended attributes left out.** These are variants such as "Saddle seat color", which have no
+  description of their own.
+- **Colour, material and pattern come from Shopify, not schema.org,** because Shopify's versions
+  have value lists.
+
+**D8 No trade marks in generated values.** Some Shopify values are other companies' trade marks
+(cleat systems, puncture-protection layers, rotor technologies, a chain connector). The generator
+only draws generic values, and a test fails if any of these names appears in a feed.
+
+**D9 Generator design.**
+- **Column concepts.** Feeds are assembled from a library of column concepts. Each concept has
+  several header spellings, tagged with mess kinds, and one fixed gold answer.
+- **Alternatives are part of the generator's code.** They are written into the gold files before
+  any mapper run. The full list is in docs/DATA.md.
+- **Per-supplier seeds.** Each supplier gets its own random stream, from SHA-256 of "seed:slug", so
+  adding a supplier does not change the others.
+- **Units follow headers.** A header that names a unit ("Weight kg") forces that column's values
+  into it. The first draft wrote grams under a "kg" header, and an inspection of the output caught
+  this before any test existed.
+
+**D10 Gold isolation.** Mappers live in `feedmapper.mappers`. Three tests enforce the boundary:
+- no module in that package, nor anything it imports from the project, reaches `feedmapper.gold`
+  or `feedmapper.generator`;
+- no mapper module contains a string naming a gold path;
+- every development feed loads while any read under a `gold/` directory is blocked.
+
+Each check was shown to fail on a planted probe module before being trusted.

@@ -1,0 +1,517 @@
+{
+ "supplier": "s03-coldharbour",
+ "synthetic": true,
+ "seed": 1,
+ "generator_version": "1",
+ "columns": [
+  {
+   "column": "cat_no",
+   "targets": [
+    "sku"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "jargon"
+   ],
+   "concept": "sku"
+  },
+  {
+   "column": "mfr_part_no",
+   "targets": [
+    "mpn"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "mpn"
+  },
+  {
+   "column": "series",
+   "targets": [
+    "model"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "model"
+  },
+  {
+   "column": "category",
+   "targets": [
+    "category"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "category"
+  },
+  {
+   "column": "barcode",
+   "targets": [
+    "gtin"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "gtin"
+  },
+  {
+   "column": "make",
+   "targets": [
+    "brand"
+   ],
+   "alternatives": [
+    [
+     "manufacturer"
+    ]
+   ],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "brand"
+  },
+  {
+   "column": "ccy",
+   "targets": [
+    "priceCurrency"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "jargon"
+   ],
+   "concept": "priceCurrency"
+  },
+  {
+   "column": "item_name",
+   "targets": [
+    "name"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "name"
+  },
+  {
+   "column": "moq",
+   "targets": [
+    "eligibleQuantity"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "eligibleQuantity"
+  },
+  {
+   "column": "gp_pct",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "no_target"
+   ],
+   "concept": "margin"
+  },
+  {
+   "column": "despatch_days",
+   "targets": [
+    "deliveryLeadTime"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "deliveryLeadTime"
+  },
+  {
+   "column": "condition",
+   "targets": [
+    "itemCondition"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "itemCondition"
+  },
+  {
+   "column": "retail_price",
+   "targets": [
+    "price"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "price"
+  },
+  {
+   "column": "physical_stock",
+   "targets": [
+    "inventoryLevel"
+   ],
+   "alternatives": [],
+   "mess": [
+    "near_duplicate"
+   ],
+   "concept": "stock_pair"
+  },
+  {
+   "column": "free_stock",
+   "targets": [
+    "inventoryLevel"
+   ],
+   "alternatives": [],
+   "mess": [
+    "near_duplicate"
+   ],
+   "concept": "stock_pair"
+  },
+  {
+   "column": "bike_type",
+   "targets": [
+    "compatible-bike-type"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "compatible-bike-type"
+  },
+  {
+   "column": "avail",
+   "targets": [
+    "availability"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "availability"
+  },
+  {
+   "column": "wall",
+   "targets": [
+    "tube-weight-category"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "tube-weight-category"
+  },
+  {
+   "column": "valve_mm",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "no_target"
+   ],
+   "concept": "valve_len"
+  },
+  {
+   "column": "profile",
+   "targets": [
+    "tread-pattern-type"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "tread-pattern-type"
+  },
+  {
+   "column": "origin",
+   "targets": [
+    "countryOfOrigin"
+   ],
+   "alternatives": [],
+   "mess": [
+    "inconsistent_values"
+   ],
+   "concept": "countryOfOrigin"
+  },
+  {
+   "column": "valve",
+   "targets": [
+    "valve-type"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon",
+    "inconsistent_values"
+   ],
+   "concept": "valve-type"
+  },
+  {
+   "column": "casing",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "tpi"
+  },
+  {
+   "column": "puncture_protection",
+   "targets": [
+    "puncture-protection-technology"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "puncture-protection-technology"
+  },
+  {
+   "column": "spec",
+   "targets": [
+    "size"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon",
+    "inconsistent_values"
+   ],
+   "concept": "size"
+  },
+  {
+   "column": "e_bike_ready",
+   "targets": [
+    "e-bike-speed-rating"
+   ],
+   "alternatives": [
+    [
+     "e-bike-certification-class"
+    ]
+   ],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "e-bike-speed-rating"
+  },
+  {
+   "column": "box_size_lxwxh",
+   "targets": [
+    "depth",
+    "height",
+    "width"
+   ],
+   "alternatives": [],
+   "mess": [
+    "merged",
+    "jargon"
+   ],
+   "concept": "dims"
+  },
+  {
+   "column": "folding_wire",
+   "targets": [
+    "tire-bead-type"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "tire-bead-type"
+  },
+  {
+   "column": "max_psi",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "unit_in_name",
+    "no_target"
+   ],
+   "concept": "max_psi"
+  },
+  {
+   "column": "col",
+   "targets": [
+    "color"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "color"
+  },
+  {
+   "column": "nett_wt_g",
+   "targets": [
+    "weight"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "near_duplicate"
+   ],
+   "concept": "weight_pair"
+  },
+  {
+   "column": "gross_wt_g",
+   "targets": [],
+   "alternatives": [
+    [
+     "weight"
+    ]
+   ],
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "no_target",
+    "near_duplicate"
+   ],
+   "concept": "weight_pair"
+  },
+  {
+   "column": "marketing_copy",
+   "targets": [
+    "description"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "description"
+  },
+  {
+   "column": "img1",
+   "targets": [
+    "image"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "images"
+  },
+  {
+   "column": "img2",
+   "targets": [
+    "image"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "images"
+  },
+  {
+   "column": "img3",
+   "targets": [
+    "image"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "images"
+  },
+  {
+   "column": "search_terms",
+   "targets": [
+    "keywords"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "keywords"
+  },
+  {
+   "column": "web_link",
+   "targets": [
+    "url"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "url"
+  },
+  {
+   "column": "eol",
+   "targets": [],
+   "alternatives": [
+    [
+     "availability"
+    ]
+   ],
+   "mess": [
+    "abbreviation",
+    "jargon",
+    "no_target"
+   ],
+   "concept": "discontinued"
+  },
+  {
+   "column": "ctn_qty",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "carton_qty"
+  },
+  {
+   "column": "notes",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "no_target"
+   ],
+   "concept": "notes"
+  },
+  {
+   "column": "upd_date",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "updated"
+  },
+  {
+   "column": "on_offer",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "promo"
+  },
+  {
+   "column": "vendor_no",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "supplier_id"
+  },
+  {
+   "column": "internal_bin_loc",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "bin"
+  },
+  {
+   "column": "hs_code",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "hs_code"
+  }
+ ]
+}
