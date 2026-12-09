@@ -402,3 +402,8 @@ Cap: £15.00. Conversion rate £0.8 per US$ is an assumption.
 | 2026-12-09 | enrich run K | claude-haiku-5-5 | 3 | 8 | 885 | 0.0005 | 2.5019 |
 | 2026-12-09 | enrich run K | claude-haiku-5-5 | 3 | 8 | 927 | 0.0005 | 2.5023 |
 | 2026-12-09 | enrich run K | claude-haiku-5-5 | 5 | 12 | 1,943 | 0.0016 | 2.5039 |
+| 2026-12-09 | live demo: Shimano Deore XT CS-M8100-12 cassette 10-51T | claude-haiku-5-5 | 1 | 8 | 2,514 | 0.0215 | 2.5254 |
+| 2026-12-09 | live demo: KMC X11 chain | claude-haiku-5-5 | 1 | 6 | 2,231 | 0.0191 | 2.5445 |
+| 2026-12-09 | live demo: Continental Grand Prix 5000 S TR 700x28c tyre | claude-haiku-5-5 | 1 | 6 | 2,560 | 0.0197 | 2.5643 |
+| 2026-12-09 | live demo: Shimano PD-M520 SPD pedals | claude-haiku-5-5 | 1 | 8 | 2,790 | 0.0373 | 2.6015 |
+| 2026-12-09 | live demo: SRAM Centerline 160mm 6-bolt disc rotor | claude-haiku-5-5 | 1 | 8 | 2,743 | 0.0313 | 2.6329 |

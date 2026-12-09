@@ -1,0 +1,95 @@
+{
+ "notice": "Real product, live web search, unscored. Check each value against its source.",
+ "product": "KMC X11 chain",
+ "brand": "KMC",
+ "category": "Chain",
+ "date": "2026-12-09",
+ "model": "claude-haiku-5-5",
+ "cost_gbp": 0.019147,
+ "record": "kmc-x11-chain",
+ "status": "submitted",
+ "fields": {
+  "manufacturer": {
+   "value": "KMC",
+   "confidence": 0.9,
+   "source": "https://www.kmcchain.com/en/product/bicycle-chain-x11-11-speed",
+   "source_seen": true
+  },
+  "mpn": {
+   "value": "BX11GG118",
+   "confidence": 0.4,
+   "source": "https://www.biketart.com/products/kmc-x11-11-speed-chain",
+   "source_seen": true
+  },
+  "gtin": {
+   "value": "4715575897523",
+   "confidence": 0.35,
+   "source": "https://www.biketart.com/products/kmc-x11-11-speed-chain",
+   "source_seen": true
+  },
+  "weight": {
+   "value": "243 g",
+   "confidence": 0.55,
+   "source": "https://www.performancebike.com/kmc-x11-chain-grey-11-speed-118-links-x11-gy-gy-118l/p1001046",
+   "source_seen": true
+  },
+  "countryOfOrigin": {
+   "value": null,
+   "confidence": 0.0,
+   "source": null,
+   "source_seen": false
+  },
+  "chain-coating-finish": {
+   "value": "Nickel",
+   "confidence": 0.5,
+   "source": "https://www.halfords.com/cycling/bike-parts/gears-drivetrain-and-cables/kmc-x11-11-speed-chain-323323.html",
+   "source_seen": true
+  },
+  "chain-connection-type": {
+   "value": "Quick link (reusable)",
+   "confidence": 0.7,
+   "source": "https://www.performancebike.com/kmc-x11-chain-grey-11-speed-118-links-x11-gy-gy-118l/p1001046",
+   "source_seen": true
+  },
+  "compatible-bike-type": {
+   "value": null,
+   "confidence": 0.0,
+   "source": null,
+   "source_seen": false
+  },
+  "color": {
+   "value": "Gray",
+   "confidence": 0.65,
+   "source": "https://www.performancebike.com/kmc-x11-chain-grey-11-speed-118-links-x11-gy-gy-118l/p1001046",
+   "source_seen": true
+  }
+ },
+ "steps": [
+  {
+   "name": "web_search",
+   "input": {
+    "query": "KMC X11 chain 11 speed specifications weight"
+   }
+  },
+  {
+   "name": "web_search",
+   "input": {
+    "query": "KMC X11 chain official site"
+   }
+  }
+ ],
+ "calls": [
+  {
+   "stop_reason": "tool_use",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 6,
+    "output_tokens": 2231,
+    "cache_write_tokens": 21816,
+    "cache_read_tokens": 9029,
+    "web_searches": 2
+   }
+  }
+ ],
+ "searches": 2
+}

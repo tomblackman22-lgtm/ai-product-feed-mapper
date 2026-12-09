@@ -1,0 +1,125 @@
+{
+ "notice": "Real product, live web search, unscored. Check each value against its source.",
+ "product": "SRAM Centerline 160mm 6-bolt disc rotor",
+ "brand": "SRAM",
+ "category": "Disc Rotor",
+ "date": "2026-12-09",
+ "model": "claude-haiku-5-5",
+ "cost_gbp": 0.031345,
+ "record": "sram-centerline-160mm-6-bolt-disc-rotor",
+ "status": "submitted",
+ "fields": {
+  "manufacturer": {
+   "value": "SRAM",
+   "confidence": 0.97,
+   "source": "https://worldwidecyclery.com/products/sram-centerline-160mm-rotor-with-rounded-edge",
+   "source_seen": true
+  },
+  "mpn": {
+   "value": "00.5018.037.013",
+   "confidence": 0.95,
+   "source": "https://worldwidecyclery.com/products/sram-centerline-160mm-rotor-with-rounded-edge",
+   "source_seen": true
+  },
+  "gtin": {
+   "value": "710845805516",
+   "confidence": 0.85,
+   "source": "https://www.thepathbikeshop.com/products/sram-centerline-160mm-rotor-wit",
+   "source_seen": true
+  },
+  "weight": {
+   "value": "114 g",
+   "confidence": 0.8,
+   "source": "https://www.thepathbikeshop.com/products/sram-centerline-160mm-rotor-wit",
+   "source_seen": true
+  },
+  "countryOfOrigin": {
+   "value": null,
+   "confidence": 0.0,
+   "source": null,
+   "source_seen": false
+  },
+  "bicycle-brake-type": {
+   "value": "Disc",
+   "confidence": 0.85,
+   "source": "https://www.performancebike.com/sram-centerline-disc-brake-rotor-a1-6bolt-160mm-00.5018.037.013/p1366781?v=663218",
+   "source_seen": true
+  },
+  "compatible-brake-pad": {
+   "value": "All pad compounds",
+   "confidence": 0.85,
+   "source": "https://www.thepathbikeshop.com/products/sram-centerline-160mm-rotor-wit",
+   "source_seen": true
+  },
+  "rotor-construction-type": {
+   "value": "One-piece",
+   "confidence": 0.85,
+   "source": "https://worldwidecyclery.com/products/sram-centerline-160mm-rotor-with-rounded-edge",
+   "source_seen": true
+  },
+  "rotor-mounting-interface": {
+   "value": "6-bolt",
+   "confidence": 0.9,
+   "source": "https://worldwidecyclery.com/products/sram-centerline-160mm-rotor-with-rounded-edge",
+   "source_seen": true
+  },
+  "compatible-bike-type": {
+   "value": null,
+   "confidence": 0.0,
+   "source": null,
+   "source_seen": false
+  },
+  "color": {
+   "value": "Silver",
+   "confidence": 0.8,
+   "source": "https://bicyclewarehouse.com/products/centerline-disc-brake-rotor-160mm-6-bolt-silver",
+   "source_seen": true
+  }
+ },
+ "steps": [
+  {
+   "name": "web_search",
+   "input": {
+    "query": "SRAM Centerline 160mm 6-bolt disc rotor"
+   }
+  },
+  {
+   "name": "web_search",
+   "input": {
+    "query": "SRAM Centerline rotor 160mm specifications weight GTIN"
+   }
+  },
+  {
+   "name": "web_search",
+   "input": {
+    "query": "sram.com CenterLine 6-bolt rotor 160mm 00.5018.037.013"
+   }
+  },
+  {
+   "name": "web_fetch",
+   "input": {
+    "url": "https://worldwidecyclery.com/products/sram-centerline-160mm-rotor-with-rounded-edge"
+   }
+  },
+  {
+   "name": "web_fetch",
+   "input": {
+    "url": "https://www.thepathbikeshop.com/products/sram-centerline-160mm-rotor-wit"
+   }
+  }
+ ],
+ "calls": [
+  {
+   "stop_reason": "tool_use",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 8,
+    "output_tokens": 2743,
+    "cache_write_tokens": 59609,
+    "cache_read_tokens": 35806,
+    "web_searches": 3
+   }
+  }
+ ],
+ "searches": 3
+}

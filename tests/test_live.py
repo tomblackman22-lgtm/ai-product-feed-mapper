@@ -82,9 +82,12 @@ def test_the_owner_must_approve_the_product_list(tmp_path):
     assert live.load_products(products_file(tmp_path))[0]["brand"] == "KMC"
 
 
-def test_committed_list_waits_for_the_owner():
-    with pytest.raises(SystemExit):
-        live.load_products()
+def test_every_approved_product_has_a_recorded_result():
+    # The owner approved the list on 9 Dec 2026 and ran the demo; each product's result is committed.
+    for p in live.load_products():
+        d = json.loads((live.LIVE_DIR / f"{live.slug(p['name'])}.json").read_text(encoding="utf-8"))
+        assert d["status"] == "submitted" and d["product"] == p["name"]
+        assert all(f["source_seen"] for f in d["fields"].values() if f["value"]), p["name"]
 
 
 def test_run_resumes_a_paused_turn_checks_sources_and_logs_search_fees(tmp_path, settings):

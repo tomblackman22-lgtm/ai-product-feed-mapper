@@ -1,0 +1,95 @@
+{
+ "notice": "Real product, live web search, unscored. Check each value against its source.",
+ "product": "Shimano Deore XT CS-M8100-12 cassette 10-51T",
+ "brand": "Shimano",
+ "category": "Cassette",
+ "date": "2026-12-09",
+ "model": "claude-haiku-5-5",
+ "cost_gbp": 0.021484,
+ "record": "shimano-deore-xt-cs-m8100-12-cassette-10-51t",
+ "status": "submitted",
+ "fields": {
+  "manufacturer": {
+   "value": "Shimano",
+   "confidence": 0.95,
+   "source": "https://www.ebike24.com/shimano-deore-xt-cs-m8100-12-speed-cassette",
+   "source_seen": true
+  },
+  "mpn": {
+   "value": "ICSM8100051",
+   "confidence": 0.75,
+   "source": "https://www.bikesociety.com.au/shop/bike-components/shimano-cs-m8100-deore-xt-12-speed-cassette",
+   "source_seen": true
+  },
+  "gtin": {
+   "value": "4550170443849",
+   "confidence": 0.85,
+   "source": "https://www.bikesociety.com.au/shop/bike-components/shimano-cs-m8100-deore-xt-12-speed-cassette",
+   "source_seen": true
+  },
+  "weight": {
+   "value": "470 g",
+   "confidence": 0.85,
+   "source": "https://www.bikesociety.com.au/shop/bike-components/shimano-cs-m8100-deore-xt-12-speed-cassette",
+   "source_seen": true
+  },
+  "countryOfOrigin": {
+   "value": null,
+   "confidence": 0.0,
+   "source": null,
+   "source_seen": false
+  },
+  "cassette-speed-compatibility": {
+   "value": "12-speed",
+   "confidence": 0.95,
+   "source": "https://www.ebike24.com/shimano-deore-xt-cs-m8100-12-speed-cassette",
+   "source_seen": true
+  },
+  "compatible-bike-type": {
+   "value": "Mountain",
+   "confidence": 0.85,
+   "source": "https://www.biketiresdirect.com/product/shimano-xt-cs-m8100-12spd-cassette?v=XT81051",
+   "source_seen": true
+  },
+  "color": {
+   "value": "Silver",
+   "confidence": 0.4,
+   "source": "https://bicyclewarehouse.com/products/cass-shim-xt-m8100-12-spd-10-51",
+   "source_seen": true
+  }
+ },
+ "steps": [
+  {
+   "name": "web_search",
+   "input": {
+    "query": "Shimano Deore XT CS-M8100-12 cassette 10-51T"
+   }
+  },
+  {
+   "name": "web_search",
+   "input": {
+    "query": "Shimano CS-M8100-12 specifications weight GTIN"
+   }
+  },
+  {
+   "name": "web_fetch",
+   "input": {
+    "url": "https://bike.shimano.com/en-SG/products/components/pdp.P-CS-M8100-12.html"
+   }
+  }
+ ],
+ "calls": [
+  {
+   "stop_reason": "tool_use",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 8,
+    "output_tokens": 2514,
+    "cache_write_tokens": 42039,
+    "cache_read_tokens": 34228,
+    "web_searches": 2
+   }
+  }
+ ],
+ "searches": 2
+}
