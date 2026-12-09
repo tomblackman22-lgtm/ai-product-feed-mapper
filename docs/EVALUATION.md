@@ -148,3 +148,33 @@ for the top 5.4% of columns, and 99% overall would need 91.7% of columns checked
 **Failure handling.** A reply that errors, expires, is refused or is cut off is saved to read and
 resubmitted on the next run of the same command. A column missing from a reply is scored as "no
 match" with confidence 0 and counted in the file's `issues`.
+
+## 5. Trial (9 Dec 2026)
+
+Ten columns of supplier `s01-alder`, one standard call per variant, run by the owner. Files:
+`results/eval/trial-{A,B,C}.json`; raw replies in `results/runs/trial-*/`.
+
+| Variant | Right | Cost (£) | Output tokens |
+|---|---|---|---|
+| A | 9/10 | 0.0185 | 525 |
+| B | 9/10 | 0.0248 | 849 |
+| C | 9/10 | 0.0330 | 775 |
+
+No reply was cut off, and none had missing, duplicated or invalid entries.
+
+**Every wrong answer, read:**
+- **A: `UOM` → no match (gold: weight).** With names only, "unit of measure" reads as a sales unit.
+  B and C, which see the value `g`, both got it right.
+- **B and C: `Vendor Part No` → sku (gold: mpn).** Both reasons say the column could be the
+  manufacturer's part number. The trial showed the model only ten columns, so `Cat No`, the
+  supplier's real code, was not in view. C's reason for `UOM` makes the same point about `Net
+  Weight`. These two errors come from the trial's design, not the mapper: the full runs show every
+  column. "Vendor part number" is still a genuinely ambiguous header, and it is watched in the full
+  runs. The gold file is not changed after a run.
+
+**Confidence.** The three wrong answers had confidence 0.55–0.60. Twenty-two of the 27 right
+answers had 0.85 or more. That is an early sign for H2, from far too few columns to rely on.
+
+**Decision: no change to the mapper before the full runs.** No failure pointed to a fault in the
+prompt or the parser. Real token use was far below the estimate's thinking allowance, so the full
+runs should cost about £1 per variant, against the £2.43–2.57 upper bound.

@@ -1,0 +1,11 @@
+{
+ "model": "claude-opus-5-5",
+ "stop_reason": "end_turn",
+ "text": "{\"mappings\":[{\"column\":\"UPC/EAN\",\"targets\":[\"gtin\"],\"confidence\":0.95,\"reason\":\"13-digit barcode numbers are GTINs.\"},{\"column\":\"Vendor Part No\",\"targets\":[\"sku\"],\"confidence\":0.55,\"reason\":\"Part code from the vendor, i.e. the supplier's own product code; the brand prefixes leave mpn possible.\"},{\"column\":\"QOH\",\"targets\":[\"inventoryLevel\"],\"confidence\":0.9,\"reason\":\"Quantity on hand is the stock level.\"},{\"column\":\"GP%\",\"targets\":[],\"confidence\":0.92,\"reason\":\"Gross profit margin is internal data.\"},{\"column\":\"Trd \u00a3\",\"targets\":[],\"confidence\":0.92,\"reason\":\"Trade price has no target.\"},{\"column\":\"Cond\",\"targets\":[\"itemCondition\"],\"confidence\":0.93,\"reason\":\"Holds the product condition, e.g. New.\"},{\"column\":\"Rotor Mount\",\"targets\":[\"rotor-mounting-interface\"],\"confidence\":0.93,\"reason\":\"Centrelock and 6 Bolt are rotor mounting interfaces.\"},{\"column\":\"Pull Ratio\",\"targets\":[\"brake-lever-pull-type\"],\"confidence\":0.88,\"reason\":\"V-Brake, Road and Dual are brake lever pull types.\"},{\"column\":\"UOM\",\"targets\":[\"weight\"],\"confidence\":0.45,\"reason\":\"Unit 'g' is likely the weight unit split from a weight value.\"},{\"column\":\"Img 1\",\"targets\":[\"image\"],\"confidence\":0.95,\"reason\":\"Holds product image URLs.\"}]}",
+ "usage": {
+  "cache_read_tokens": 0,
+  "cache_write_tokens": 2449,
+  "input_tokens": 446,
+  "output_tokens": 849
+ }
+}
