@@ -16,6 +16,9 @@ def main(argv: list[str] | None = None) -> int:
     g.add_argument("--out", type=Path, default=None, help="default: data/dev")
     sub.add_parser("heldout", help="write the three held-out feeds (no gold: the owner writes it)")
     sub.add_parser("world", help="write the synthetic web, damaged records and truth for enrichment")
+    en = sub.add_parser("enrich", help="enrichment agent: estimate (free), trial or run (PAID)")
+    en.add_argument("action", choices=["estimate", "trial", "run"])
+    en.add_argument("variant", nargs="?", choices=["R", "N"], help="R research, N no research")
     sub.add_parser("schema", help="summarise the target schema")
     e = sub.add_parser("evaluate", help="score a mapper on the development feeds and write a results file")
     e.add_argument("mapper", choices=["baseline"])
@@ -27,6 +30,8 @@ def main(argv: list[str] | None = None) -> int:
     rn.add_argument("--no-wait", action="store_true", help="submit or check the batch, then exit")
     sub.add_parser("report", help="regenerate every figure in the documents from results/")
     a = p.parse_args(argv)
+    if a.cmd == "enrich":
+        return _enrich(a)
     if a.cmd == "world":
         from feedmapper.config import ROOT
         from feedmapper.enrich.score import score_all
@@ -139,3 +144,35 @@ def main(argv: list[str] | None = None) -> int:
 
 if __name__ == "__main__":
     sys.exit(main())
+
+
+def _enrich(a: argparse.Namespace) -> int:
+    from feedmapper import ledger
+    from feedmapper.config import load_settings
+    from feedmapper.enrich import run as er
+    from feedmapper.runner import make_client
+
+    settings = load_settings()
+    if a.action == "estimate":
+        for k, (typ, up) in er.estimate(settings).items():
+            print(f"  {k:<26} about £{typ:.2f}, at most £{up:.2f}")
+        print(f"spent so far £{ledger.total_gbp(settings):.4f}; cap £{settings.cap_gbp:.2f}")
+        return 0
+    if a.variant is None:
+        raise SystemExit("give a variant: R (research) or N (no research)")
+    trial = a.action == "trial"
+    repeats = 1 if trial else er.REPEATS
+    results = er.run_enrich(
+        a.action, a.variant, settings, make_client(), repeats=repeats, products=er.TRIAL_PRODUCTS if trial else None
+    )
+    report = er.score_run(a.action, a.variant, results, repeats)
+    for i, r in enumerate(report["repeats"], 1):
+        print(
+            f"{a.action} {a.variant} repeat {i}: filled {r['fill']['k']}/{r['fill']['n']} missing "
+            f"(right when filled {r['fill_precision']['rate']}), "
+            f"corrected {r['correction']['k']}/{r['correction']['n']}, "
+            f"harmed {r['harm']['k']}/{r['harm']['n']}, wrong product {r['wrong_product']['k']}, "
+            f"citations valid {r['citation_valid']['rate']}; {r['run']['submitted']}/{r['run']['products']} submitted"
+        )
+    print(f"spent so far £{ledger.total_gbp(settings):.4f}; cap £{settings.cap_gbp:.2f}")
+    return 0

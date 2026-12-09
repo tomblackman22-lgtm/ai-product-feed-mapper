@@ -1,5 +1,5 @@
 # Every target has a PowerShell equivalent in make.ps1 (e.g. `./make.ps1 check`).
-.PHONY: check lint test personal commits preflight feeds heldout world schema baseline estimate trial run report
+.PHONY: enrich-estimate enrich-trial enrich-run check lint test personal commits preflight feeds heldout world schema baseline estimate trial run report
 UV := uv run -q
 
 check: lint test personal commits
@@ -47,6 +47,16 @@ trial:
 
 run:
 	$(UV) feedmapper run $(V)
+
+# Enrichment. Estimate is free; trial and run are PAID. Usage: make enrich-trial V=R (R or N)
+enrich-estimate:
+	$(UV) feedmapper enrich estimate
+
+enrich-trial:
+	$(UV) feedmapper enrich trial $(V)
+
+enrich-run:
+	$(UV) feedmapper enrich run $(V)
 
 report:
 	$(UV) feedmapper report

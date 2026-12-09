@@ -275,3 +275,26 @@ the project now instead of finishing the held-out test. The new plan is `docs/PL
 against truth known by construction on a synthetic offline web, so no owner answer key is needed.
 The development mapping results stand, labelled as development figures only. The 41 held-out
 answers written before the switch are not used.
+
+## Phase 5 (9 Dec 2026)
+
+**D25 The agent's loop.** For each record the model gets two tools, `search` and `fetch`, over the
+synthetic web, and submits through a third, `submit_enrichment`. That tool's schema is strict and
+lists exactly the record's wanted fields. Opus 5.5 rejects forced tool choice, so the instructions
+ask for the submit call, and a turn that ends without it gets up to two reminders. A product gets at
+most 16 model calls. Each assistant turn goes back exactly as it came, thinking included.
+Automatic prompt caching keeps the earlier turns cheap. The allowed values for each attribute are
+in the prompt, as a person doing the job would be given them; the truth never is. A static test
+checks that the agent and its tools import nothing that knows the truth.
+
+**D26 The no-research baseline is the same agent without the two web tools.** The instructions,
+record and submit tool are identical, so the only difference is looking things up (hypothesis E4,
+rule E3).
+
+**D27 The plan's cost estimate was too low.** `feedmapper enrich estimate`, using generous
+assumptions (8 calls a product, 2,000 output tokens a call), puts the 10-product research trial at
+about £3.81 and a full research run (40 products × 3) at about £46: far past the cap, against the
+plan's £6–11. The plan underestimated output and thinking per call. The trial measures the real
+figure. A decision on the full runs (fewer products or repeats, a cheaper model, or a higher cap)
+waits for that measurement and the owner. Each product is checked against the cap before it is paid
+for, using its upper bound.
