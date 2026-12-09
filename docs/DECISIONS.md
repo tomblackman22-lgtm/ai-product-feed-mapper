@@ -174,3 +174,21 @@ only draws generic values, and a test fails if any of these names appears in a f
 - every development feed loads while any read under a `gold/` directory is blocked.
 
 Each check was shown to fail on a planted probe module before being trusted.
+
+## Phase 2 (9 Dec 2026)
+
+**D11 The baseline sees only headers, and its threshold is tuned on the tuning feeds.** A
+name-matching baseline is the simplest honest comparison: it is what a person with a fuzzy-match
+spreadsheet formula would do. Giving it no synonym list keeps it from encoding knowledge of the
+generator. Its "no match" threshold is the one free choice, so it is chosen on the tuning feeds by
+the same harness, as the AI mapper's prompt will be. Tuning-feed and checking-feed accuracy came
+out at 51.2% and 50.3%, so the choice did not over-fit.
+
+**D12 Correct means an exact set match; partial overlap is reported but never credited.** Crediting
+partial answers would reward a mapper for splitting merged columns badly. The partial rate is in
+every results file so the difference is visible.
+
+**D13 Results files are committed and must match a fresh run.** Every figure in
+`docs/EVALUATION.md` comes from `results/eval/baseline-dev.json`, which records the mapper,
+its parameters and a SHA-256 fingerprint of the feeds and gold files it scored. A test fails if the
+committed file differs from a fresh run, so a stale number cannot survive a change.
