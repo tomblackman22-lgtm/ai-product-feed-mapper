@@ -16,6 +16,8 @@ class BudgetExceeded(Exception):
 CACHE_WRITE_X, CACHE_READ_X = 1.25, 0.10
 # The Message Batches API charges half the standard rate on every kind of token.
 BATCH_X = 0.5
+# Server-side web search is billed per search: US$10 per 1,000. Web fetch has no per-use fee.
+WEB_SEARCH_USD = 0.01
 
 
 def cost_gbp(
@@ -26,6 +28,7 @@ def cost_gbp(
     cache_write_tokens: int = 0,
     cache_read_tokens: int = 0,
     batch: bool = False,
+    web_searches: int = 0,
 ) -> float:
     p = settings.price(model)
     usd = (
@@ -34,7 +37,7 @@ def cost_gbp(
         + cache_write_tokens * p["input"] * CACHE_WRITE_X
         + cache_read_tokens * p["input"] * CACHE_READ_X
     ) / 1e6
-    return usd * settings.gbp_per_usd * (BATCH_X if batch else 1.0)
+    return (usd * (BATCH_X if batch else 1.0) + web_searches * WEB_SEARCH_USD) * settings.gbp_per_usd
 
 
 def entries(settings: Settings) -> list[dict]:
@@ -68,6 +71,7 @@ def record(
     cache_read_tokens: int = 0,
     calls: int = 1,
     batch: bool = False,
+    web_searches: int = 0,
     now: datetime | None = None,
 ) -> dict:
     p = settings.price(model)
@@ -84,9 +88,14 @@ def record(
         "gbp_per_usd": settings.gbp_per_usd,
         "batch": batch,
         "cost_gbp": round(
-            cost_gbp(settings, model, input_tokens, output_tokens, cache_write_tokens, cache_read_tokens, batch), 6
+            cost_gbp(
+                settings, model, input_tokens, output_tokens, cache_write_tokens, cache_read_tokens, batch, web_searches
+            ),
+            6,
         ),
     }
+    if web_searches:
+        e["web_searches"] = web_searches
     settings.ledger.parent.mkdir(parents=True, exist_ok=True)
     with settings.ledger.open("a", encoding="utf-8", newline="\n") as f:
         f.write(json.dumps(e, sort_keys=True) + "\n")

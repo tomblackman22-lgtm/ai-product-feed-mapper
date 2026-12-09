@@ -1,4 +1,4 @@
-"""Command line: `feedmapper preflight | generate | schema | evaluate | estimate | trial | run | publish | report`."""
+"""Command line: `feedmapper <command>`; run `feedmapper --help` for the list."""
 
 from __future__ import annotations
 
@@ -35,6 +35,9 @@ def main(argv: list[str] | None = None) -> int:
     rn.add_argument("--no-wait", action="store_true", help="submit or check the batch, then exit")
     pb = sub.add_parser("publish", help="write the Shopify, WooCommerce and Google files and the review queue (free)")
     pb.add_argument("--decisions", help="a person's review decisions (default data/review/decisions.csv)")
+    lv = sub.add_parser("live", help="live demo on real products: estimate (free) or run (PAID)")
+    lv.add_argument("action", choices=["estimate", "run"])
+    sub.add_parser("site", help="build the demo page docs/index.html from results/ (free)")
     sub.add_parser("report", help="regenerate every figure in the documents from results/")
     a = p.parse_args(argv)
     if a.cmd == "enrich":
@@ -73,6 +76,33 @@ def main(argv: list[str] | None = None) -> int:
             f"{q['rows']} for review in {OUT_DIR.name}/review-queue.csv; {r['decisions_applied']} decisions applied"
         )
         return 1 if any(f["problems"] for f in r["formats"].values()) else 0
+    if a.cmd == "live":
+        from feedmapper import ledger
+        from feedmapper.config import load_settings
+        from feedmapper.enrich import live
+        from feedmapper.schema import load_target_schema
+
+        settings = load_settings()
+        n = len(live.load_products())
+        up = live.upper_bound_gbp(settings, settings.enrich_model)
+        print(f"{n} products on {settings.enrich_model}: up to £{up:.2f} each, £{up * n:.2f} in all")
+        print(f"spent so far £{ledger.total_gbp(settings):.4f}; cap £{settings.cap_gbp:.2f}")
+        if a.action == "run":
+            from feedmapper.runner import make_client
+
+            for r in live.run(make_client(), settings, load_target_schema()):
+                found = sum(1 for f in r["fields"].values() if f["value"])
+                print(
+                    f"  {r['product']}: {r['status']}, {found}/{len(r['fields'])} values, "
+                    f"{r['searches']} searches, £{r['cost_gbp']:.4f}"
+                )
+            print(f"spent so far £{ledger.total_gbp(settings):.4f}; next: feedmapper site")
+        return 0
+    if a.cmd == "site":
+        from feedmapper.site import SITE, write
+
+        print(f"{'updated' if write() else 'already up to date'}: {SITE.name}")
+        return 0
     if a.cmd == "report":
         from feedmapper.report import write_all
 

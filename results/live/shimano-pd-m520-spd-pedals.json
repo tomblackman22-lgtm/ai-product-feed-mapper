@@ -1,0 +1,125 @@
+{
+ "notice": "Real product, live web search, unscored. Check each value against its source.",
+ "product": "Shimano PD-M520 SPD pedals",
+ "brand": "Shimano",
+ "category": "Pedals",
+ "date": "2026-12-09",
+ "model": "claude-haiku-5-5",
+ "cost_gbp": 0.03727,
+ "record": "shimano-pd-m520-spd-pedals",
+ "status": "submitted",
+ "fields": {
+  "manufacturer": {
+   "value": "Shimano",
+   "confidence": 0.9,
+   "source": "https://www.rosebikes.com/p/shimano-spd-pd-m520-pedals-38001",
+   "source_seen": true
+  },
+  "mpn": {
+   "value": "PD-M520",
+   "confidence": 0.55,
+   "source": "https://steedcycles.com/products/shimano-pd-m520-spd-pedal",
+   "source_seen": true
+  },
+  "gtin": {
+   "value": null,
+   "confidence": 0.0,
+   "source": null,
+   "source_seen": false
+  },
+  "weight": {
+   "value": "380 g",
+   "confidence": 0.85,
+   "source": "https://www.performancebike.com/shimano-pdm520-mountain-spd-pedals-black-epdm520l/p332759",
+   "source_seen": true
+  },
+  "countryOfOrigin": {
+   "value": null,
+   "confidence": 0.0,
+   "source": null,
+   "source_seen": false
+  },
+  "bicycle-pedal-type": {
+   "value": "Clipless (dual-sided)",
+   "confidence": 0.85,
+   "source": "https://www.rei.com/product/705311/shimano-pd-m520-spd-pedals",
+   "source_seen": true
+  },
+  "compatible-cleat-system": {
+   "value": "SPD (2-bolt)",
+   "confidence": 0.8,
+   "source": "https://www.competitivecyclist.com/shimano-pd-m520-mtb-spd-bike-pedal",
+   "source_seen": true
+  },
+  "material": {
+   "value": "Aluminum",
+   "confidence": 0.6,
+   "source": "https://www.performancebike.com/shimano-pdm520-mountain-spd-pedals-black-epdm520l/p332759",
+   "source_seen": true
+  },
+  "pedal-spindle-material": {
+   "value": "Chromoly steel",
+   "confidence": 0.8,
+   "source": "https://steedcycles.com/products/shimano-pd-m520-spd-pedal",
+   "source_seen": true
+  },
+  "pedal-spindle-thread-size": {
+   "value": "9/16 inch",
+   "confidence": 0.8,
+   "source": "https://www.performancebike.com/shimano-pdm520-mountain-spd-pedals-black-epdm520l/p332759",
+   "source_seen": true
+  },
+  "compatible-bike-type": {
+   "value": "Mountain",
+   "confidence": 0.6,
+   "source": "https://www.performancebike.com/shimano-pdm520-mountain-spd-pedals-black-epdm520l/p332759",
+   "source_seen": true
+  },
+  "color": {
+   "value": null,
+   "confidence": 0.0,
+   "source": null,
+   "source_seen": false
+  }
+ },
+ "steps": [
+  {
+   "name": "web_search",
+   "input": {
+    "query": "Shimano PD-M520 SPD pedals specifications weight"
+   }
+  },
+  {
+   "name": "web_search",
+   "input": {
+    "query": "Shimano PD-M520 pedal EAN JAN code"
+   }
+  },
+  {
+   "name": "web_search",
+   "input": {
+    "query": "Shimano PD-M520 pedals manufactured in Japan country of origin"
+   }
+  },
+  {
+   "name": "web_search",
+   "input": {
+    "query": "bike.shimano.com PD-M520 SPD pedal"
+   }
+  }
+ ],
+ "calls": [
+  {
+   "stop_reason": "tool_use",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 8,
+    "output_tokens": 2790,
+    "cache_write_tokens": 38795,
+    "cache_read_tokens": 34286,
+    "web_searches": 4
+   }
+  }
+ ],
+ "searches": 4
+}

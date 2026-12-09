@@ -1,5 +1,5 @@
 # Every target has a PowerShell equivalent in make.ps1 (e.g. `./make.ps1 check`).
-.PHONY: enrich-estimate enrich-trial enrich-run check lint test personal commits preflight feeds heldout world schema baseline estimate trial run publish report
+.PHONY: enrich-estimate enrich-trial enrich-run check lint test personal commits preflight feeds heldout world schema baseline estimate trial run publish live-estimate live-run site report
 UV := uv run -q
 
 check: lint test personal commits
@@ -60,6 +60,15 @@ enrich-run:
 
 publish:
 	$(UV) feedmapper publish
+
+live-estimate:
+	$(UV) feedmapper live estimate
+
+live-run:
+	$(UV) feedmapper live run
+
+site:
+	$(UV) feedmapper site
 
 report:
 	$(UV) feedmapper report

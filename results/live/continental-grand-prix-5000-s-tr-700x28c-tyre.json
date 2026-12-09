@@ -1,0 +1,113 @@
+{
+ "notice": "Real product, live web search, unscored. Check each value against its source.",
+ "product": "Continental Grand Prix 5000 S TR 700x28c tyre",
+ "brand": "Continental",
+ "category": "Tubeless Ready Tyre",
+ "date": "2026-12-09",
+ "model": "claude-haiku-5-5",
+ "cost_gbp": 0.019724,
+ "record": "continental-grand-prix-5000-s-tr-700x28c-tyre",
+ "status": "submitted",
+ "fields": {
+  "manufacturer": {
+   "value": "Continental",
+   "confidence": 0.95,
+   "source": "https://www.bike24.com/p2530144.html",
+   "source_seen": true
+  },
+  "mpn": {
+   "value": "0101867",
+   "confidence": 0.85,
+   "source": "https://evolutionbikes.it/en/products/copertoncino-continental-grand-prix-5000-700x28-str/",
+   "source_seen": true
+  },
+  "gtin": {
+   "value": "4019238054422",
+   "confidence": 0.92,
+   "source": "https://evolutionbikes.it/en/products/copertoncino-continental-grand-prix-5000-700x28-str/",
+   "source_seen": true
+  },
+  "weight": {
+   "value": "280 g",
+   "confidence": 0.7,
+   "source": "https://evolutionbikes.it/en/products/copertoncino-continental-grand-prix-5000-700x28-str/",
+   "source_seen": true
+  },
+  "countryOfOrigin": {
+   "value": "Germany",
+   "confidence": 0.8,
+   "source": "https://www.all4cycling.com/en/products/copertoncino-continental-gp-5000-s-tr-28mm",
+   "source_seen": true
+  },
+  "cycling-style": {
+   "value": null,
+   "confidence": 0.0,
+   "source": null,
+   "source_seen": false
+  },
+  "e-bike-speed-rating": {
+   "value": null,
+   "confidence": 0.0,
+   "source": null,
+   "source_seen": false
+  },
+  "puncture-protection-technology": {
+   "value": "Other",
+   "confidence": 0.7,
+   "source": "https://evolutionbikes.it/en/products/copertoncino-continental-grand-prix-5000-700x28-str/",
+   "source_seen": true
+  },
+  "tire-bead-type": {
+   "value": "Folding",
+   "confidence": 0.9,
+   "source": "https://www.bike24.com/p2530144.html",
+   "source_seen": true
+  },
+  "tread-pattern-type": {
+   "value": null,
+   "confidence": 0.0,
+   "source": null,
+   "source_seen": false
+  },
+  "compatible-bike-type": {
+   "value": "Road",
+   "confidence": 0.85,
+   "source": "https://www.bike24.com/p2530144.html",
+   "source_seen": true
+  },
+  "color": {
+   "value": "Black",
+   "confidence": 0.9,
+   "source": "https://evolutionbikes.it/en/products/copertoncino-continental-grand-prix-5000-700x28-str/",
+   "source_seen": true
+  }
+ },
+ "steps": [
+  {
+   "name": "web_search",
+   "input": {
+    "query": "Continental Grand Prix 5000 S TR 700x28c tyre specifications"
+   }
+  },
+  {
+   "name": "web_search",
+   "input": {
+    "query": "Continental Grand Prix 5000 S TR 28-622 weight GTIN"
+   }
+  }
+ ],
+ "calls": [
+  {
+   "stop_reason": "tool_use",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input_tokens": 6,
+    "output_tokens": 2560,
+    "cache_write_tokens": 26225,
+    "cache_read_tokens": 9596,
+    "web_searches": 2
+   }
+  }
+ ],
+ "searches": 2
+}

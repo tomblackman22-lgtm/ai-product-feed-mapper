@@ -349,3 +349,15 @@ prefix 2 (restricted circulation) so that they can never match a real product (d
 accept that prefix. The Google feed therefore leaves `gtin` empty and identifies each product by brand
 and `mpn`. Shopify and WooCommerce still get the barcode. The validator rejects prefix-2 barcodes, so
 the rule is enforced, not just assumed.
+
+**D34 Demo page and live demo (9 Dec 2026).** The demo page (`docs/index.html`) is one static file,
+built by `feedmapper site` from the committed results. It has no scripts and loads nothing from the
+network, and a test rebuilds it and compares it with the committed copy. The walkthrough product is p01
+(brake pads): it has a fill, a correction, a value sent to review and a look-alike product on the web.
+
+The live demo (D24) runs the same agent, instructions and model on five real, publicly listed products,
+using the API's server-side web search and web fetch. Each source must be a URL. A value counts as
+checkable only if its source URL was among the pages the agent saw. Searches are capped at five and
+fetches at six per product. Search fees (US$10 per 1,000) go in the cost ledger. Claude proposed the
+products in `config/live_products.yaml`. Nothing runs until the owner sets `approved: true`. The results
+are unscored, and the page labels them as real and sourced.
