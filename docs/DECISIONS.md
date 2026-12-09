@@ -298,3 +298,11 @@ plan's £6–11. The plan underestimated output and thinking per call. The trial
 figure. A decision on the full runs (fewer products or repeats, a cheaper model, or a higher cap)
 waits for that measurement and the owner. Each product is checked against the cap before it is paid
 for, using its upper bound.
+
+**D28 Enrichment runs on Haiku 5.5 (owner, 9 Dec 2026).** After D27, the owner chose the cheapest
+option. Haiku 5.5 costs $0.10 / $0.50 per million tokens against Opus 5.5's $4 / $20, so the same
+estimate gives about £0.10 for the research trial and about £1.14 for a full research run (at most
+£3.54). Enrichment has its own model setting (`enrich.model` in config/settings.yaml); the mapper
+keeps Opus 5.5, so the Phase 1–3 mapping results are unchanged. The results are reported as Haiku
+5.5 results: a weaker model may fill fewer fields or pick the decoy more often. That is part of
+what the runs measure, not a reason to change the targets in PLAN §10.

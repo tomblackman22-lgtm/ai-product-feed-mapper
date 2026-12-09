@@ -47,7 +47,7 @@ def _loop_cost(settings: Settings, base_tokens: int, calls: int, out_tokens: int
         fresh = base_tokens if k == 0 else GROWTH_TOKENS + out_tokens
         total += ledger.cost_gbp(
             settings,
-            settings.model,
+            settings.enrich_model,
             input_tokens=0,
             output_tokens=out_tokens,
             cache_write_tokens=fresh,
@@ -61,8 +61,8 @@ def base_tokens(variant: str, record: dict, schema: TargetSchema, settings: Sett
         VARIANT[variant],
         record,
         [{"role": "user", "content": user_message(record, schema)}],
-        model=settings.model,
-        effort=settings.effort,
+        model=settings.enrich_model,
+        effort=settings.enrich_effort,
     )
     chars = len(p["system"]) + len(json.dumps(p["tools"])) + len(p["messages"][0]["content"])
     return int(chars / CHARS_PER_TOKEN)
@@ -121,7 +121,9 @@ def run_enrich(
         _, upper = per_product(settings, variant, rec, schema)
         with lock:
             ledger.ensure_budget(settings, upper)
-        res = run_agent(client, VARIANT[variant], rec, schema, web, model=settings.model, effort=settings.effort)
+        res = run_agent(
+            client, VARIANT[variant], rec, schema, web, model=settings.enrich_model, effort=settings.enrich_effort
+        )
         with lock:
             if res.calls:
                 total = {u: sum(c["usage"][u] for c in res.calls) for u in res.calls[0]["usage"]}

@@ -26,6 +26,8 @@ class Settings:
     costs_doc: Path
     runs: Path
     frozen_variant: str
+    enrich_model: str
+    enrich_effort: str
     review_threshold: float
 
     def price(self, model: str) -> dict[str, float]:
@@ -58,12 +60,15 @@ def load_settings(path: Path | None = None, root: Path = ROOT) -> Settings:
             runs=root / d["paths"]["runs"],
             frozen_variant=str(d["frozen"]["variant"]),
             review_threshold=float(d["frozen"]["review_threshold"]),
+            enrich_model=str(d["enrich"]["model"]),
+            enrich_effort=str(d["enrich"]["effort"]),
         )
     except (KeyError, TypeError, ValueError) as e:
         raise ConfigError(f"{path.name}: missing or malformed setting: {e}") from e
-    if s.effort not in {"low", "medium", "high", "xhigh", "max"}:
+    if not {s.effort, s.enrich_effort} <= {"low", "medium", "high", "xhigh", "max"}:
         raise ConfigError(f"{path.name}: effort {s.effort!r} is not a valid level")
     if s.frozen_variant not in {"A", "B", "C"} or not 0.0 <= s.review_threshold <= 1.0:
         raise ConfigError(f"{path.name}: frozen variant or review threshold is invalid")
-    s.price(s.model)  # the configured model must have a price
+    s.price(s.model)  # each configured model must have a price
+    s.price(s.enrich_model)
     return s

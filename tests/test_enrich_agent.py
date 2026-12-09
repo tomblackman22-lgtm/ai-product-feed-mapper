@@ -172,6 +172,7 @@ def test_trial_runs_ten_products_records_cost_and_resumes(settings, tmp_path):
     res = er.run_enrich("trial", "N", settings, client, products=er.TRIAL_PRODUCTS, workers=2)
     assert len(res) == 10 and len(client.requests) == 10
     assert len(ledger.entries(settings)) == 10 and ledger.total_gbp(settings) > 0
+    assert {r["model"] for r in client.requests} == {settings.enrich_model} == {"claude-haiku-5-5"}
     er.run_enrich("trial", "N", settings, client, products=er.TRIAL_PRODUCTS, workers=2)
     assert len(client.requests) == 10  # nothing paid twice
     report = er.score_run("trial", "N", res, 1, out_dir=tmp_path)
@@ -180,7 +181,7 @@ def test_trial_runs_ten_products_records_cost_and_resumes(settings, tmp_path):
 
 
 def test_budget_guard_stops_before_paying(settings):
-    ledger.record(settings, step="earlier", model=settings.model, input_tokens=10**9, output_tokens=0)
+    ledger.record(settings, step="earlier", model=settings.enrich_model, input_tokens=10**9, output_tokens=0)
     client = FakeClient(lambda rid: [msg(tool_use("submit_enrichment", {"fields": {}}, "t"))])
     with pytest.raises(ledger.BudgetExceeded):
         er.run_enrich("trial", "R", settings, client, products=2, workers=1)
