@@ -4,6 +4,12 @@ model:
   effort: medium               # Opus 5.5 default; thinking cannot be disabled on this model
   use_batch: true              # Message Batches API, 50% off (owner decision 8 Dec 2026)
 
+# The frozen mapper (tagged mapper-v1). Both values were chosen on development feeds only
+# (docs/DECISIONS.md D19, D20) and must not change once held-out feeds exist.
+frozen:
+  variant: C
+  review_threshold: 0.75       # confidence below this goes to a person (H2 and H3)
+
 # USD per million tokens, Anthropic first-party rates (checked 2026-12-08).
 # Re-check before each paid phase; the ledger records the rate used for every call.
 pricing_usd_per_mtok:
