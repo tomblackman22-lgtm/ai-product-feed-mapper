@@ -1,0 +1,23 @@
+# Live demo products (decision D34). Real, publicly listed products: the agent researches each one with
+# live web search, and the demo page shows every value with its source. Unscored.
+#
+# Proposed by Claude; the owner checks the list and sets `approved: true` before `feedmapper live run`
+# will spend anything. category: one of pads, rotors, levers, cassettes, chainrings, chains, pedals,
+# tyres, tubes, saddles, lights.
+approved: false
+products:
+  - name: Shimano Deore XT CS-M8100-12 cassette 10-51T
+    brand: Shimano
+    category: cassettes
+  - name: KMC X11 chain
+    brand: KMC
+    category: chains
+  - name: Continental Grand Prix 5000 S TR 700x28c tyre
+    brand: Continental
+    category: tyres
+  - name: Shimano PD-M520 SPD pedals
+    brand: Shimano
+    category: pedals
+  - name: SRAM Centerline 160mm 6-bolt disc rotor
+    brand: SRAM
+    category: rotors
