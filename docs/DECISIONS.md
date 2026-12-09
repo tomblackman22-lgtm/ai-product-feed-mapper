@@ -84,9 +84,9 @@ message may start with "fix", "wip" or "update".
 **E3 Email privacy check (8 Dec 2026).** GitHub's temporary pull-request merge commit for
 PR #1 was authored with the owner's personal address, showing that the account's email
 privacy setting was off. CI's commit check now inspects a pull request's real commits, and
-the owner turned the setting on before the first merge. On 9 Dec 2026 the owner also confirmed that "Block command line
-pushes that expose my email" is ticked. The real merge commit on `main` is
-checked by CI on push.
+the owner turned the setting on before the first merge. On 9 Dec 2026 the owner also
+confirmed that "Block command line pushes that expose my email" is ticked. The real merge
+commit on `main` is checked by CI on push.
 
 ## Owner decisions (8 Dec 2026)
 
@@ -119,7 +119,6 @@ explanation in E1, that the session started before the key was added, was wrong.
 **E5 Text files are written as UTF-8 with LF on every platform.** The first Windows preflight
 wrote `docs/COSTS.md` in cp1252 with CRLF, because Python's file calls used the platform
 default. Every `£` became an invalid byte, and `ruff format` then refused to read the file. All
-reads and writes in `src/` now name `encoding="utf-8"`, and writes use `newline="
-"`. Two tests
-guard this: one checks the bytes of a generated `COSTS.md`, and one fails on any `read_text`,
+reads and writes in `src/` now name `encoding="utf-8"`, and writes use `newline="\n"`. Two
+tests guard this: one checks the bytes of a generated `COSTS.md`, and one fails on any `read_text`,
 `write_text` or `open` call in `src/` without `encoding=`.
