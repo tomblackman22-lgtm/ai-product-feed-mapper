@@ -19,6 +19,7 @@ switch ($Target) {
     "estimate"  { Invoke-Step @("feedmapper", "estimate") }
     "trial"     { Invoke-Step @("feedmapper", "trial", $Variant) }
     "run"       { Invoke-Step @("feedmapper", "run", $Variant) }
+    "report"    { Invoke-Step @("feedmapper", "report") }
     "check"     { foreach ($t in "lint", "test", "personal", "commits") { & $PSCommandPath $t; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE } } }
-    default     { Write-Error "Unknown target '$Target'. Use: check, lint, test, personal, commits, preflight, feeds, schema, baseline, estimate, trial <A|B|C>, run <A|B|C>"; exit 2 }
+    default     { Write-Error "Unknown target '$Target'. Use: check, lint, test, personal, commits, preflight, feeds, schema, baseline, estimate, trial <A|B|C>, run <A|B|C>, report"; exit 2 }
 }

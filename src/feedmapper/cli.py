@@ -1,4 +1,4 @@
-"""Command line: `feedmapper preflight | generate | schema | evaluate | estimate | trial | run`."""
+"""Command line: `feedmapper preflight | generate | schema | evaluate | estimate | trial | run | report`."""
 
 from __future__ import annotations
 
@@ -23,7 +23,14 @@ def main(argv: list[str] | None = None) -> int:
     rn = sub.add_parser("run", help="PAID: every development feed three times in one batch; resumable")
     rn.add_argument("variant", choices=["A", "B", "C"])
     rn.add_argument("--no-wait", action="store_true", help="submit or check the batch, then exit")
+    sub.add_parser("report", help="regenerate every figure in the documents from results/")
     a = p.parse_args(argv)
+    if a.cmd == "report":
+        from feedmapper.report import write_all
+
+        changed = write_all()
+        print("updated: " + ", ".join(x.name for x in changed) if changed else "documents already up to date")
+        return 0
     if a.cmd in {"estimate", "trial", "run"}:
         from feedmapper import ledger, runner
         from feedmapper.config import load_settings
