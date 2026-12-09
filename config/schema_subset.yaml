@@ -1,0 +1,49 @@
+# Target schema subset for the fictional marketplace. Built by scripts/build_schema.py.
+# Core fields come from schema.org Product/Offer (CC BY-SA 3.0); `rule` is this project's own
+# marketplace rule. Categories and their attributes come from the Shopify Standard Product
+# Taxonomy (MIT).
+sources:
+  schemaorg_release: "30.1"
+  shopify_taxonomy_release: "2026-08"
+
+core:
+  - {prop: name, rule: "Consumer-facing product title."}
+  - {prop: description, rule: "Full consumer-facing product description."}
+  - {prop: sku, rule: "The seller's own stock code for the item."}
+  - {prop: mpn, rule: "The manufacturer's part number."}
+  - {prop: gtin13, rule: "13-digit barcode (EAN-13)."}
+  - {prop: gtin12, rule: "12-digit barcode (UPC-A)."}
+  - {prop: brand, rule: "Brand name shown to the buyer."}
+  - {prop: manufacturer, rule: "Company that made the item, when it differs from the brand."}
+  - {prop: model, rule: "Model name or model family."}
+  - {prop: category, rule: "The seller's product category or product group."}
+  - {prop: weight, rule: "Weight of the item itself, not the packed or shipping weight."}
+  - {prop: width, rule: "Width of the item."}
+  - {prop: height, rule: "Height of the item."}
+  - {prop: depth, rule: "Depth (length) of the item."}
+  - {prop: countryOfOrigin, rule: "Country where the item was made."}
+  - {prop: image, rule: "URL of the main product image."}
+  - {prop: url, rule: "URL of the product page."}
+  - {prop: itemCondition, rule: "New, used or refurbished."}
+  - {prop: inProductGroupWithID, rule: "Identifier shared by all variants of one product (parent code)."}
+  - {prop: size, rule: "Size as sold, such as M, 700x28c or 160 mm."}
+  - {prop: keywords, rule: "Search keywords or tags."}
+  - {prop: releaseDate, rule: "Date the product was first released."}
+  - {prop: price, rule: "Consumer selling price including VAT."}
+  - {prop: priceCurrency, rule: "ISO 4217 currency code of the price."}
+  - {prop: availability, rule: "Stock status, such as in stock or pre-order."}
+  - {prop: inventoryLevel, rule: "Quantity available to sell now."}
+  - {prop: deliveryLeadTime, rule: "Days from order until the item leaves the warehouse."}
+  - {prop: warranty, rule: "Warranty included with the item."}
+
+categories:
+  - sg-4-4-2-1-5   # Bicycle Brake Pads
+  - sg-4-4-2-1-3   # Bicycle Brake Rotors
+  - sg-4-4-2-4-2   # Bicycle Cassettes & Freewheels
+  - sg-4-4-2-4-4   # Bicycle Chains
+  - sg-4-4-2-21    # Bicycle Tires
+  - sg-4-4-2-22    # Bicycle Tubes
+  - sg-4-4-2-13    # Bicycle Saddles
+  - sg-4-4-2-4-7   # Bicycle Pedals
+  - sg-4-4-1-30    # Bicycle Lights
+  - sg-4-4-1-12-3  # Bicycle Handlebar Grips

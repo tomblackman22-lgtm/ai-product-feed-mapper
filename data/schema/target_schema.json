@@ -1,0 +1,1264 @@
+{
+ "synthetic_marketplace": "Fictional marketplace schema for a portfolio experiment.",
+ "sources": [
+  {
+   "name": "schema.org",
+   "release": "30.1",
+   "file": "schemaorg-current-https.jsonld",
+   "sha256": "0a4b8c4c910fc831ec8695196510973390906a5ee34dc6b862dfec4d21a12f74",
+   "licence": "CC BY-SA 3.0",
+   "used_for": "core field names and descriptions"
+  },
+  {
+   "name": "Shopify Standard Product Taxonomy",
+   "release": "2026-08",
+   "file": [
+    "categories.en.json.gz",
+    "attributes.en.json.gz"
+   ],
+   "sha256": [
+    "bb400431cf6c28cc1ddad9f2d9c5c3c918db94454ebeb68238ffa8740ee89d05",
+    "534ae6280d972a30a27ebe04f63b87bf0b3adfa0c73be54133a7ff03de9d7b4b"
+   ],
+   "licence": "MIT",
+   "used_for": "categories, attribute names, descriptions and values"
+  }
+ ],
+ "categories": [
+  {
+   "id": "sg-4-4-2-1-5",
+   "name": "Bicycle Brake Pads",
+   "full_name": "Sporting Goods > Outdoor Recreation > Cycling > Bicycle Parts > Bicycle Brake Parts > Bicycle Brake Pads",
+   "attributes": [
+    "battery-size",
+    "battery-type",
+    "bicycle-brake-type",
+    "brake-fluid-base",
+    "brake-pad-backing-plate-material",
+    "brake-pad-compound",
+    "color",
+    "compatible-bike-type",
+    "pattern"
+   ]
+  },
+  {
+   "id": "sg-4-4-2-1-3",
+   "name": "Bicycle Brake Rotors",
+   "full_name": "Sporting Goods > Outdoor Recreation > Cycling > Bicycle Parts > Bicycle Brake Parts > Bicycle Brake Rotors",
+   "attributes": [
+    "bicycle-brake-type",
+    "brake-fluid-base",
+    "brake-pad-backing-plate-material",
+    "brake-pad-compound",
+    "color",
+    "compatible-bike-type",
+    "compatible-brake-pad",
+    "pattern",
+    "rotor-construction-type",
+    "rotor-mounting-interface"
+   ]
+  },
+  {
+   "id": "sg-4-4-2-4-2",
+   "name": "Bicycle Cassettes & Freewheels",
+   "full_name": "Sporting Goods > Outdoor Recreation > Cycling > Bicycle Parts > Bicycle Drivetrain Parts > Bicycle Cassettes & Freewheels",
+   "attributes": [
+    "cassette-speed-compatibility",
+    "color",
+    "compatible-bike-type",
+    "pattern"
+   ]
+  },
+  {
+   "id": "sg-4-4-2-4-4",
+   "name": "Bicycle Chains",
+   "full_name": "Sporting Goods > Outdoor Recreation > Cycling > Bicycle Parts > Bicycle Drivetrain Parts > Bicycle Chains",
+   "attributes": [
+    "chain-coating-finish",
+    "chain-connection-type",
+    "color",
+    "compatible-bike-type",
+    "pattern"
+   ]
+  },
+  {
+   "id": "sg-4-4-2-21",
+   "name": "Bicycle Tires",
+   "full_name": "Sporting Goods > Outdoor Recreation > Cycling > Bicycle Parts > Bicycle Tires",
+   "attributes": [
+    "color",
+    "compatible-bike-type",
+    "cycling-style",
+    "e-bike-certification-class",
+    "pattern",
+    "tire-bead-type",
+    "tread-pattern-type"
+   ]
+  },
+  {
+   "id": "sg-4-4-2-22",
+   "name": "Bicycle Tubes",
+   "full_name": "Sporting Goods > Outdoor Recreation > Cycling > Bicycle Parts > Bicycle Tubes",
+   "attributes": [
+    "color",
+    "compatible-bike-type",
+    "pattern",
+    "tube-weight-category",
+    "valve-type"
+   ]
+  },
+  {
+   "id": "sg-4-4-2-13",
+   "name": "Bicycle Saddles",
+   "full_name": "Sporting Goods > Outdoor Recreation > Cycling > Bicycle Parts > Bicycle Saddles",
+   "attributes": [
+    "color",
+    "compatible-bike-type",
+    "cycling-style",
+    "pattern",
+    "saddle-design",
+    "saddle-material",
+    "saddle-mounting-type",
+    "saddle-padding-material",
+    "saddle-rail-material",
+    "target-gender"
+   ]
+  },
+  {
+   "id": "sg-4-4-2-4-7",
+   "name": "Bicycle Pedals",
+   "full_name": "Sporting Goods > Outdoor Recreation > Cycling > Bicycle Parts > Bicycle Drivetrain Parts > Bicycle Pedals",
+   "attributes": [
+    "battery-size",
+    "battery-type",
+    "bicycle-pedal-type",
+    "color",
+    "compatible-bike-type",
+    "compatible-cleat-system",
+    "material",
+    "pattern",
+    "pedal-spindle-material",
+    "pedal-spindle-thread-size"
+   ]
+  },
+  {
+   "id": "sg-4-4-1-30",
+   "name": "Bicycle Lights",
+   "full_name": "Sporting Goods > Outdoor Recreation > Cycling > Bicycle Accessories > Bicycle Lights",
+   "attributes": [
+    "battery-size",
+    "battery-type",
+    "color",
+    "compatible-bike-type",
+    "pattern"
+   ]
+  },
+  {
+   "id": "sg-4-4-1-12-3",
+   "name": "Bicycle Handlebar Grips",
+   "full_name": "Sporting Goods > Outdoor Recreation > Cycling > Bicycle Accessories > Bicycle Handlebar Grips & Decor > Bicycle Handlebar Grips",
+   "attributes": [
+    "color",
+    "compatible-bike-type",
+    "grip-shape",
+    "material",
+    "pattern"
+   ]
+  }
+ ],
+ "targets": [
+  {
+   "id": "core.name",
+   "name": "name",
+   "source": "schema.org",
+   "description": "The name of the item.",
+   "rule": "Consumer-facing product title."
+  },
+  {
+   "id": "core.description",
+   "name": "description",
+   "source": "schema.org",
+   "description": "A description of the item.",
+   "rule": "Full consumer-facing product description."
+  },
+  {
+   "id": "core.sku",
+   "name": "sku",
+   "source": "schema.org",
+   "description": "The Stock Keeping Unit (SKU), i.e. a merchant-specific identifier for a product or service, or the product to which the offer refers.",
+   "rule": "The seller's own stock code for the item."
+  },
+  {
+   "id": "core.mpn",
+   "name": "mpn",
+   "source": "schema.org",
+   "description": "The Manufacturer Part Number (MPN) of the product, or the product to which the offer refers.",
+   "rule": "The manufacturer's part number."
+  },
+  {
+   "id": "core.gtin13",
+   "name": "gtin13",
+   "source": "schema.org",
+   "description": "The GTIN-13 code of the product, or the product to which the offer refers.",
+   "rule": "13-digit barcode (EAN-13)."
+  },
+  {
+   "id": "core.gtin12",
+   "name": "gtin12",
+   "source": "schema.org",
+   "description": "The GTIN-12 code of the product, or the product to which the offer refers.",
+   "rule": "12-digit barcode (UPC-A)."
+  },
+  {
+   "id": "core.brand",
+   "name": "brand",
+   "source": "schema.org",
+   "description": "The brand(s) associated with a product or service, or the brand(s) maintained by an organization or business person.",
+   "rule": "Brand name shown to the buyer."
+  },
+  {
+   "id": "core.manufacturer",
+   "name": "manufacturer",
+   "source": "schema.org",
+   "description": "The manufacturer of the product.",
+   "rule": "Company that made the item, when it differs from the brand."
+  },
+  {
+   "id": "core.model",
+   "name": "model",
+   "source": "schema.org",
+   "description": "The model of the product.",
+   "rule": "Model name or model family."
+  },
+  {
+   "id": "core.category",
+   "name": "category",
+   "source": "schema.org",
+   "description": "A category for the item.",
+   "rule": "The seller's product category or product group."
+  },
+  {
+   "id": "core.weight",
+   "name": "weight",
+   "source": "schema.org",
+   "description": "The weight of the product or person.",
+   "rule": "Weight of the item itself, not the packed or shipping weight."
+  },
+  {
+   "id": "core.width",
+   "name": "width",
+   "source": "schema.org",
+   "description": "The width of the item.",
+   "rule": "Width of the item."
+  },
+  {
+   "id": "core.height",
+   "name": "height",
+   "source": "schema.org",
+   "description": "The height of the item.",
+   "rule": "Height of the item."
+  },
+  {
+   "id": "core.depth",
+   "name": "depth",
+   "source": "schema.org",
+   "description": "The depth of the item.",
+   "rule": "Depth (length) of the item."
+  },
+  {
+   "id": "core.countryOfOrigin",
+   "name": "countryOfOrigin",
+   "source": "schema.org",
+   "description": "The country of origin of something, including products as well as creative  works such as movie and TV content.",
+   "rule": "Country where the item was made."
+  },
+  {
+   "id": "core.image",
+   "name": "image",
+   "source": "schema.org",
+   "description": "An image of the item.",
+   "rule": "URL of the main product image."
+  },
+  {
+   "id": "core.url",
+   "name": "url",
+   "source": "schema.org",
+   "description": "URL of the item.",
+   "rule": "URL of the product page."
+  },
+  {
+   "id": "core.itemCondition",
+   "name": "itemCondition",
+   "source": "schema.org",
+   "description": "A predefined value from OfferItemCondition specifying the condition of the product or service, or the products or services included in the offer.",
+   "rule": "New, used or refurbished."
+  },
+  {
+   "id": "core.inProductGroupWithID",
+   "name": "inProductGroupWithID",
+   "source": "schema.org",
+   "description": "Indicates the productGroupID for a ProductGroup that this product isVariantOf.",
+   "rule": "Identifier shared by all variants of one product (parent code)."
+  },
+  {
+   "id": "core.size",
+   "name": "size",
+   "source": "schema.org",
+   "description": "A standardized size of a product or creative work, specified either through a simple textual string (for example 'XL', '32Wx34L'), a  QuantitativeValue with a unitCode, or a comprehensive and structured SizeSpecification; in other cases, the width, height, depth and weight properties may be more applicable.",
+   "rule": "Size as sold, such as M, 700x28c or 160 mm."
+  },
+  {
+   "id": "core.keywords",
+   "name": "keywords",
+   "source": "schema.org",
+   "description": "Keywords or tags used to describe some item.",
+   "rule": "Search keywords or tags."
+  },
+  {
+   "id": "core.releaseDate",
+   "name": "releaseDate",
+   "source": "schema.org",
+   "description": "The release date of a product or product model.",
+   "rule": "Date the product was first released."
+  },
+  {
+   "id": "core.price",
+   "name": "price",
+   "source": "schema.org",
+   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.",
+   "rule": "Consumer selling price including VAT."
+  },
+  {
+   "id": "core.priceCurrency",
+   "name": "priceCurrency",
+   "source": "schema.org",
+   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.",
+   "rule": "ISO 4217 currency code of the price."
+  },
+  {
+   "id": "core.availability",
+   "name": "availability",
+   "source": "schema.org",
+   "description": "The availability of this item-for example In stock, Out of stock, Pre-order, etc.",
+   "rule": "Stock status, such as in stock or pre-order."
+  },
+  {
+   "id": "core.inventoryLevel",
+   "name": "inventoryLevel",
+   "source": "schema.org",
+   "description": "The current approximate inventory level for the item or items.",
+   "rule": "Quantity available to sell now."
+  },
+  {
+   "id": "core.deliveryLeadTime",
+   "name": "deliveryLeadTime",
+   "source": "schema.org",
+   "description": "The typical delay between the receipt of the order and the goods either leaving the warehouse or being prepared for pickup, in case the delivery method is on site pickup.",
+   "rule": "Days from order until the item leaves the warehouse."
+  },
+  {
+   "id": "core.warranty",
+   "name": "warranty",
+   "source": "schema.org",
+   "description": "The warranty promise(s) included in the offer.",
+   "rule": "Warranty included with the item."
+  },
+  {
+   "id": "attr.battery-size",
+   "name": "Battery size",
+   "source": "shopify-taxonomy",
+   "description": "Indicates the battery compatibility for the product, such as AAA or 9V",
+   "values": [
+    "1/2AA",
+    "1/3AAA",
+    "1/3N",
+    "10",
+    "12V",
+    "13",
+    "14500",
+    "16340",
+    "18490",
+    "18650",
+    "2/3AA",
+    "2/3AAA",
+    "21700",
+    "312",
+    "395",
+    "3LR12",
+    "4.5V",
+    "4LR44",
+    "4SR44",
+    "675",
+    "6LR61",
+    "6V",
+    "9V",
+    ">100Wh",
+    "A",
+    "A23",
+    "A27",
+    "AA",
+    "AAA",
+    "AAAA",
+    "B",
+    "BR1225",
+    "Built-in battery",
+    "C",
+    "CR1025",
+    "CR1216",
+    "CR1220",
+    "CR1225",
+    "CR123",
+    "CR123A",
+    "CR1616",
+    "CR1620",
+    "CR1632",
+    "CR2",
+    "CR2012",
+    "CR2016",
+    "CR2025",
+    "CR2032",
+    "CR2320",
+    "CR2325",
+    "CR2330",
+    "CR2354",
+    "CR2430",
+    "CR2450",
+    "CR2477",
+    "CR3032",
+    "D",
+    "F",
+    "LR06",
+    "LR1130",
+    "LR14",
+    "LR27A",
+    "LR32A",
+    "LR41",
+    "LR43",
+    "LR44",
+    "LR54",
+    "LR60",
+    "LR66",
+    "Large cell (appliance/tool/ride-on toy)",
+    "MN11",
+    "MN21",
+    "MN27",
+    "N",
+    "Other",
+    "PR41",
+    "PR44",
+    "PR70",
+    "SC",
+    "SR41",
+    "SR42",
+    "SR43",
+    "SR43W",
+    "SR44",
+    "SR45",
+    "SR48",
+    "SR54",
+    "SR55",
+    "SR57",
+    "SR58",
+    "SR59",
+    "SR60",
+    "SR616SW",
+    "SR63",
+    "SR66",
+    "SR69",
+    "SR731SW",
+    "SR920SW",
+    "SR936SW",
+    "Small household cell (AA/AAA/coin)",
+    "Unknown",
+    "≤100Wh"
+   ],
+   "categories": [
+    "sg-4-4-1-30",
+    "sg-4-4-2-1-5",
+    "sg-4-4-2-4-7"
+   ]
+  },
+  {
+   "id": "attr.battery-type",
+   "name": "Battery type",
+   "source": "shopify-taxonomy",
+   "description": "Distinguishes between types of batteries, such as disposable or rechargeable ",
+   "values": [
+    "Contained-detachable",
+    "Contained-undetachable",
+    "Disposable",
+    "Other",
+    "Rechargeable",
+    "Standalone (included)",
+    "Standalone (not-included)"
+   ],
+   "categories": [
+    "sg-4-4-1-30",
+    "sg-4-4-2-1-5",
+    "sg-4-4-2-4-7"
+   ]
+  },
+  {
+   "id": "attr.bicycle-brake-type",
+   "name": "Bicycle brake type",
+   "source": "shopify-taxonomy",
+   "description": "Specifies the brake system on a bicycle, such as V-brake or disc",
+   "values": [
+    "Cantilever",
+    "Center-pull",
+    "Coaster",
+    "Disc",
+    "Drum",
+    "Hydraulic disc",
+    "Hydraulic rim",
+    "N-brake",
+    "Other",
+    "Rim",
+    "Roller",
+    "U-brake",
+    "V-brake"
+   ],
+   "categories": [
+    "sg-4-4-2-1-3",
+    "sg-4-4-2-1-5"
+   ]
+  },
+  {
+   "id": "attr.bicycle-pedal-type",
+   "name": "Bicycle pedal type",
+   "source": "shopify-taxonomy",
+   "description": "Specifies the overall operating style or design of the pedal, such as platform, clipless variants or hybrids, helping riders choose the right interface for their riding style.",
+   "values": [
+    "BMX/trick",
+    "Clipless (dual-sided)",
+    "Clipless (single-sided)",
+    "Clipless with platform",
+    "Folding",
+    "Hybrid (platform and clipless)",
+    "Other",
+    "Platform/flat",
+    "Power meter",
+    "Toe clip and strap"
+   ],
+   "categories": [
+    "sg-4-4-2-4-7"
+   ]
+  },
+  {
+   "id": "attr.brake-fluid-base",
+   "name": "Brake fluid base",
+   "source": "shopify-taxonomy",
+   "description": "Specifies the formulation of hydraulic brake fluid required or included.",
+   "values": [
+    "DOT 3",
+    "DOT 4",
+    "DOT 5",
+    "DOT 5.1",
+    "Mineral oil",
+    "Other",
+    "Synthetic mineral oil"
+   ],
+   "categories": [
+    "sg-4-4-2-1-3",
+    "sg-4-4-2-1-5"
+   ]
+  },
+  {
+   "id": "attr.brake-pad-backing-plate-material",
+   "name": "Brake pad backing plate material",
+   "source": "shopify-taxonomy",
+   "description": "Specifies the material of the brake pad backing plate, affecting heat dissipation and weight.",
+   "values": [
+    "Aluminum",
+    "Carbon",
+    "Ceramic composite",
+    "Copper",
+    "Other",
+    "Stainless steel",
+    "Steel",
+    "Titanium"
+   ],
+   "categories": [
+    "sg-4-4-2-1-3",
+    "sg-4-4-2-1-5"
+   ]
+  },
+  {
+   "id": "attr.brake-pad-compound",
+   "name": "Brake pad compound",
+   "source": "shopify-taxonomy",
+   "description": "Identifies the friction material formula of a brake pad.",
+   "values": [
+    "Carbon",
+    "Ceramic",
+    "Hybrid",
+    "Kevlar blend",
+    "Organic/resin",
+    "Other",
+    "Semi-metallic",
+    "Sintered metal"
+   ],
+   "categories": [
+    "sg-4-4-2-1-3",
+    "sg-4-4-2-1-5"
+   ]
+  },
+  {
+   "id": "attr.cassette-speed-compatibility",
+   "name": "Cassette speed compatibility",
+   "source": "shopify-taxonomy",
+   "description": "Indicates the number of speeds (e.g., 7-speed, 12-speed) the cassette or freewheel is designed to work with, ensuring chain, shifter, and derailleur compatibility.",
+   "values": [
+    "10-speed",
+    "11-speed",
+    "12-speed",
+    "13-speed",
+    "5-speed",
+    "6-speed",
+    "7-speed",
+    "8-speed",
+    "9-speed",
+    "Other"
+   ],
+   "categories": [
+    "sg-4-4-2-4-2"
+   ]
+  },
+  {
+   "id": "attr.chain-coating-finish",
+   "name": "Chain coating/finish",
+   "source": "shopify-taxonomy",
+   "description": "Specifies any surface treatment or finish applied to the chain to improve durability, reduce friction, prevent corrosion, or alter appearance (e.g., Ti-nitride, DLC, nickel, rust-proof EPT).",
+   "values": [
+    "Chromium",
+    "Diamond-like carbon (DLC)",
+    "Hard chrome",
+    "Nickel",
+    "None",
+    "Other",
+    "Rainbow",
+    "Rust-proof EPT",
+    "Teflon/PTFE",
+    "Titanium nitride",
+    "Zinc"
+   ],
+   "categories": [
+    "sg-4-4-2-4-4"
+   ]
+  },
+  {
+   "id": "attr.chain-connection-type",
+   "name": "Chain connection type",
+   "source": "shopify-taxonomy",
+   "description": "Specifies the closure method provided or required to join the ends of the chain.",
+   "values": [
+    "Half-link (pre-installed)",
+    "Other",
+    "PowerLock",
+    "Quick link (reusable)",
+    "Quick link (single-use)",
+    "Rivet",
+    "Spring link"
+   ],
+   "categories": [
+    "sg-4-4-2-4-4"
+   ]
+  },
+  {
+   "id": "attr.color",
+   "name": "Color",
+   "source": "shopify-taxonomy",
+   "description": "Defines the primary color or pattern, such as blue or striped",
+   "values": [
+    "Beige",
+    "Black",
+    "Blue",
+    "Bronze",
+    "Brown",
+    "Clear",
+    "Gold",
+    "Gray",
+    "Green",
+    "Multicolor",
+    "Navy",
+    "Orange",
+    "Pink",
+    "Purple",
+    "Red",
+    "Rose gold",
+    "Silver",
+    "White",
+    "Yellow"
+   ],
+   "categories": [
+    "sg-4-4-1-12-3",
+    "sg-4-4-1-30",
+    "sg-4-4-2-1-3",
+    "sg-4-4-2-1-5",
+    "sg-4-4-2-13",
+    "sg-4-4-2-21",
+    "sg-4-4-2-22",
+    "sg-4-4-2-4-2",
+    "sg-4-4-2-4-4",
+    "sg-4-4-2-4-7"
+   ]
+  },
+  {
+   "id": "attr.compatible-bike-type",
+   "name": "Compatible bike type",
+   "source": "shopify-taxonomy",
+   "description": "Specifies the type of bicycle the product is designed for, like electric or road",
+   "values": [
+    "Downhill",
+    "Electric",
+    "Hybrid",
+    "Mountain",
+    "Other",
+    "Road"
+   ],
+   "categories": [
+    "sg-4-4-1-12-3",
+    "sg-4-4-1-30",
+    "sg-4-4-2-1-3",
+    "sg-4-4-2-1-5",
+    "sg-4-4-2-13",
+    "sg-4-4-2-21",
+    "sg-4-4-2-22",
+    "sg-4-4-2-4-2",
+    "sg-4-4-2-4-4",
+    "sg-4-4-2-4-7"
+   ]
+  },
+  {
+   "id": "attr.compatible-brake-pad",
+   "name": "Compatible brake pad",
+   "source": "shopify-taxonomy",
+   "description": "Indicates which brake-pad compounds the rotor is approved for, ensuring safety and optimal wear.",
+   "values": [
+    "All pad compounds",
+    "Metal/sintered and resin pads",
+    "Other",
+    "Resin/organic pads only"
+   ],
+   "categories": [
+    "sg-4-4-2-1-3"
+   ]
+  },
+  {
+   "id": "attr.compatible-cleat-system",
+   "name": "Compatible cleat system",
+   "source": "shopify-taxonomy",
+   "description": "Specifies the cleat interface or bolt pattern the pedal supports so riders can match their shoes to the correct system.",
+   "values": [
+    "Crankbrothers",
+    "Crankbrothers Candy",
+    "Crankbrothers Eggbeater",
+    "Flat / no cleat",
+    "Look Delta",
+    "Look Keo",
+    "Look X-Track",
+    "Other",
+    "SPD (2-bolt)",
+    "SPD-SL",
+    "SPD-SL (3-bolt)",
+    "Speedplay",
+    "Speedplay (4-hole)",
+    "Time ATAC",
+    "Universal",
+    "Wahoo Speedplay"
+   ],
+   "categories": [
+    "sg-4-4-2-4-7"
+   ]
+  },
+  {
+   "id": "attr.cycling-style",
+   "name": "Cycling style",
+   "source": "shopify-taxonomy",
+   "description": "Defines the intended use or riding style of cycling products, like road racing or BMX racing",
+   "values": [
+    "BMX racing",
+    "City cycling",
+    "Cross-country cycling",
+    "MTB racing",
+    "Mountain cycling",
+    "Other",
+    "Recreational cycling",
+    "Road racing",
+    "Track racing",
+    "Training",
+    "Triathlon"
+   ],
+   "categories": [
+    "sg-4-4-2-13",
+    "sg-4-4-2-21"
+   ]
+  },
+  {
+   "id": "attr.e-bike-certification-class",
+   "name": "E-bike certification class",
+   "source": "shopify-taxonomy",
+   "description": "Specifies the tire’s official speed rating for electric bicycles (e.g., E-25, E-50).",
+   "values": [
+    "E-25",
+    "E-50",
+    "Not certified",
+    "Other"
+   ],
+   "categories": [
+    "sg-4-4-2-21"
+   ]
+  },
+  {
+   "id": "attr.grip-shape",
+   "name": "Grip shape",
+   "source": "shopify-taxonomy",
+   "description": "Describes the cross-sectional shape or style of the grip, especially relevant for putter grips.",
+   "values": [
+    "Armlock/Extended",
+    "Counter-balance",
+    "Ergonomic Wing",
+    "Flanged",
+    "Flangeless",
+    "Flat Top/Flatso",
+    "Full Waffle",
+    "Half Waffle",
+    "Mushroom",
+    "Other",
+    "Oversize Pistol",
+    "Oversize Round",
+    "Paddle",
+    "Pistol",
+    "Pyramid",
+    "Quad/Square",
+    "Round",
+    "Round/Straight"
+   ],
+   "categories": [
+    "sg-4-4-1-12-3"
+   ]
+  },
+  {
+   "id": "attr.material",
+   "name": "Material",
+   "source": "shopify-taxonomy",
+   "description": "Defines a product's primary material, such as cotton or wool",
+   "values": [
+    "Acrylic",
+    "Aluminum",
+    "Angora",
+    "Bamboo",
+    "Biodegradable materials",
+    "Brass",
+    "Bronze",
+    "Canvas",
+    "Carbon",
+    "Cardboard",
+    "Cashmere",
+    "Ceramic",
+    "Chrome",
+    "Clay",
+    "Coir",
+    "Concrete",
+    "Copper",
+    "Corduroy",
+    "Cork",
+    "Cotton",
+    "Denim",
+    "Fabric",
+    "Faux fur",
+    "Faux leather",
+    "Felt",
+    "Fiberglass",
+    "Flannel",
+    "Fleece",
+    "Fur",
+    "Glass",
+    "Graphite",
+    "Hemp",
+    "Iron",
+    "Jute",
+    "Latex",
+    "Leather",
+    "Linen",
+    "Lycra",
+    "Lyocell",
+    "Marble",
+    "Medium density fiberboard (MDF)",
+    "Merino",
+    "Mesh",
+    "Metal",
+    "Modal",
+    "Mohair",
+    "Neoprene",
+    "Nylon",
+    "Other",
+    "Paper",
+    "Plastic",
+    "Plush",
+    "Plywood",
+    "Polyester",
+    "Polyethylene (PE)",
+    "Polypropylene (PP)",
+    "Polyurethane (PU)",
+    "Polyvinyl chloride (PVC)",
+    "Porcelain",
+    "Rattan",
+    "Rayon",
+    "Resin",
+    "Rubber",
+    "Satin",
+    "Sherpa",
+    "Silicone",
+    "Silk",
+    "Stainless steel",
+    "Stone",
+    "Suede",
+    "Synthetic",
+    "Terrycloth",
+    "Thermoplastic elastomer (TPE)",
+    "Thermoplastic polyurethane (TPU)",
+    "Tweed",
+    "Twill",
+    "Velour",
+    "Velvet",
+    "Vinyl",
+    "Viscose",
+    "Wood",
+    "Wool"
+   ],
+   "categories": [
+    "sg-4-4-1-12-3",
+    "sg-4-4-2-4-7"
+   ]
+  },
+  {
+   "id": "attr.pattern",
+   "name": "Pattern",
+   "source": "shopify-taxonomy",
+   "description": "Describes the design or motif of a product, such as floral or striped",
+   "values": [
+    "Abstract",
+    "Animal",
+    "Art",
+    "Bead & reel",
+    "Birds",
+    "Brick",
+    "Bull's eye",
+    "Camouflage",
+    "Characters",
+    "Checkered",
+    "Chevron",
+    "Chinoiserie",
+    "Christmas",
+    "Collage",
+    "Coral",
+    "Damask",
+    "Diagonal",
+    "Diamond",
+    "Dog's tooth",
+    "Dots",
+    "Egg & dart",
+    "Ethnic",
+    "Everlasting knot",
+    "Floral",
+    "Fret",
+    "Geometric",
+    "Guilloche",
+    "Hearts",
+    "Illusion",
+    "Lace",
+    "Leaves",
+    "Logo",
+    "Mosaic",
+    "Ogee",
+    "Organic",
+    "Other",
+    "Paisley",
+    "Plaid",
+    "Rainbow",
+    "Random",
+    "Scale",
+    "Scroll",
+    "Solid",
+    "Stars",
+    "Striped",
+    "Swirl",
+    "Text",
+    "Texture",
+    "Tie-dye",
+    "Trellis",
+    "Vehicle"
+   ],
+   "categories": [
+    "sg-4-4-1-12-3",
+    "sg-4-4-1-30",
+    "sg-4-4-2-1-3",
+    "sg-4-4-2-1-5",
+    "sg-4-4-2-13",
+    "sg-4-4-2-21",
+    "sg-4-4-2-22",
+    "sg-4-4-2-4-2",
+    "sg-4-4-2-4-4",
+    "sg-4-4-2-4-7"
+   ]
+  },
+  {
+   "id": "attr.pedal-spindle-material",
+   "name": "Pedal spindle material",
+   "source": "shopify-taxonomy",
+   "description": "Material used for the pedal axle/spindle, influencing strength, weight and corrosion resistance.",
+   "values": [
+    "Aluminum",
+    "Carbon fiber",
+    "Chromoly steel",
+    "Other",
+    "Stainless steel",
+    "Steel",
+    "Titanium"
+   ],
+   "categories": [
+    "sg-4-4-2-4-7"
+   ]
+  },
+  {
+   "id": "attr.pedal-spindle-thread-size",
+   "name": "Pedal spindle thread size",
+   "source": "shopify-taxonomy",
+   "description": "Specifies the threading standard of the pedal spindle that screws into the crank arm.",
+   "values": [
+    "1/2 inch",
+    "3/8 inch",
+    "9/16 inch",
+    "M14",
+    "Other"
+   ],
+   "categories": [
+    "sg-4-4-2-4-7"
+   ]
+  },
+  {
+   "id": "attr.rotor-construction-type",
+   "name": "Rotor construction type",
+   "source": "shopify-taxonomy",
+   "description": "Specifies the rotor build style, which influences weight, stiffness, and heat management.",
+   "values": [
+    "Freeza/Ice-Tech",
+    "One-piece",
+    "Other",
+    "Shark fin",
+    "Two-piece floating",
+    "Vented",
+    "Wave"
+   ],
+   "categories": [
+    "sg-4-4-2-1-3"
+   ]
+  },
+  {
+   "id": "attr.rotor-mounting-interface",
+   "name": "Rotor mounting interface",
+   "source": "shopify-taxonomy",
+   "description": "Defines the hub interface standard used to attach the rotor to the wheel.",
+   "values": [
+    "4-bolt",
+    "6-bolt",
+    "Center lock (external lockring)",
+    "Center lock (internal lockring)",
+    "Other",
+    "Spline (proprietary)"
+   ],
+   "categories": [
+    "sg-4-4-2-1-3"
+   ]
+  },
+  {
+   "id": "attr.saddle-design",
+   "name": "Saddle design",
+   "source": "shopify-taxonomy",
+   "description": "Classifies the saddle’s overall ergonomic or relief design/style (e.g., cut-out, noseless, split-nose, sprung).",
+   "values": [
+    "Central channel",
+    "Cut-out",
+    "Noseless",
+    "Other",
+    "Split-nose",
+    "Sprung",
+    "Traditional"
+   ],
+   "categories": [
+    "sg-4-4-2-13"
+   ]
+  },
+  {
+   "id": "attr.saddle-material",
+   "name": "Saddle material",
+   "source": "shopify-taxonomy",
+   "description": "Specifies the material used in bicycle saddles, such as rubber or leather",
+   "values": [
+    "Carbon fiber",
+    "Foam",
+    "Leather",
+    "Metal",
+    "Microfiber",
+    "Nylon",
+    "Other",
+    "Plastic",
+    "Polypropylene (PP)",
+    "Rubber",
+    "Steel",
+    "Titanium",
+    "Vinyl"
+   ],
+   "categories": [
+    "sg-4-4-2-13"
+   ]
+  },
+  {
+   "id": "attr.saddle-mounting-type",
+   "name": "Saddle mounting type",
+   "source": "shopify-taxonomy",
+   "description": "Specifies the interface between the saddle and seatpost for compatibility (e.g., railed, pivotal, I-Beam).",
+   "values": [
+    "I-Beam",
+    "Integrated seat/post",
+    "Other",
+    "Pivotal",
+    "Seat and post combo",
+    "Standard rails",
+    "Stealth Pivotal"
+   ],
+   "categories": [
+    "sg-4-4-2-13"
+   ]
+  },
+  {
+   "id": "attr.saddle-padding-material",
+   "name": "Saddle padding material",
+   "source": "shopify-taxonomy",
+   "description": "Indicates the primary cushioning material or technology inside the saddle that influences comfort and ride feel.",
+   "values": [
+    "3D printed lattice",
+    "EVA foam",
+    "Foam",
+    "Gel",
+    "Memory foam",
+    "No padding",
+    "Other",
+    "PU foam"
+   ],
+   "categories": [
+    "sg-4-4-2-13"
+   ]
+  },
+  {
+   "id": "attr.saddle-rail-material",
+   "name": "Saddle rail material",
+   "source": "shopify-taxonomy",
+   "description": "Specifies the material used for the rails beneath a bicycle saddle, which affects strength, comfort, weight, and price.",
+   "values": [
+    "Alloy",
+    "Aluminum",
+    "Carbon fiber",
+    "Chromoly steel",
+    "Manganese",
+    "Other",
+    "Plastic",
+    "Stainless steel",
+    "Steel",
+    "Titanium"
+   ],
+   "categories": [
+    "sg-4-4-2-13"
+   ]
+  },
+  {
+   "id": "attr.target-gender",
+   "name": "Target gender",
+   "source": "shopify-taxonomy",
+   "description": "Identifies the intended gender for a product, such as female, male or unisex",
+   "values": [
+    "Female",
+    "Male",
+    "Other",
+    "Unisex"
+   ],
+   "categories": [
+    "sg-4-4-2-13"
+   ]
+  },
+  {
+   "id": "attr.tire-bead-type",
+   "name": "Tire bead type",
+   "source": "shopify-taxonomy",
+   "description": "Specifies the type of bead in bicycle tires, such as folding or rigid",
+   "values": [
+    "Flexible",
+    "Folding",
+    "Other",
+    "Rigid",
+    "TR",
+    "TS"
+   ],
+   "categories": [
+    "sg-4-4-2-21"
+   ]
+  },
+  {
+   "id": "attr.tread-pattern-type",
+   "name": "Tread pattern type",
+   "source": "shopify-taxonomy",
+   "description": "Classifies the overall tread design of the tire, such as slick, semi-slick, or knobby, which affects traction, rolling resistance, and intended surface.",
+   "values": [
+    "All-terrain",
+    "Center ridge",
+    "Directional",
+    "File tread",
+    "Knobby",
+    "Micro-knurled",
+    "Other",
+    "Semi-slick",
+    "Slick",
+    "Studded",
+    "Waffle"
+   ],
+   "categories": [
+    "sg-4-4-2-21"
+   ]
+  },
+  {
+   "id": "attr.tube-weight-category",
+   "name": "Tube weight category",
+   "source": "shopify-taxonomy",
+   "description": "Classifies the tube by construction/weight (e.g., Ultralight, Standard, Heavy Duty) for quick comparison of durability versus performance.",
+   "values": [
+    "Downhill",
+    "Freeride",
+    "Heavy duty",
+    "Lightweight",
+    "Other",
+    "Plus",
+    "Standard",
+    "Ultralight"
+   ],
+   "categories": [
+    "sg-4-4-2-22"
+   ]
+  },
+  {
+   "id": "attr.valve-type",
+   "name": "Valve type",
+   "source": "shopify-taxonomy",
+   "description": "Specifies the type of valve in bicycle parts, e.g. Presta, Schrader",
+   "values": [
+    "Other",
+    "Presta",
+    "Schrader",
+    "Woods"
+   ],
+   "categories": [
+    "sg-4-4-2-22"
+   ]
+  }
+ ]
+}
