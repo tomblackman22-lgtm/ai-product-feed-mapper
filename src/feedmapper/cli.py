@@ -18,7 +18,12 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("world", help="write the synthetic web, damaged records and truth for enrichment")
     en = sub.add_parser("enrich", help="enrichment agent: estimate (free), trial or run (PAID)")
     en.add_argument("action", choices=["estimate", "trial", "run"])
-    en.add_argument("variant", nargs="?", choices=["R", "N"], help="R research, N no research")
+    en.add_argument(
+        "variant",
+        nargs="?",
+        choices=["R", "N", "K"],
+        help="R research, N no research, K research keeping unconfirmed given values",
+    )
     sub.add_parser("schema", help="summarise the target schema")
     e = sub.add_parser("evaluate", help="score a mapper on the development feeds and write a results file")
     e.add_argument("mapper", choices=["baseline"])
@@ -159,7 +164,7 @@ def _enrich(a: argparse.Namespace) -> int:
         print(f"spent so far £{ledger.total_gbp(settings):.4f}; cap £{settings.cap_gbp:.2f}")
         return 0
     if a.variant is None:
-        raise SystemExit("give a variant: R (research) or N (no research)")
+        raise SystemExit("give a variant: R (research), N (no research) or K (research, keeping given values)")
     trial = a.action == "trial"
     repeats = 1 if trial else er.REPEATS
     results = er.run_enrich(

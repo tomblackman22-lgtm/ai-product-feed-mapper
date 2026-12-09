@@ -13,6 +13,7 @@ from feedmapper import ledger
 from feedmapper.config import load_settings
 from feedmapper.enrich import run as er
 from feedmapper.enrich.agent import (
+    KEEP_GIVEN,
     MAX_CALLS,
     VARIANT,
     clean_answer,
@@ -74,6 +75,15 @@ def test_variants_differ_only_in_research():
     assert [t["name"] for t in pr["tools"]] == ["search", "fetch", "submit_enrichment"]
     assert [t["name"] for t in pn["tools"]] == ["submit_enrichment"]
     assert pr["cache_control"] == {"type": "ephemeral"} and "tool_choice" not in pr  # Opus 5.5 rejects forcing
+
+
+def test_k_is_r_plus_one_rule():
+    r, k = system_prompt(VARIANT["R"]), system_prompt(VARIANT["K"])
+    assert "keep that value" in k and "keep that value" not in r
+    assert k.replace("\n\n" + KEEP_GIVEN, "") == r  # exactly one change from R (rule E3)
+    rec = RECORDS[0]
+    pk = request_params(VARIANT["K"], rec, [], model="m", effort="medium")
+    assert [t["name"] for t in pk["tools"]] == ["search", "fetch", "submit_enrichment"]
 
 
 def test_prompt_carries_no_truth():

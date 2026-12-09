@@ -50,6 +50,11 @@ products have a sibling with a nearly identical name or a part number one charac
 take values only from pages about this exact product. Check part numbers and barcodes against the
 record where it has them, but remember those can be wrong too."""
 
+KEEP_GIVEN = """\
+If the record already has a value for a field and you find no page that confirms or contradicts
+it, keep that value: return it unchanged, with a low confidence and an empty source, so a person
+checks it. Return "" only when the record has no value and you cannot establish one."""
+
 NO_RESEARCH = """\
 You have no way to look anything up. Use only the record and what you already know. Do not invent
 values: return "" for anything you cannot establish, and keep or correct given details only
@@ -60,13 +65,18 @@ where you are confident."""
 class Variant:
     key: str
     research: bool
+    keep_given: bool = False  # D30: the one change tested by variant K
 
 
-VARIANT = {"R": Variant("R", True), "N": Variant("N", False)}
+# R research, N no research, K research plus the keep-given rule (D30; one change from R).
+VARIANT = {"R": Variant("R", True), "N": Variant("N", False), "K": Variant("K", True, keep_given=True)}
 
 
 def system_prompt(variant: Variant) -> str:
-    return INSTRUCTIONS.format(research=RESEARCH if variant.research else NO_RESEARCH)
+    research = RESEARCH if variant.research else NO_RESEARCH
+    if variant.keep_given:
+        research += "\n\n" + KEEP_GIVEN
+    return INSTRUCTIONS.format(research=research)
 
 
 def allowed_values(schema: TargetSchema, fields: list[str]) -> dict[str, list[str]]:

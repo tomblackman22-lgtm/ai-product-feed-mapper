@@ -48,7 +48,7 @@ trial:
 run:
 	$(UV) feedmapper run $(V)
 
-# Enrichment. Estimate is free; trial and run are PAID. Usage: make enrich-trial V=R (R or N)
+# Enrichment. Estimate is free; trial and run are PAID. Usage: make enrich-trial V=R (R, N or K)
 enrich-estimate:
 	$(UV) feedmapper enrich estimate
 

@@ -31,7 +31,7 @@ WORKERS = 4
 # 1,200 tokens of tool results, 2,000 output tokens per call (thinking included), cache reads for
 # the earlier turns. The upper bound used by the budget check: every call allowed, 3,000 out each.
 CHARS_PER_TOKEN = 3.0
-TYPICAL_CALLS = {"R": 8, "N": 1}
+TYPICAL_CALLS = {"R": 8, "K": 8, "N": 1}
 GROWTH_TOKENS = 1200
 OUT_TYPICAL, OUT_UPPER = 2000, 3000
 
@@ -72,7 +72,7 @@ def per_product(settings: Settings, variant: str, record: dict, schema: TargetSc
     """(typical, upper bound) cost in GBP of one product's loop."""
     b = base_tokens(variant, record, schema, settings)
     typical = _loop_cost(settings, b, TYPICAL_CALLS[variant], OUT_TYPICAL)
-    upper = _loop_cost(settings, b, MAX_CALLS if variant == "R" else 3, OUT_UPPER)
+    upper = _loop_cost(settings, b, MAX_CALLS if VARIANT[variant].research else 3, OUT_UPPER)
     return typical, upper
 
 

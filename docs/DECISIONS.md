@@ -313,3 +313,13 @@ rejected with a 400. Strict tool schemas may have at most 16 union-typed paramet
 fields. Value and source are now plain strings, and an empty string means "not established".
 `clean_answer` already turns blank strings into null, so scoring is unchanged. A test checks that
 the schema for the largest record has no union types.
+
+**D30 Variant K: keep given values that cannot be confirmed (owner, 9 Dec 2026).** The full runs
+missed E2 (harm). Nearly all the harm was the research agent blanking correct given values that no
+page confirms, because the instructions said to return "" whenever a value cannot be established
+and said nothing about values already in the record. Variant K is R plus one paragraph: keep such
+a value unchanged, with low confidence and no source, so the review threshold sends it to a person
+instead of deleting it. That is the only change (rule E3; a test checks the prompts differ by exactly
+that paragraph). K gets the same trial and full runs as R, and is reported next to R, not in place of
+it. Expected side effect: kept values carry no source, so K's citation rate counts them as uncited
+and will drop. That reflects the choice, not a fault.
