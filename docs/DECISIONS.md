@@ -218,3 +218,25 @@ look at.
 **D18 Cost estimate before any paid step.** `feedmapper estimate` gives an upper bound, ignoring
 the cache saving: £0.15 per trial and £2.43–2.57 per variant for three runs, £7.92 in all. Every
 paid command checks the ledger against the £15 cap before calling.
+
+**D19 The frozen mapper is variant C.** B and C have identical accuracy ranges over three runs. C
+was chosen because it sent fewer columns to review in every run at the frozen threshold, and
+because descriptions should help most on unfamiliar layouts; the second reason is a judgement.
+Recorded in `config/settings.yaml` (`frozen.variant`).
+
+**D20 The review threshold is 0.75.** It is the lowest step of the 0.05 grid above the confidence
+of every wrong answer in all nine development runs, of every variant. Variant C's own runs alone
+would allow a lower value; the margin is kept because the held-out layouts are written by a
+different person and are expected to be harder. One threshold serves both H2 and H3. Recorded in
+`config/settings.yaml` (`frozen.review_threshold`), and fixed with the `mapper-v1` tag.
+
+**D21 Gold files are not changed after the runs.** Reading the errors showed several cases where
+the answer key arguably should have accepted the model's answer (docs/EVALUATION.md, section 6).
+Changing the key now would be fitting the answers to the results, so the scores stand as measured
+and the cases are listed in docs/IDEAS.md for a second generator version.
+
+**D22 The figure check (rule E7) arrived late.** The brief asks for it from the first document. It
+was built in Phase 3: `feedmapper report` renders every figure in `docs/EVALUATION.md` from the
+results files, and tests fail on a stale block or on a percentage, decimal or sum of money written
+by hand outside one. Both tests were shown to fail on planted figures. The README joins the check
+when it is written.
