@@ -78,6 +78,10 @@ def _table(head: list[str], rows: list[list[str]], num: set[int] | None = None) 
     return f'<div class="scroll"><table><thead><tr>{th}</tr></thead><tbody>{body}</tbody></table></div>'
 
 
+def _n(k: int, one: str, many: str | None = None) -> str:
+    return f"{k} {one if k == 1 else many or one + 's'}"
+
+
 def _tag(kind: str, text: str) -> str:
     mark = {"ok": "✔", "warn": "⚑", "bad": "✘"}[kind]
     return f'<span class="tag {kind}">{mark} {_e(text)}</span>'
@@ -276,7 +280,7 @@ def _live(s: Settings) -> str:
             rows.append([_e(label), _e(v.get("value") or ""), _e(f"{v['confidence']:.2f}"), link, outcome])
         out.append(
             f"<h3>{_e(d['product'])}</h3><p>Researched {_e(d['date'])} with <code>{_e(d['model'])}</code>: "
-            f"{len(d['calls'])} model calls, {d['searches']} web searches.</p>"
+            f"{_n(len(d['calls']), 'model call')}, {_n(d['searches'], 'web search', 'web searches')}.</p>"
         )
         out.append(_table(["Field", "Value", "Confidence", "Source", "Outcome"], rows))
     return "".join(out)

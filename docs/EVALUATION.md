@@ -509,5 +509,5 @@ What this shows and what it does not:
   each platform runs on import.
 
 <!-- auto:spend -->
-Spend so far: £2.50 of the £15 cap, over 397 logged steps.
+Spend so far: £2.63 of the £15 cap, over 402 logged steps.
 <!-- /auto:spend -->
