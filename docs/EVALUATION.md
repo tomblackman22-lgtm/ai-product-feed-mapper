@@ -347,6 +347,86 @@ Development results for the frozen mapper, against the hypotheses:
   has read real supplier files, and the frozen mapper runs on them unchanged. The README will
   report those results as the headline, with these as the development figures.
 
+## 8. Research and enrichment (Phase 5, 9 Dec 2026)
+
+The project's scope changed after Phase 4 (decision D24): the model now researches each product
+and fills or corrects its record before mapping. The test is a synthetic offline web of 40 products
+(section 8 of docs/PLAN.md). Each product has a manufacturer page that is right, retailer pages that
+leave details out or get them wrong, and for some products a look-alike with a part number one
+character different. Records were damaged on purpose, so the truth is known by construction. The
+agent runs on Claude Haiku (`claude-haiku-5-5`), the cheapest current model (decision D28), with two tools, `search` and
+`fetch`. The baseline is the same agent with no tools, guessing from the record alone (D26).
+
+### Trial: 10 products, one run each
+
+<!-- auto:enrich-trial -->
+| Measure | Research | No research |
+|---|---|---|
+| Missing values filled correctly | 51/51 (100.0%) | 5/51 (9.8%) |
+| Filled values that are right | 51/51 (100.0%) | 5/7 (71.4%) |
+| Wrong given values corrected | 11/12 (91.7%) | 0/12 (0.0%) |
+| Correct given values damaged | 0/43 (0.0%) | 8/43 (18.6%) |
+| Values taken from the look-alike product | 0/71 (0.0%) | 0/38 (0.0%) |
+| Cited pages that state the value | 105/105 (100.0%) | 0/51 (0.0%) |
+<!-- /auto:enrich-trial -->
+
+### Full runs: 40 products, three runs each
+
+<!-- auto:enrich-headline -->
+| Measure | Research, runs 1 / 2 / 3 | No research, runs 1 / 2 / 3 |
+|---|---|---|
+| Missing values filled correctly | 173/185 / 173/185 / 175/185 (93.5%–94.6%) | 14/185 / 17/185 / 14/185 (7.6%–9.2%) |
+| Filled values that are right | 173/175 / 173/173 / 175/175 (98.9%–100.0%) | 14/29 / 17/33 / 14/35 (40.0%–51.5%) |
+| Wrong given values corrected | 55/59 / 55/59 / 56/59 (93.2%–94.9%) | 0/59 / 0/59 / 0/59 (0.0%) |
+| Correct given values damaged | 7/172 / 8/172 / 7/172 (4.1%–4.7%) | 22/172 / 17/172 / 23/172 (9.9%–13.4%) |
+| Values taken from the look-alike product | 0/205 / 0/203 / 0/205 (0.0%) | 0/117 / 0/122 / 0/122 (0.0%) |
+| Cited pages that state the value | 389/396 / 389/392 / 392/396 (98.2%–99.2%) | 0/229 / 0/244 / 0/239 (0.0%) |
+| Model calls | 130 / 132 / 132 | 40 / 40 / 40 |
+| Searches and page reads | 224 / 225 / 223 | 0 / 0 / 0 |
+<!-- /auto:enrich-headline -->
+
+Against the targets set before any run (docs/PLAN.md, section 10):
+
+<!-- auto:enrich-hypotheses -->
+| Target | Test | Result (research agent, three runs) | Verdict |
+|---|---|---|---|
+| E1 | At confidence 0.75 or more: at least 95% of values right, and at least 80% of missing values filled | 100.0% right, 86.4%–88.7% of missing values filled | **Met** |
+| E2 | Harm at or below 1% | 4.1%–4.7% (upper 95% bound up to 8.9%) | **Not met** |
+| E3 | Look-alike values at or below 2% | 0.0% (upper 95% bound up to 1.9%) | **Met** |
+| E4 | At least 20 points more missing values filled correctly than with no research | 84.3–87.0 points more | **Met** |
+<!-- /auto:enrich-hypotheses -->
+
+### Why the harm target was missed
+
+Almost all of the damage is blanking, not wrong data:
+
+<!-- auto:enrich-harm -->
+| Run | Correct value blanked | Correct value changed to a wrong one | Total damaged |
+|---|---|---|---|
+| R1 | 6 | 1 | 7/172 |
+| R2 | 8 | 0 | 8/172 |
+| R3 | 7 | 0 | 7/172 |
+<!-- /auto:enrich-harm -->
+
+A blanked value goes to a person; it does not go out wrong. The cause is in my instructions, not
+the model. They tell the agent to return an empty value "when you cannot establish it", and say
+nothing about values the record already has. So when a correct given value appears on no page
+(for example a barcode only the record holds), the agent cannot confirm it and wipes it. The
+pre-set definition counts that as harm, and the result stands as measured.
+
+The fix is one change to the instructions: keep a given value that cannot be confirmed, with low
+confidence and no source, so the confidence threshold sends it to review instead of deleting it.
+Under rule E3 (one change per run) that is a separate, separately reported run.
+
+### Why these numbers are likely too good
+
+- **The synthetic web is generous.** Every product has a manufacturer page that the search finds
+  by part number, so the agent rarely has to weigh pages against each other. No look-alike value
+  was taken in any run, which suggests the look-alikes were not tempting enough. A harder web is
+  logged in docs/IDEAS.md.
+- **The same family wrote the test and took it.** The pages were written by a Claude-built
+  generator and read by a Claude model.
+
 <!-- auto:spend -->
-Spend so far: £2.20 of the £15 cap, over 27 logged steps.
+Spend so far: £2.38 of the £15 cap, over 267 logged steps.
 <!-- /auto:spend -->

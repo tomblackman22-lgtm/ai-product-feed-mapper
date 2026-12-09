@@ -279,6 +279,91 @@ def dev_hypotheses(s: Settings) -> str:
     )
 
 
+# ---------------------------------------------------------------- enrichment (Phase 5)
+
+ENRICH_METRICS = (
+    ("fill", "Missing values filled correctly"),
+    ("fill_precision", "Filled values that are right"),
+    ("correction", "Wrong given values corrected"),
+    ("harm", "Correct given values damaged"),
+    ("wrong_product", "Values taken from the look-alike product"),
+    ("citation_valid", "Cited pages that state the value"),
+)
+
+
+def enrich(run: str, v: str) -> dict:
+    return load(f"enrich-{run}-{v}")
+
+
+def _kn(x: dict) -> str:
+    return "–" if not x["n"] else f"{x['k']}/{x['n']}"
+
+
+def enrich_trial(s: Settings) -> str:
+    rows = ["| Measure | Research | No research |", "|---|---|---|"]
+    r, n = enrich("trial", "R")["repeats"][0], enrich("trial", "N")["repeats"][0]
+    for key, label in ENRICH_METRICS:
+        rows.append(f"| {label} | {_kn(r[key])} ({pct(r[key]['rate'])}) | {_kn(n[key])} ({pct(n[key]['rate'])}) |")
+    return chr(10).join(rows)
+
+
+def enrich_headline(s: Settings) -> str:
+    rows = [
+        "| Measure | Research, runs 1 / 2 / 3 | No research, runs 1 / 2 / 3 |",
+        "|---|---|---|",
+    ]
+    r, n = enrich("run", "R")["repeats"], enrich("run", "N")["repeats"]
+    for key, label in ENRICH_METRICS:
+        cells = [" / ".join(_kn(x[key]) for x in rs) + f" ({span([x[key]['rate'] for x in rs])})" for rs in (r, n)]
+        rows.append(f"| {label} | {cells[0]} | {cells[1]} |")
+    for key, label in (("model_calls", "Model calls"), ("tool_uses", "Searches and page reads")):
+        rows.append(
+            f"| {label} | {' / '.join(str(x['run'][key]) for x in r)} | {' / '.join(str(x['run'][key]) for x in n)} |"
+        )
+    return chr(10).join(rows)
+
+
+def enrich_harm(s: Settings) -> str:
+    rows = [
+        "| Run | Correct value blanked | Correct value changed to a wrong one | Total damaged |",
+        "|---|---|---|---|",
+    ]
+    for i, x in enumerate(enrich("run", "R")["repeats"], 1):
+        o = x["outcomes"]
+        rows.append(f"| R{i} | {o.get('lost', 0)} | {o.get('harmed', 0)} | {x['harm']['k']}/{x['harm']['n']} |")
+    return chr(10).join(rows)
+
+
+def enrich_hypotheses(s: Settings) -> str:
+    t = s.review_threshold
+    r, n = enrich("run", "R")["repeats"], enrich("run", "N")["repeats"]
+    cs = [at_threshold(x, t) for x in r]
+    acc = [c["accepted"]["rate"] for c in cs]
+    cov = [c["fill_coverage"]["rate"] for c in cs]
+    harm_hi = [x["harm"]["wilson95"][1] for x in r]
+    wp_hi = [x["wrong_product"]["wilson95"][1] for x in r]
+    gaps = [a["fill"]["rate"] - b["fill"]["rate"] for a, b in zip(r, n, strict=True)]
+
+    def verdict(ok: bool) -> str:
+        return "**Met**" if ok else "**Not met**"
+
+    e1 = min(acc) >= 0.95 and min(cov) >= 0.80
+    e2 = max(x["harm"]["rate"] for x in r) <= 0.01
+    e3 = max(x["wrong_product"]["rate"] for x in r) <= 0.02
+    e4 = min(gaps) >= 0.20
+    return (
+        "| Target | Test | Result (research agent, three runs) | Verdict |\n|---|---|---|---|\n"
+        f"| E1 | At confidence {t} or more: at least 95% of values right, and at least 80% of missing values "
+        f"filled | {span(acc)} right, {span(cov)} of missing values filled | {verdict(e1)} |\n"
+        f"| E2 | Harm at or below 1% | {span([x['harm']['rate'] for x in r])} (upper 95% bound up to "
+        f"{pct(max(harm_hi))}) | {verdict(e2)} |\n"
+        f"| E3 | Look-alike values at or below 2% | {span([x['wrong_product']['rate'] for x in r])} (upper 95% "
+        f"bound up to {pct(max(wp_hi))}) | {verdict(e3)} |\n"
+        f"| E4 | At least 20 points more missing values filled correctly than with no research | "
+        f"{min(gaps) * 100:.1f}–{max(gaps) * 100:.1f} points more | {verdict(e4)} |"
+    )
+
+
 def spend(s: Settings) -> str:
     es = costs(s)
     return (
@@ -302,6 +387,10 @@ RENDERERS: dict[str, Callable[[Settings], str]] = {
     "dev-confidence": dev_confidence,
     "dev-agreement": dev_agreement,
     "dev-hypotheses": dev_hypotheses,
+    "enrich-trial": enrich_trial,
+    "enrich-headline": enrich_headline,
+    "enrich-harm": enrich_harm,
+    "enrich-hypotheses": enrich_hypotheses,
     "spend": spend,
 }
 
