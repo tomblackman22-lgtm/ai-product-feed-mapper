@@ -114,6 +114,39 @@ def summarise(results: list[ColumnResult], splits: dict[str, str]) -> dict:
             "recall": rate(sum(not r.predicted for r in gold_none), len(gold_none)),
         },
         "partial": rate(sum(r.partial for r in results), len(results)),
+        "confidence": confidence_analysis(results),
+    }
+
+
+CONFIDENCE_GRID = tuple(round(0.05 * i, 2) for i in range(21))  # 0.00 to 1.00
+
+
+def confidence_analysis(results: list[ColumnResult]) -> dict:
+    """For each threshold: how many columns sit at or above it, and how many of those are correct
+    (H2); and, sending the rest to a person who is assumed always right, the overall accuracy and
+    the share a person checks (H3)."""
+    n = len(results)
+    curve = []
+    for t in CONFIDENCE_GRID:
+        above = [r for r in results if r.confidence >= t]
+        k = sum(r.correct for r in above)
+        curve.append(
+            {
+                "threshold": t,
+                "above": len(above),
+                "coverage": round(len(above) / n, 4) if n else None,
+                "accuracy_above": rate(k, len(above)),
+                "reviewed_share": round((n - len(above)) / n, 4) if n else None,
+                "accuracy_after_review": round((k + n - len(above)) / n, 4) if n else None,
+            }
+        )
+    h2 = [c for c in curve if c["accuracy_above"]["n"] and c["accuracy_above"]["rate"] >= 0.95]
+    h3 = [c for c in curve if c["accuracy_after_review"] is not None and c["accuracy_after_review"] >= 0.99]
+    return {
+        "curve": curve,
+        "h2_lowest_threshold_at_95pct": min(h2, key=lambda c: c["threshold"])["threshold"] if h2 else None,
+        "h2_coverage_at_that_threshold": min(h2, key=lambda c: c["threshold"])["coverage"] if h2 else None,
+        "h3_least_review_for_99pct": min(c["reviewed_share"] for c in h3) if h3 else None,
     }
 
 
