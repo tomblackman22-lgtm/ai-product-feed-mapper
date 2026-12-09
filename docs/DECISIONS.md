@@ -84,7 +84,8 @@ message may start with "fix", "wip" or "update".
 **E3 Email privacy check (8 Dec 2026).** GitHub's temporary pull-request merge commit for
 PR #1 was authored with the owner's personal address, showing that the account's email
 privacy setting was off. CI's commit check now inspects a pull request's real commits, and
-the owner turned the setting on before the first merge. The real merge commit on `main` is
+the owner turned the setting on before the first merge. On 9 Dec 2026 the owner also confirmed that "Block command line
+pushes that expose my email" is ticked. The real merge commit on `main` is
 checked by CI on push.
 
 ## Owner decisions (8 Dec 2026)
