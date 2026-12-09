@@ -1,0 +1,659 @@
+{
+ "supplier": "s07-grisedale",
+ "synthetic": true,
+ "seed": 1,
+ "generator_version": "1",
+ "columns": [
+  {
+   "column": "BRAND / MODEL",
+   "targets": [
+    "brand",
+    "model"
+   ],
+   "alternatives": [],
+   "mess": [
+    "merged"
+   ],
+   "concept": "brand_model"
+  },
+  {
+   "column": "MANUFACTURER",
+   "targets": [
+    "manufacturer"
+   ],
+   "alternatives": [
+    [
+     "brand"
+    ]
+   ],
+   "mess": [],
+   "concept": "manufacturer"
+  },
+  {
+   "column": "CAT",
+   "targets": [
+    "category"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "category"
+  },
+  {
+   "column": "CAT NO",
+   "targets": [
+    "sku"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "jargon"
+   ],
+   "concept": "sku"
+  },
+  {
+   "column": "BARCODE",
+   "targets": [
+    "gtin"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "gtin"
+  },
+  {
+   "column": "MANUF REF",
+   "targets": [
+    "mpn"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "jargon"
+   ],
+   "concept": "mpn"
+  },
+  {
+   "column": "SHORT DESC",
+   "targets": [
+    "name"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "jargon"
+   ],
+   "concept": "name"
+  },
+  {
+   "column": "COST EX VAT",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "trade"
+  },
+  {
+   "column": "CURR",
+   "targets": [
+    "priceCurrency"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "priceCurrency"
+  },
+  {
+   "column": "PHYSICAL STOCK",
+   "targets": [
+    "inventoryLevel"
+   ],
+   "alternatives": [],
+   "mess": [
+    "near_duplicate"
+   ],
+   "concept": "stock_pair"
+  },
+  {
+   "column": "FREE STOCK",
+   "targets": [
+    "inventoryLevel"
+   ],
+   "alternatives": [],
+   "mess": [
+    "near_duplicate"
+   ],
+   "concept": "stock_pair"
+  },
+  {
+   "column": "GP%",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "no_target"
+   ],
+   "concept": "margin"
+  },
+  {
+   "column": "SRP",
+   "targets": [
+    "price"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "price"
+  },
+  {
+   "column": "IN STOCK?",
+   "targets": [
+    "availability"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "availability"
+  },
+  {
+   "column": "DESPATCH DAYS",
+   "targets": [
+    "deliveryLeadTime"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "deliveryLeadTime"
+  },
+  {
+   "column": "COUNTRY OF ORIGIN",
+   "targets": [
+    "countryOfOrigin"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "countryOfOrigin"
+  },
+  {
+   "column": "CONDITION",
+   "targets": [
+    "itemCondition"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "itemCondition"
+  },
+  {
+   "column": "CLEAT",
+   "targets": [
+    "compatible-cleat-system"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon",
+    "inconsistent_values"
+   ],
+   "concept": "compatible-cleat-system"
+  },
+  {
+   "column": "CUSHIONING",
+   "targets": [
+    "saddle-padding-material"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "saddle-padding-material"
+  },
+  {
+   "column": "THREAD",
+   "targets": [
+    "pedal-spindle-thread-size"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "pedal-spindle-thread-size"
+  },
+  {
+   "column": "BRK TYPE",
+   "targets": [
+    "bicycle-brake-type"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "bicycle-brake-type"
+  },
+  {
+   "column": "CLAMP",
+   "targets": [
+    "saddle-mounting-type"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "saddle-mounting-type"
+  },
+  {
+   "column": "SIZING",
+   "targets": [
+    "size"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "size"
+  },
+  {
+   "column": "MIN QTY",
+   "targets": [
+    "eligibleQuantity"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "eligibleQuantity"
+  },
+  {
+   "column": "HYDRAULIC/CABLE",
+   "targets": [
+    "actuation-mechanism"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "actuation-mechanism"
+  },
+  {
+   "column": "COVER",
+   "targets": [
+    "saddle-material"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "saddle-material"
+  },
+  {
+   "column": "BODY MATERIAL",
+   "targets": [
+    "material"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "material"
+  },
+  {
+   "column": "COLOUR",
+   "targets": [
+    "color"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "color"
+  },
+  {
+   "column": "INTENDED USE",
+   "targets": [
+    "cycling-style"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "cycling-style"
+  },
+  {
+   "column": "PULL TYPE",
+   "targets": [
+    "brake-lever-pull-type"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "brake-lever-pull-type"
+  },
+  {
+   "column": "RELIEF",
+   "targets": [
+    "saddle-design"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "saddle-design"
+  },
+  {
+   "column": "RING SHAPE",
+   "targets": [
+    "chainring-shape"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "chainring-shape"
+  },
+  {
+   "column": "RAILS",
+   "targets": [
+    "saddle-rail-material"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "saddle-rail-material"
+  },
+  {
+   "column": "FOR BAR",
+   "targets": [
+    "intended-handlebar-style"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "intended-handlebar-style"
+  },
+  {
+   "column": "SPD COMPAT",
+   "targets": [
+    "drivetrain-speed-compatibility"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "drivetrain-speed-compatibility"
+  },
+  {
+   "column": "APPLICATION",
+   "targets": [
+    "compatible-bike-type"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon",
+    "inconsistent_values"
+   ],
+   "concept": "compatible-bike-type"
+  },
+  {
+   "column": "FLUID",
+   "targets": [
+    "hydraulic-fluid-type"
+   ],
+   "alternatives": [
+    [
+     "brake-fluid-base"
+    ]
+   ],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "hydraulic-fluid-type"
+  },
+  {
+   "column": "BOX SIZE LXWXH",
+   "targets": [
+    "depth",
+    "height",
+    "width"
+   ],
+   "alternatives": [],
+   "mess": [
+    "merged",
+    "jargon"
+   ],
+   "concept": "dims"
+  },
+  {
+   "column": "FIT",
+   "targets": [
+    "target-gender"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "target-gender"
+  },
+  {
+   "column": "AXLE MATERIAL",
+   "targets": [
+    "pedal-spindle-material"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "pedal-spindle-material"
+  },
+  {
+   "column": "PEDAL STYLE",
+   "targets": [
+    "bicycle-pedal-type"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon",
+    "inconsistent_values"
+   ],
+   "concept": "bicycle-pedal-type"
+  },
+  {
+   "column": "TOOL-FREE REACH",
+   "targets": [
+    "reach-adjustment-type"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "reach-adjustment-type"
+  },
+  {
+   "column": "WEIGHT",
+   "targets": [
+    "weight"
+   ],
+   "alternatives": [],
+   "mess": [
+    "split"
+   ],
+   "concept": "weight_split"
+  },
+  {
+   "column": "UOM",
+   "targets": [
+    "weight"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "split",
+    "jargon"
+   ],
+   "concept": "weight_split"
+  },
+  {
+   "column": "DESC LINE 1",
+   "targets": [
+    "description"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "desc_split"
+  },
+  {
+   "column": "DESC LINE 2",
+   "targets": [
+    "description"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "desc_split"
+  },
+  {
+   "column": "IMAGE URL",
+   "targets": [
+    "image"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "image"
+  },
+  {
+   "column": "TAGS",
+   "targets": [
+    "keywords"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "keywords"
+  },
+  {
+   "column": "PRODUCT URL",
+   "targets": [
+    "url"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "url"
+  },
+  {
+   "column": "VAT RATE",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "no_target"
+   ],
+   "concept": "vat"
+  },
+  {
+   "column": "INTERNAL BIN LOC",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "bin"
+  },
+  {
+   "column": "BUYER REF",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "buyer"
+  },
+  {
+   "column": "CTN QTY",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "carton_qty"
+  },
+  {
+   "column": "EOL",
+   "targets": [],
+   "alternatives": [
+    [
+     "availability"
+    ]
+   ],
+   "mess": [
+    "abbreviation",
+    "jargon",
+    "no_target"
+   ],
+   "concept": "discontinued"
+  },
+  {
+   "column": "VENDOR NO",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "supplier_id"
+  },
+  {
+   "column": "HS CODE",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "hs_code"
+  },
+  {
+   "column": "UPD DATE",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "updated"
+  },
+  {
+   "column": "QTY/PK",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "pack_qty"
+  },
+  {
+   "column": "PROMO Y/N",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "promo"
+  },
+  {
+   "column": "COMMENTS",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "no_target"
+   ],
+   "concept": "notes"
+  }
+ ]
+}

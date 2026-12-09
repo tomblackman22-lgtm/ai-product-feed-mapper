@@ -13,6 +13,8 @@ switch ($Target) {
     "personal"  { Invoke-Step @("python", "scripts/check_personal.py") }
     "commits"   { Invoke-Step @("python", "scripts/check_commits.py") }
     "preflight" { Invoke-Step @("feedmapper", "preflight") }
+    "feeds"     { Invoke-Step @("feedmapper", "generate") }
+    "schema"    { Invoke-Step @("python", "scripts/build_target_schema.py") }
     "check"     { foreach ($t in "lint", "test", "personal", "commits") { & $PSCommandPath $t; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE } } }
-    default     { Write-Error "Unknown target '$Target'. Use: check, lint, test, personal, commits, preflight"; exit 2 }
+    default     { Write-Error "Unknown target '$Target'. Use: check, lint, test, personal, commits, preflight, feeds, schema"; exit 2 }
 }

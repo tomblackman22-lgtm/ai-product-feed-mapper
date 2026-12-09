@@ -1,0 +1,497 @@
+{
+ "supplier": "s06-farrowlane",
+ "synthetic": true,
+ "seed": 1,
+ "generator_version": "1",
+ "columns": [
+  {
+   "column": "Cat No",
+   "targets": [
+    "sku"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "jargon"
+   ],
+   "concept": "sku"
+  },
+  {
+   "column": "Dept > Category",
+   "targets": [
+    "category"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "category"
+  },
+  {
+   "column": "Manufactured By",
+   "targets": [
+    "manufacturer"
+   ],
+   "alternatives": [
+    [
+     "brand"
+    ]
+   ],
+   "mess": [],
+   "concept": "manufacturer"
+  },
+  {
+   "column": "Product Name",
+   "targets": [
+    "name"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "name"
+  },
+  {
+   "column": "Brand / Model",
+   "targets": [
+    "brand",
+    "model"
+   ],
+   "alternatives": [],
+   "mess": [
+    "merged"
+   ],
+   "concept": "brand_model"
+  },
+  {
+   "column": "Barcode",
+   "targets": [
+    "gtin"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "gtin"
+  },
+  {
+   "column": "Cost ex VAT",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "jargon",
+    "no_target",
+    "inconsistent_values"
+   ],
+   "concept": "trade"
+  },
+  {
+   "column": "QOH",
+   "targets": [
+    "inventoryLevel"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "jargon"
+   ],
+   "concept": "inventoryLevel"
+  },
+  {
+   "column": "GP%",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "no_target"
+   ],
+   "concept": "margin"
+  },
+  {
+   "column": "Curr",
+   "targets": [
+    "priceCurrency"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "priceCurrency"
+  },
+  {
+   "column": "COO",
+   "targets": [
+    "countryOfOrigin"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "countryOfOrigin"
+  },
+  {
+   "column": "SRP",
+   "targets": [
+    "price"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "price"
+  },
+  {
+   "column": "Vlv",
+   "targets": [
+    "valve-type"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "valve-type"
+  },
+  {
+   "column": "Colourway",
+   "targets": [
+    "color"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "color"
+  },
+  {
+   "column": "Condition",
+   "targets": [
+    "itemCondition"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "itemCondition"
+  },
+  {
+   "column": "MOQ",
+   "targets": [
+    "eligibleQuantity"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "eligibleQuantity"
+  },
+  {
+   "column": "Battery Type",
+   "targets": [
+    "battery-type"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "battery-type"
+  },
+  {
+   "column": "Valve mm",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "no_target"
+   ],
+   "concept": "valve_len"
+  },
+  {
+   "column": "Despatch Days",
+   "targets": [
+    "deliveryLeadTime"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "deliveryLeadTime"
+  },
+  {
+   "column": "Suitable For",
+   "targets": [
+    "compatible-bike-type"
+   ],
+   "alternatives": [],
+   "mess": [
+    "inconsistent_values"
+   ],
+   "concept": "compatible-bike-type"
+  },
+  {
+   "column": "Tube Weight",
+   "targets": [
+    "tube-weight-category"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "tube-weight-category"
+  },
+  {
+   "column": "Friction Material",
+   "targets": [
+    "brake-pad-compound"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "brake-pad-compound"
+  },
+  {
+   "column": "Run Time (hrs)",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "no_target"
+   ],
+   "concept": "runtime"
+  },
+  {
+   "column": "Backplate",
+   "targets": [
+    "brake-pad-backing-plate-material"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "brake-pad-backing-plate-material"
+  },
+  {
+   "column": "Brake Type",
+   "targets": [
+    "bicycle-brake-type"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "bicycle-brake-type"
+  },
+  {
+   "column": "Nett Wt (g)",
+   "targets": [
+    "weight"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "near_duplicate"
+   ],
+   "concept": "weight_pair"
+  },
+  {
+   "column": "Gross Wt (g)",
+   "targets": [],
+   "alternatives": [
+    [
+     "weight"
+    ]
+   ],
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "no_target",
+    "near_duplicate"
+   ],
+   "concept": "weight_pair"
+  },
+  {
+   "column": "Batt.",
+   "targets": [
+    "battery-size"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "battery-size"
+  },
+  {
+   "column": "Dims LxWxH (mm)",
+   "targets": [
+    "depth",
+    "height",
+    "width"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "merged"
+   ],
+   "concept": "dims"
+  },
+  {
+   "column": "Marketing Copy",
+   "targets": [
+    "description"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "description"
+  },
+  {
+   "column": "URL",
+   "targets": [
+    "url"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "url"
+  },
+  {
+   "column": "Search Terms",
+   "targets": [
+    "keywords"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "keywords"
+  },
+  {
+   "column": "Img1",
+   "targets": [
+    "image"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "images"
+  },
+  {
+   "column": "Img2",
+   "targets": [
+    "image"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "images"
+  },
+  {
+   "column": "Img3",
+   "targets": [
+    "image"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "images"
+  },
+  {
+   "column": "VAT Rate",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "no_target"
+   ],
+   "concept": "vat"
+  },
+  {
+   "column": "Buyer Ref",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "buyer"
+  },
+  {
+   "column": "Tariff Code",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "no_target"
+   ],
+   "concept": "hs_code"
+  },
+  {
+   "column": "Supp Code",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "supplier_id"
+  },
+  {
+   "column": "Bin Loc",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "bin"
+  },
+  {
+   "column": "Units per Pack",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "no_target"
+   ],
+   "concept": "pack_qty"
+  },
+  {
+   "column": "On Offer",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "promo"
+  },
+  {
+   "column": "Last Updated",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "no_target"
+   ],
+   "concept": "updated"
+  },
+  {
+   "column": "EOL",
+   "targets": [],
+   "alternatives": [
+    [
+     "availability"
+    ]
+   ],
+   "mess": [
+    "abbreviation",
+    "jargon",
+    "no_target"
+   ],
+   "concept": "discontinued"
+  },
+  {
+   "column": "Int. Notes",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "notes"
+  }
+ ]
+}

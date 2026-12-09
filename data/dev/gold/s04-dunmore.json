@@ -1,0 +1,588 @@
+{
+ "supplier": "s04-dunmore",
+ "synthetic": true,
+ "seed": 1,
+ "generator_version": "1",
+ "columns": [
+  {
+   "column": "Mfr",
+   "targets": [
+    "brand"
+   ],
+   "alternatives": [
+    [
+     "manufacturer"
+    ]
+   ],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "brand"
+  },
+  {
+   "column": "Model",
+   "targets": [
+    "model"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "model"
+  },
+  {
+   "column": "EAN13",
+   "targets": [
+    "gtin"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "gtin"
+  },
+  {
+   "column": "Mfr Part #",
+   "targets": [
+    "mpn"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "mpn"
+  },
+  {
+   "column": "Manufactured By",
+   "targets": [
+    "manufacturer"
+   ],
+   "alternatives": [
+    [
+     "brand"
+    ]
+   ],
+   "mess": [],
+   "concept": "manufacturer"
+  },
+  {
+   "column": "Product Code",
+   "targets": [
+    "sku"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "sku"
+  },
+  {
+   "column": "Short Desc",
+   "targets": [
+    "name"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "jargon"
+   ],
+   "concept": "name"
+  },
+  {
+   "column": "Product Group",
+   "targets": [
+    "category"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "category"
+  },
+  {
+   "column": "Margin %",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "unit_in_name",
+    "no_target"
+   ],
+   "concept": "margin"
+  },
+  {
+   "column": "Retail Price",
+   "targets": [
+    "price"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "price"
+  },
+  {
+   "column": "Despatch Days",
+   "targets": [
+    "deliveryLeadTime"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "deliveryLeadTime"
+  },
+  {
+   "column": "Cond",
+   "targets": [
+    "itemCondition"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "itemCondition"
+  },
+  {
+   "column": "CCY",
+   "targets": [
+    "priceCurrency"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "jargon"
+   ],
+   "concept": "priceCurrency"
+  },
+  {
+   "column": "Cost ex VAT",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "trade"
+  },
+  {
+   "column": "Min Qty",
+   "targets": [
+    "eligibleQuantity"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "eligibleQuantity"
+  },
+  {
+   "column": "Stock Qty",
+   "targets": [
+    "inventoryLevel"
+   ],
+   "alternatives": [],
+   "mess": [
+    "near_duplicate"
+   ],
+   "concept": "stock_pair"
+  },
+  {
+   "column": "Avail Qty",
+   "targets": [
+    "inventoryLevel"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "near_duplicate"
+   ],
+   "concept": "stock_pair"
+  },
+  {
+   "column": "Cut-Out",
+   "targets": [
+    "saddle-design"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "saddle-design"
+  },
+  {
+   "column": "Fit",
+   "targets": [
+    "target-gender"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "target-gender"
+  },
+  {
+   "column": "In Stock?",
+   "targets": [
+    "availability"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "availability"
+  },
+  {
+   "column": "Cleat System",
+   "targets": [
+    "compatible-cleat-system"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "compatible-cleat-system"
+  },
+  {
+   "column": "Origin",
+   "targets": [
+    "countryOfOrigin"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "countryOfOrigin"
+  },
+  {
+   "column": "Pedal Style",
+   "targets": [
+    "bicycle-pedal-type"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon",
+    "inconsistent_values"
+   ],
+   "concept": "bicycle-pedal-type"
+  },
+  {
+   "column": "Size/Colour",
+   "targets": [
+    "color",
+    "size"
+   ],
+   "alternatives": [],
+   "mess": [
+    "merged"
+   ],
+   "concept": "size_colour"
+  },
+  {
+   "column": "Suitable For",
+   "targets": [
+    "compatible-bike-type"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "compatible-bike-type"
+  },
+  {
+   "column": "Rail Material",
+   "targets": [
+    "saddle-rail-material"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "saddle-rail-material"
+  },
+  {
+   "column": "Discipline",
+   "targets": [
+    "cycling-style"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "cycling-style"
+  },
+  {
+   "column": "Mounting Type",
+   "targets": [
+    "saddle-mounting-type"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "saddle-mounting-type"
+  },
+  {
+   "column": "Cover",
+   "targets": [
+    "saddle-material"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "saddle-material"
+  },
+  {
+   "column": "Axle Material",
+   "targets": [
+    "pedal-spindle-material"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "pedal-spindle-material"
+  },
+  {
+   "column": "Seat Width",
+   "targets": [
+    "width"
+   ],
+   "alternatives": [
+    [
+     "size"
+    ]
+   ],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "saddle_width"
+  },
+  {
+   "column": "Wt (g)",
+   "targets": [
+    "weight"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "unit_in_name"
+   ],
+   "concept": "weight"
+  },
+  {
+   "column": "Spindle Thread",
+   "targets": [
+    "pedal-spindle-thread-size"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "pedal-spindle-thread-size"
+  },
+  {
+   "column": "Padding Material",
+   "targets": [
+    "saddle-padding-material"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "saddle-padding-material"
+  },
+  {
+   "column": "Mat'l",
+   "targets": [
+    "material"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "inconsistent_values"
+   ],
+   "concept": "material"
+  },
+  {
+   "column": "Box Size LxWxH",
+   "targets": [
+    "depth",
+    "height",
+    "width"
+   ],
+   "alternatives": [],
+   "mess": [
+    "merged",
+    "jargon"
+   ],
+   "concept": "dims"
+  },
+  {
+   "column": "Desc Line 1",
+   "targets": [
+    "description"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "desc_split"
+  },
+  {
+   "column": "Description 2",
+   "targets": [
+    "description"
+   ],
+   "alternatives": [],
+   "mess": [
+    "split"
+   ],
+   "concept": "desc_split"
+  },
+  {
+   "column": "Web Link",
+   "targets": [
+    "url"
+   ],
+   "alternatives": [],
+   "mess": [
+    "jargon"
+   ],
+   "concept": "url"
+  },
+  {
+   "column": "Img1",
+   "targets": [
+    "image"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "images"
+  },
+  {
+   "column": "Img2",
+   "targets": [
+    "image"
+   ],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "images"
+  },
+  {
+   "column": "Image 3",
+   "targets": [
+    "image"
+   ],
+   "alternatives": [],
+   "mess": [
+    "split"
+   ],
+   "concept": "images"
+  },
+  {
+   "column": "Search Terms",
+   "targets": [
+    "keywords"
+   ],
+   "alternatives": [],
+   "mess": [],
+   "concept": "keywords"
+  },
+  {
+   "column": "Tariff Code",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "no_target"
+   ],
+   "concept": "hs_code"
+  },
+  {
+   "column": "VAT Rate",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "no_target"
+   ],
+   "concept": "vat"
+  },
+  {
+   "column": "Buyer Ref",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "buyer"
+  },
+  {
+   "column": "Warehouse Location",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "no_target"
+   ],
+   "concept": "bin"
+  },
+  {
+   "column": "Pack Qty",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "no_target"
+   ],
+   "concept": "pack_qty"
+  },
+  {
+   "column": "On Offer",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "promo"
+  },
+  {
+   "column": "Vendor No",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "supplier_id"
+  },
+  {
+   "column": "Ctn Qty",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "carton_qty"
+  },
+  {
+   "column": "Upd Date",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "updated"
+  },
+  {
+   "column": "Notes",
+   "targets": [],
+   "alternatives": [],
+   "mess": [
+    "no_target"
+   ],
+   "concept": "notes"
+  },
+  {
+   "column": "EOL",
+   "targets": [],
+   "alternatives": [
+    [
+     "availability"
+    ]
+   ],
+   "mess": [
+    "abbreviation",
+    "jargon",
+    "no_target"
+   ],
+   "concept": "discontinued"
+  }
+ ]
+}
