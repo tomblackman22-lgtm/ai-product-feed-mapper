@@ -1,0 +1,108 @@
+{
+ "answer": {
+  "fields": {
+   "cassette-speed-compatibility": {
+    "confidence": 0.85,
+    "source": "p15-m",
+    "value": "11-speed"
+   },
+   "color": {
+    "confidence": 0.95,
+    "source": "p15-m",
+    "value": "Black"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.9,
+    "source": "p15-m",
+    "value": "Electric"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.95,
+    "source": "p15-m",
+    "value": "Germany"
+   },
+   "gtin": {
+    "confidence": 0.93,
+    "source": "p15-m",
+    "value": "2333743233526"
+   },
+   "manufacturer": {
+    "confidence": 0.97,
+    "source": "p15-m",
+    "value": "Skerrow"
+   },
+   "mpn": {
+    "confidence": 0.97,
+    "source": "p15-m",
+    "value": "SKE-1144B"
+   },
+   "weight": {
+    "confidence": 0.85,
+    "source": "p15-m",
+    "value": "427 g"
+   }
+  },
+  "record": "p15"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2319,
+    "input_tokens": 4,
+    "output_tokens": 135
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 2319,
+    "cache_write_tokens": 1619,
+    "input_tokens": 2,
+    "output_tokens": 98
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 3938,
+    "cache_write_tokens": 601,
+    "input_tokens": 2,
+    "output_tokens": 561
+   }
+  }
+ ],
+ "record": "p15",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Skerrow Summit Sport Cassette 10-36T SKE-1144B"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Skerrow Summit Sport cassette 10-36 12-speed"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p15-m"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p15-r1"
+   },
+   "name": "fetch"
+  }
+ ],
+ "variant": "R"
+}

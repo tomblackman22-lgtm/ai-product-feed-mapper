@@ -1,0 +1,73 @@
+{
+ "answer": {
+  "fields": {
+   "bicycle-brake-type": {
+    "confidence": 0.55,
+    "source": null,
+    "value": "Disc"
+   },
+   "brake-pad-backing-plate-material": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "brake-pad-compound": {
+    "confidence": 0.6,
+    "source": null,
+    "value": "Ceramic"
+   },
+   "color": {
+    "confidence": 0.6,
+    "source": null,
+    "value": "Gray"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.5,
+    "source": null,
+    "value": "Mountain"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.5,
+    "source": null,
+    "value": "Taiwan"
+   },
+   "gtin": {
+    "confidence": 0.55,
+    "source": null,
+    "value": "2911219903236"
+   },
+   "manufacturer": {
+    "confidence": 0.6,
+    "source": null,
+    "value": "Tarnwick"
+   },
+   "mpn": {
+    "confidence": 0.6,
+    "source": null,
+    "value": "TAR-3518H"
+   },
+   "weight": {
+    "confidence": 0.4,
+    "source": null,
+    "value": "38 g"
+   }
+  },
+  "record": "p23"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2497,
+    "input_tokens": 4,
+    "output_tokens": 1448
+   }
+  }
+ ],
+ "record": "p23",
+ "status": "submitted",
+ "tool_calls": [],
+ "variant": "N"
+}

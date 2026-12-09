@@ -1,0 +1,144 @@
+{
+ "answer": {
+  "fields": {
+   "color": {
+    "confidence": 0.85,
+    "source": "p10-m",
+    "value": "Brown"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.85,
+    "source": "p10-m",
+    "value": "Downhill"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.95,
+    "source": "p10-m",
+    "value": "Portugal"
+   },
+   "cycling-style": {
+    "confidence": 0.9,
+    "source": "p10-m",
+    "value": "Mountain cycling"
+   },
+   "gtin": {
+    "confidence": 0.85,
+    "source": "p10-m",
+    "value": "2978040829241"
+   },
+   "manufacturer": {
+    "confidence": 0.97,
+    "source": "p10-m",
+    "value": "Tarnwick"
+   },
+   "mpn": {
+    "confidence": 0.97,
+    "source": "p10-m",
+    "value": "TAR-2559F"
+   },
+   "saddle-design": {
+    "confidence": 0.93,
+    "source": "p10-m",
+    "value": "Split-nose"
+   },
+   "saddle-material": {
+    "confidence": 0.9,
+    "source": "p10-m",
+    "value": "Leather"
+   },
+   "saddle-mounting-type": {
+    "confidence": 0.85,
+    "source": "p10-m",
+    "value": "Other"
+   },
+   "saddle-padding-material": {
+    "confidence": 0.9,
+    "source": "p10-m",
+    "value": "Memory foam"
+   },
+   "saddle-rail-material": {
+    "confidence": 0.95,
+    "source": "p10-m",
+    "value": "Carbon fiber"
+   },
+   "target-gender": {
+    "confidence": 0.9,
+    "source": "p10-m",
+    "value": "Male"
+   },
+   "weight": {
+    "confidence": 0.85,
+    "source": "p10-m",
+    "value": "267 g"
+   }
+  },
+  "record": "p10"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3441,
+    "input_tokens": 4,
+    "output_tokens": 124
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 3441,
+    "cache_write_tokens": 1703,
+    "input_tokens": 2,
+    "output_tokens": 146
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 5144,
+    "cache_write_tokens": 1031,
+    "input_tokens": 2,
+    "output_tokens": 907
+   }
+  }
+ ],
+ "record": "p10",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Tarnwick Perch Pro saddle"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Tarnwick Perch Pro saddle specifications weight GTIN"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p10-m"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p10-r2"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p10-r1"
+   },
+   "name": "fetch"
+  }
+ ],
+ "variant": "R"
+}

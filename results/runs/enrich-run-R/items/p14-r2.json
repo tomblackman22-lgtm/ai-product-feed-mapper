@@ -1,0 +1,134 @@
+{
+ "answer": {
+  "fields": {
+   "actuation-mechanism": {
+    "confidence": 0.95,
+    "source": "p14-m",
+    "value": "Mechanical cable"
+   },
+   "bicycle-brake-type": {
+    "confidence": 0.85,
+    "source": "p14-m",
+    "value": "Rim"
+   },
+   "brake-lever-pull-type": {
+    "confidence": 0.95,
+    "source": "p14-m",
+    "value": "Short pull"
+   },
+   "color": {
+    "confidence": 0.85,
+    "source": "p14-m",
+    "value": "Blue"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.9,
+    "source": "p14-m",
+    "value": "United Kingdom"
+   },
+   "gtin": {
+    "confidence": 0.95,
+    "source": "p14-m",
+    "value": "2742175218375"
+   },
+   "hydraulic-fluid-type": {
+    "confidence": 0.8,
+    "source": "p14-m",
+    "value": "DOT 4"
+   },
+   "intended-handlebar-style": {
+    "confidence": 0.85,
+    "source": "p14-m",
+    "value": "Drop bar"
+   },
+   "manufacturer": {
+    "confidence": 0.95,
+    "source": "p14-m",
+    "value": "Tarnwick"
+   },
+   "mpn": {
+    "confidence": 0.95,
+    "source": "p14-m",
+    "value": "TAR-1190C"
+   },
+   "reach-adjustment-type": {
+    "confidence": 0.9,
+    "source": "p14-m",
+    "value": "With tool"
+   },
+   "weight": {
+    "confidence": 0.95,
+    "source": "p14-m",
+    "value": "104 g"
+   }
+  },
+  "record": "p14"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 3130,
+    "cache_write_tokens": 0,
+    "input_tokens": 4,
+    "output_tokens": 135
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 3130,
+    "cache_write_tokens": 1773,
+    "input_tokens": 2,
+    "output_tokens": 146
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 4903,
+    "cache_write_tokens": 1027,
+    "input_tokens": 2,
+    "output_tokens": 776
+   }
+  }
+ ],
+ "record": "p14",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Tarnwick Reach Elite brake lever TAR-1190C"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Tarnwick Reach Elite brake lever"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p14-m"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p14-r2"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p14-r1"
+   },
+   "name": "fetch"
+  }
+ ],
+ "variant": "R"
+}

@@ -1,0 +1,114 @@
+{
+ "answer": {
+  "fields": {
+   "cassette-speed-compatibility": {
+    "confidence": 0.95,
+    "source": "p26-m",
+    "value": "11-speed"
+   },
+   "color": {
+    "confidence": 0.95,
+    "source": "p26-m",
+    "value": "Black"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.9,
+    "source": "p26-m",
+    "value": "Downhill"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.95,
+    "source": "p26-m",
+    "value": "United Kingdom"
+   },
+   "gtin": {
+    "confidence": 0.95,
+    "source": "p26-m",
+    "value": "2001196095496"
+   },
+   "manufacturer": {
+    "confidence": 0.97,
+    "source": "p26-m",
+    "value": "Morrack"
+   },
+   "mpn": {
+    "confidence": 0.97,
+    "source": "p26-m",
+    "value": "MOR-2159H"
+   },
+   "weight": {
+    "confidence": 0.95,
+    "source": "p26-m",
+    "value": "304 g"
+   }
+  },
+  "record": "p26"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 2282,
+    "cache_write_tokens": 0,
+    "input_tokens": 4,
+    "output_tokens": 124
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 3860,
+    "cache_write_tokens": 0,
+    "input_tokens": 2,
+    "output_tokens": 146
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 4670,
+    "cache_write_tokens": 0,
+    "input_tokens": 2,
+    "output_tokens": 529
+   }
+  }
+ ],
+ "record": "p26",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Morrack Summit Sport Cassette 12-34T"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Morrack Summit Sport cassette 11-speed weight"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p26-m"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p26-r2"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p26-r3"
+   },
+   "name": "fetch"
+  }
+ ],
+ "variant": "R"
+}

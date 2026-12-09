@@ -1,0 +1,140 @@
+{
+ "answer": {
+  "fields": {
+   "bicycle-pedal-type": {
+    "confidence": 0.95,
+    "source": "p07-m",
+    "value": "Clipless with platform"
+   },
+   "color": {
+    "confidence": 0.95,
+    "source": "p07-m",
+    "value": "White"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.8,
+    "source": "p07-m",
+    "value": "Downhill"
+   },
+   "compatible-cleat-system": {
+    "confidence": 0.95,
+    "source": "p07-m",
+    "value": "Universal"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.7,
+    "source": "p07-m",
+    "value": "United Kingdom"
+   },
+   "gtin": {
+    "confidence": 0.9,
+    "source": "p07-m",
+    "value": "2654578973921"
+   },
+   "manufacturer": {
+    "confidence": 0.95,
+    "source": "p07-m",
+    "value": "Corvane"
+   },
+   "material": {
+    "confidence": 0.85,
+    "source": "p07-m",
+    "value": "Nylon"
+   },
+   "mpn": {
+    "confidence": 0.95,
+    "source": "p07-m",
+    "value": "COR-2818B"
+   },
+   "pedal-spindle-material": {
+    "confidence": 0.95,
+    "source": "p07-m",
+    "value": "Stainless steel"
+   },
+   "pedal-spindle-thread-size": {
+    "confidence": 0.95,
+    "source": "p07-m",
+    "value": "1/2 inch"
+   },
+   "weight": {
+    "confidence": 0.8,
+    "source": "p07-m",
+    "value": "317 g"
+   }
+  },
+  "record": "p07"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3849,
+    "input_tokens": 4,
+    "output_tokens": 127
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 3849,
+    "cache_write_tokens": 1694,
+    "input_tokens": 2,
+    "output_tokens": 194
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 5543,
+    "cache_write_tokens": 1270,
+    "input_tokens": 2,
+    "output_tokens": 851
+   }
+  }
+ ],
+ "record": "p07",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Corvane Ledge Pro pedals COR-2818B"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Corvane Ledge Pro pedals specifications weight spindle"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p07-m"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p07-r2"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p07-r1"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p07-r3"
+   },
+   "name": "fetch"
+  }
+ ],
+ "variant": "R"
+}

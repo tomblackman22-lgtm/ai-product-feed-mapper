@@ -1,0 +1,118 @@
+{
+ "answer": {
+  "fields": {
+   "bicycle-brake-type": {
+    "confidence": 0.95,
+    "source": "p01-m",
+    "value": "Disc"
+   },
+   "brake-pad-backing-plate-material": {
+    "confidence": 0.85,
+    "source": "p01-m",
+    "value": "Aluminum"
+   },
+   "brake-pad-compound": {
+    "confidence": 0.8,
+    "source": "p01-m",
+    "value": "Ceramic"
+   },
+   "color": {
+    "confidence": 0.6,
+    "source": "p01-m",
+    "value": "Black"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.95,
+    "source": "p01-m",
+    "value": "Road"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.85,
+    "source": "p01-m",
+    "value": "China"
+   },
+   "gtin": {
+    "confidence": 0.85,
+    "source": "p01-m",
+    "value": "2819303642620"
+   },
+   "manufacturer": {
+    "confidence": 0.95,
+    "source": "p01-m",
+    "value": "Skerrow"
+   },
+   "mpn": {
+    "confidence": 0.97,
+    "source": "p01-m",
+    "value": "SKE-5039G"
+   },
+   "weight": {
+    "confidence": 0.9,
+    "source": "p01-m",
+    "value": "54 g"
+   }
+  },
+  "record": "p01"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2761,
+    "input_tokens": 4,
+    "output_tokens": 120
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 2761,
+    "cache_write_tokens": 1661,
+    "input_tokens": 2,
+    "output_tokens": 98
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 4422,
+    "cache_write_tokens": 605,
+    "input_tokens": 2,
+    "output_tokens": 922
+   }
+  }
+ ],
+ "record": "p01",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Skerrow Bite X brake pads SKE-5039G"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Skerrow Bite X disc brake pads"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p01-m"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p01-r1"
+   },
+   "name": "fetch"
+  }
+ ],
+ "variant": "R"
+}

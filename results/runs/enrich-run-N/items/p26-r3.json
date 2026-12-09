@@ -1,0 +1,63 @@
+{
+ "answer": {
+  "fields": {
+   "cassette-speed-compatibility": {
+    "confidence": 0.5,
+    "source": null,
+    "value": "11-speed"
+   },
+   "color": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "compatible-bike-type": {
+    "confidence": 0.35,
+    "source": null,
+    "value": "Electric"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.3,
+    "source": null,
+    "value": "United Kingdom"
+   },
+   "gtin": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "manufacturer": {
+    "confidence": 0.6,
+    "source": null,
+    "value": "Morrack"
+   },
+   "mpn": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "weight": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   }
+  },
+  "record": "p26"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 2033,
+    "cache_write_tokens": 0,
+    "input_tokens": 4,
+    "output_tokens": 828
+   }
+  }
+ ],
+ "record": "p26",
+ "status": "submitted",
+ "tool_calls": [],
+ "variant": "N"
+}

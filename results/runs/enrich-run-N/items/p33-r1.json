@@ -1,0 +1,68 @@
+{
+ "answer": {
+  "fields": {
+   "battery-size": {
+    "confidence": 0.4,
+    "source": null,
+    "value": "AA"
+   },
+   "battery-type": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "color": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "compatible-bike-type": {
+    "confidence": 0.3,
+    "source": null,
+    "value": "Downhill"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "gtin": {
+    "confidence": 0.5,
+    "source": null,
+    "value": "2502096178680"
+   },
+   "manufacturer": {
+    "confidence": 0.6,
+    "source": null,
+    "value": "Veloran"
+   },
+   "mpn": {
+    "confidence": 0.4,
+    "source": null,
+    "value": "VEL-4111K"
+   },
+   "weight": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   }
+  },
+  "record": "p33"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2861,
+    "input_tokens": 4,
+    "output_tokens": 1525
+   }
+  }
+ ],
+ "record": "p33",
+ "status": "submitted",
+ "tool_calls": [],
+ "variant": "N"
+}

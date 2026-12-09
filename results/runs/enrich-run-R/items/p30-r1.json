@@ -1,0 +1,134 @@
+{
+ "answer": {
+  "fields": {
+   "color": {
+    "confidence": 0.9,
+    "source": "p30-m",
+    "value": "Black"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.9,
+    "source": "p30-m",
+    "value": "Road"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.95,
+    "source": "p30-m",
+    "value": "Portugal"
+   },
+   "cycling-style": {
+    "confidence": 0.85,
+    "source": "p30-m",
+    "value": "Road racing"
+   },
+   "e-bike-speed-rating": {
+    "confidence": 0.9,
+    "source": "p30-m",
+    "value": "E50"
+   },
+   "gtin": {
+    "confidence": 0.85,
+    "source": "p30-m",
+    "value": "2490876344977"
+   },
+   "manufacturer": {
+    "confidence": 0.9,
+    "source": "p30-m",
+    "value": "Arden Precision Co"
+   },
+   "mpn": {
+    "confidence": 0.97,
+    "source": "p30-m",
+    "value": "PEL-2556D"
+   },
+   "puncture-protection-technology": {
+    "confidence": 0.9,
+    "source": "p30-m",
+    "value": "Kevlar belt"
+   },
+   "tire-bead-type": {
+    "confidence": 0.9,
+    "source": "p30-m",
+    "value": "Rigid"
+   },
+   "tread-pattern-type": {
+    "confidence": 0.9,
+    "source": "p30-m",
+    "value": "Semi-slick"
+   },
+   "weight": {
+    "confidence": 0.9,
+    "source": "p30-m",
+    "value": "589 g"
+   }
+  },
+  "record": "p30"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3055,
+    "input_tokens": 4,
+    "output_tokens": 144
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 3055,
+    "cache_write_tokens": 1880,
+    "input_tokens": 2,
+    "output_tokens": 146
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 4935,
+    "cache_write_tokens": 1019,
+    "input_tokens": 2,
+    "output_tokens": 1102
+   }
+  }
+ ],
+ "record": "p30",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Pellow Roam Sport Tubeless Ready Tyre 29x2.40"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Pellow Roam Sport tyre PEL-2556D"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p30-m"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p30-r1"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p30-r2"
+   },
+   "name": "fetch"
+  }
+ ],
+ "variant": "R"
+}

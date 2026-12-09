@@ -1,0 +1,163 @@
+{
+ "answer": {
+  "fields": {
+   "color": {
+    "confidence": 0.85,
+    "source": "p31-r1",
+    "value": "Black"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.5,
+    "source": "p31-r1",
+    "value": "Mountain"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "gtin": {
+    "confidence": 0.8,
+    "source": "p31-r2",
+    "value": "2255337362699"
+   },
+   "manufacturer": {
+    "confidence": 0.4,
+    "source": "p31-r1",
+    "value": "arden precision co"
+   },
+   "mpn": {
+    "confidence": 0.85,
+    "source": "p31-r2",
+    "value": "PEL-3803A"
+   },
+   "tube-weight-category": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "valve-type": {
+    "confidence": 0.5,
+    "source": "p31-r1",
+    "value": "Woods"
+   },
+   "weight": {
+    "confidence": 0.85,
+    "source": "p31-r2",
+    "value": "155 g"
+   }
+  },
+  "record": "p31"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2403,
+    "input_tokens": 4,
+    "output_tokens": 130
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 2403,
+    "cache_write_tokens": 1773,
+    "input_tokens": 2,
+    "output_tokens": 184
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 4176,
+    "cache_write_tokens": 1377,
+    "input_tokens": 2,
+    "output_tokens": 339
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 5553,
+    "cache_write_tokens": 1895,
+    "input_tokens": 2,
+    "output_tokens": 196
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 7448,
+    "cache_write_tokens": 1028,
+    "input_tokens": 2,
+    "output_tokens": 1452
+   }
+  }
+ ],
+ "record": "p31",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Pellow Loop S inner tube 700x28-35 PEL-3803A"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Pellow Loop S inner tube specifications weight valve"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p31-r1"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p31-r2"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "query": "Pellow Loop S inner tube manufacturer"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Pellow inner tube brand official site Loop S"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "arden precision co bicycle inner tube"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "https://pellow.example/products/pel-3803a"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "query": "pellow.example Loop S inner tube PEL-3803A specifications"
+   },
+   "name": "search"
+  }
+ ],
+ "variant": "R"
+}

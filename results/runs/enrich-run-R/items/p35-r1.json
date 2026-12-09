@@ -1,0 +1,157 @@
+{
+ "answer": {
+  "fields": {
+   "bicycle-brake-type": {
+    "confidence": 0.85,
+    "source": "p35-r3",
+    "value": "Hydraulic disc"
+   },
+   "color": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "compatible-bike-type": {
+    "confidence": 0.9,
+    "source": "p35-r1",
+    "value": "Road"
+   },
+   "compatible-brake-pad": {
+    "confidence": 0.8,
+    "source": "p35-r1",
+    "value": "Resin/organic pads only"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.65,
+    "source": "p35-r1",
+    "value": "China"
+   },
+   "gtin": {
+    "confidence": 0.4,
+    "source": "p35-r2",
+    "value": "2629139651341"
+   },
+   "manufacturer": {
+    "confidence": 0.5,
+    "source": null,
+    "value": "Tarnwick"
+   },
+   "mpn": {
+    "confidence": 0.8,
+    "source": "p35-r3",
+    "value": "TAR-4118G"
+   },
+   "rotor-construction-type": {
+    "confidence": 0.4,
+    "source": "p35-r1",
+    "value": "One-piece"
+   },
+   "rotor-mounting-interface": {
+    "confidence": 0.6,
+    "source": "p35-r2",
+    "value": "Center lock (external lockring)"
+   },
+   "weight": {
+    "confidence": 0.85,
+    "source": "p35-r2",
+    "value": "189 g"
+   }
+  },
+  "record": "p35"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2916,
+    "input_tokens": 4,
+    "output_tokens": 150
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 2916,
+    "cache_write_tokens": 1844,
+    "input_tokens": 2,
+    "output_tokens": 260
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 4760,
+    "cache_write_tokens": 1311,
+    "input_tokens": 2,
+    "output_tokens": 349
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 6071,
+    "cache_write_tokens": 1940,
+    "input_tokens": 2,
+    "output_tokens": 2132
+   }
+  }
+ ],
+ "record": "p35",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Tarnwick Ridge Pro Disc Rotor 180mm TAR-4118G"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Tarnwick Components Ridge Pro disc rotor"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p35-r1"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p35-r2"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p35-r3"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p35-dm"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "query": "tarnwick.example TAR-4118G rotor specifications"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Tarnwick Ridge Pro 180mm rotor color silver one-piece center lock external"
+   },
+   "name": "search"
+  }
+ ],
+ "variant": "R"
+}

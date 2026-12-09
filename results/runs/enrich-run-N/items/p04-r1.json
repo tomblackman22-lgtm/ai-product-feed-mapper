@@ -1,0 +1,63 @@
+{
+ "answer": {
+  "fields": {
+   "cassette-speed-compatibility": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "color": {
+    "confidence": 0.4,
+    "source": null,
+    "value": "Silver"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.4,
+    "source": null,
+    "value": "Hybrid"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "gtin": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "manufacturer": {
+    "confidence": 0.5,
+    "source": null,
+    "value": "Skerrow Components"
+   },
+   "mpn": {
+    "confidence": 0.5,
+    "source": null,
+    "value": "SKE-2281K"
+   },
+   "weight": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   }
+  },
+  "record": "p04"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2038,
+    "input_tokens": 4,
+    "output_tokens": 657
+   }
+  }
+ ],
+ "record": "p04",
+ "status": "submitted",
+ "tool_calls": [],
+ "variant": "N"
+}

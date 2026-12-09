@@ -1,0 +1,108 @@
+{
+ "answer": {
+  "fields": {
+   "cassette-speed-compatibility": {
+    "confidence": 0.93,
+    "source": "p04-m",
+    "value": "9-speed"
+   },
+   "color": {
+    "confidence": 0.93,
+    "source": "p04-m",
+    "value": "Silver"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.9,
+    "source": "p04-m",
+    "value": "Mountain"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.9,
+    "source": "p04-m",
+    "value": "Germany"
+   },
+   "gtin": {
+    "confidence": 0.7,
+    "source": "p04-m",
+    "value": "2654275417230"
+   },
+   "manufacturer": {
+    "confidence": 0.6,
+    "source": "p04-m",
+    "value": "Skerrow"
+   },
+   "mpn": {
+    "confidence": 0.97,
+    "source": "p04-m",
+    "value": "SKE-2281K"
+   },
+   "weight": {
+    "confidence": 0.9,
+    "source": "p04-m",
+    "value": "309 g"
+   }
+  },
+  "record": "p04"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2287,
+    "input_tokens": 4,
+    "output_tokens": 129
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 2287,
+    "cache_write_tokens": 1599,
+    "input_tokens": 2,
+    "output_tokens": 98
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 3886,
+    "cache_write_tokens": 572,
+    "input_tokens": 2,
+    "output_tokens": 655
+   }
+  }
+ ],
+ "record": "p04",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Skerrow Summit X Cassette 10-32T SKE-2281K"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Skerrow Components Summit X cassette 10-32T"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p04-m"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p04-r1"
+   },
+   "name": "fetch"
+  }
+ ],
+ "variant": "R"
+}

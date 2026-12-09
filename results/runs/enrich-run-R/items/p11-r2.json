@@ -1,0 +1,125 @@
+{
+ "answer": {
+  "fields": {
+   "battery-size": {
+    "confidence": 0.75,
+    "source": "p11-m",
+    "value": "AAA"
+   },
+   "battery-type": {
+    "confidence": 0.93,
+    "source": "p11-m",
+    "value": "Disposable"
+   },
+   "color": {
+    "confidence": 0.93,
+    "source": "p11-m",
+    "value": "Red"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.95,
+    "source": "p11-m",
+    "value": "Mountain"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.9,
+    "source": "p11-m",
+    "value": "Italy"
+   },
+   "gtin": {
+    "confidence": 0.93,
+    "source": "p11-m",
+    "value": "2354353418745"
+   },
+   "manufacturer": {
+    "confidence": 0.97,
+    "source": "p11-m",
+    "value": "Morrack"
+   },
+   "mpn": {
+    "confidence": 0.95,
+    "source": "p11-m",
+    "value": "MOR-2957C"
+   },
+   "weight": {
+    "confidence": 0.85,
+    "source": "p11-m",
+    "value": "70 g"
+   }
+  },
+  "record": "p11"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 3087,
+    "cache_write_tokens": 0,
+    "input_tokens": 4,
+    "output_tokens": 118
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 3087,
+    "cache_write_tokens": 1522,
+    "input_tokens": 2,
+    "output_tokens": 194
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 4609,
+    "cache_write_tokens": 1019,
+    "input_tokens": 2,
+    "output_tokens": 1065
+   }
+  }
+ ],
+ "record": "p11",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Morrack Lumen Comp Light"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Morrack Lumen Comp bike light specs weight battery"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p11-m"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p11-r1"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p11-r2"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p11-r3"
+   },
+   "name": "fetch"
+  }
+ ],
+ "variant": "R"
+}

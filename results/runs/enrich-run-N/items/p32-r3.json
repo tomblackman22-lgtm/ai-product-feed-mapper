@@ -1,0 +1,93 @@
+{
+ "answer": {
+  "fields": {
+   "color": {
+    "confidence": 0.5,
+    "source": null,
+    "value": "Black"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "countryOfOrigin": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "cycling-style": {
+    "confidence": 0.5,
+    "source": null,
+    "value": "Triathlon"
+   },
+   "gtin": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "manufacturer": {
+    "confidence": 0.6,
+    "source": null,
+    "value": "Skerrow"
+   },
+   "mpn": {
+    "confidence": 0.5,
+    "source": null,
+    "value": "SKE-5998E"
+   },
+   "saddle-design": {
+    "confidence": 0.4,
+    "source": null,
+    "value": "Other"
+   },
+   "saddle-material": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "saddle-mounting-type": {
+    "confidence": 0.3,
+    "source": null,
+    "value": "Other"
+   },
+   "saddle-padding-material": {
+    "confidence": 0.5,
+    "source": null,
+    "value": "Gel"
+   },
+   "saddle-rail-material": {
+    "confidence": 0.5,
+    "source": null,
+    "value": "Chromoly steel"
+   },
+   "target-gender": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "weight": {
+    "confidence": 0.5,
+    "source": null,
+    "value": "319 g"
+   }
+  },
+  "record": "p32"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 3210,
+    "cache_write_tokens": 0,
+    "input_tokens": 4,
+    "output_tokens": 1354
+   }
+  }
+ ],
+ "record": "p32",
+ "status": "submitted",
+ "tool_calls": [],
+ "variant": "N"
+}

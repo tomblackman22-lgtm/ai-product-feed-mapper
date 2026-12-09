@@ -1,0 +1,68 @@
+{
+ "answer": {
+  "fields": {
+   "chainring-shape": {
+    "confidence": 0.8,
+    "source": null,
+    "value": "Round"
+   },
+   "color": {
+    "confidence": 0.5,
+    "source": null,
+    "value": "Silver"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "countryOfOrigin": {
+    "confidence": 0.4,
+    "source": null,
+    "value": "Italy"
+   },
+   "drivetrain-speed-compatibility": {
+    "confidence": 0.5,
+    "source": null,
+    "value": "Single-speed"
+   },
+   "gtin": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "manufacturer": {
+    "confidence": 0.6,
+    "source": null,
+    "value": "Skerrow"
+   },
+   "mpn": {
+    "confidence": 0.4,
+    "source": null,
+    "value": "SKE-1791B"
+   },
+   "weight": {
+    "confidence": 0.4,
+    "source": null,
+    "value": "145 g"
+   }
+  },
+  "record": "p27"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 2262,
+    "input_tokens": 4,
+    "output_tokens": 959
+   }
+  }
+ ],
+ "record": "p27",
+ "status": "submitted",
+ "tool_calls": [],
+ "variant": "N"
+}

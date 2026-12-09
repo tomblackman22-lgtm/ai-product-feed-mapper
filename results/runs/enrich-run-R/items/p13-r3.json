@@ -1,0 +1,145 @@
+{
+ "answer": {
+  "fields": {
+   "bicycle-brake-type": {
+    "confidence": 0.6,
+    "source": null,
+    "value": "Disc"
+   },
+   "color": {
+    "confidence": 0.85,
+    "source": "p13-r1",
+    "value": "Black"
+   },
+   "compatible-bike-type": {
+    "confidence": 0.8,
+    "source": "p13-r1",
+    "value": "Mountain"
+   },
+   "compatible-brake-pad": {
+    "confidence": 0.85,
+    "source": "p13-r1",
+    "value": "Resin/organic pads only"
+   },
+   "countryOfOrigin": {
+    "confidence": 0.5,
+    "source": "p13-r1",
+    "value": "United Kingdom"
+   },
+   "gtin": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "manufacturer": {
+    "confidence": 0.8,
+    "source": "p13-r1",
+    "value": "Skerrow"
+   },
+   "mpn": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "rotor-construction-type": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "rotor-mounting-interface": {
+    "confidence": 0.0,
+    "source": null,
+    "value": null
+   },
+   "weight": {
+    "confidence": 0.85,
+    "source": "p13-r1",
+    "value": "126 g"
+   }
+  },
+  "record": "p13"
+ },
+ "calls": [
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 2863,
+    "cache_write_tokens": 0,
+    "input_tokens": 4,
+    "output_tokens": 124
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 4587,
+    "cache_write_tokens": 0,
+    "input_tokens": 2,
+    "output_tokens": 188
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 4587,
+    "cache_write_tokens": 753,
+    "input_tokens": 2,
+    "output_tokens": 214
+   }
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "stop_reason": "tool_use",
+   "usage": {
+    "cache_read_tokens": 5340,
+    "cache_write_tokens": 1812,
+    "input_tokens": 2,
+    "output_tokens": 1324
+   }
+  }
+ ],
+ "record": "p13",
+ "status": "submitted",
+ "tool_calls": [
+  {
+   "input": {
+    "query": "Skerrow Halo Comp disc rotor 220mm"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "Skerrow Halo Comp rotor specifications weight"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "page": "p13-r1"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "page": "p13-dm"
+   },
+   "name": "fetch"
+  },
+  {
+   "input": {
+    "query": "Skerrow SKE-7095C Halo Comp 220mm rotor"
+   },
+   "name": "search"
+  },
+  {
+   "input": {
+    "query": "skerrow.example Halo Comp Disc Rotor 220mm mountain"
+   },
+   "name": "search"
+  }
+ ],
+ "variant": "R"
+}
