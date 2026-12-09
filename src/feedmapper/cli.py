@@ -1,4 +1,4 @@
-"""Command line: `feedmapper preflight | generate | schema`."""
+"""Command line: `feedmapper preflight | generate | schema | evaluate`."""
 
 from __future__ import annotations
 
@@ -17,7 +17,29 @@ def main(argv: list[str] | None = None) -> int:
     g.add_argument("--seed", type=int, default=None, help="default: the committed development seed")
     g.add_argument("--out", type=Path, default=None, help="default: data/dev")
     sub.add_parser("schema", help="summarise the target schema")
+    e = sub.add_parser("evaluate", help="score a mapper on the development feeds and write a results file")
+    e.add_argument("mapper", choices=["baseline"])
     a = p.parse_args(argv)
+    if a.cmd == "evaluate":
+        from feedmapper.evaluate import RESULTS_DIR, evaluate_baseline
+
+        r = evaluate_baseline()
+        s = r["summary"]
+
+        def show(label: str, x: dict) -> None:
+            lo, hi = x["wilson95"]
+            print(f"  {label:<22} {x['k']:>3}/{x['n']:<3} {x['k'] / x['n']:.1%}  (95% CI {lo:.1%}-{hi:.1%})")
+
+        print(f"baseline, threshold {r['params']['threshold']} (chosen on the tuning feeds)")
+        show("all columns", s["overall"])
+        show("tuning feeds", s["by_split"]["tune"])
+        show("checking feeds", s["by_split"]["check"])
+        for k, v in s["by_mess"].items():
+            show(k, v)
+        show("no-match precision", s["no_match"]["precision"])
+        show("no-match recall", s["no_match"]["recall"])
+        print(f"wrote {RESULTS_DIR / 'baseline-dev.json'}")
+        return 0
     if a.cmd == "generate":
         from feedmapper.feeds import DEV_DIR
         from feedmapper.generator import DEV_SEED, generate
