@@ -1,12 +1,10 @@
-"""Command line: `feedmapper preflight | generate | schema | evaluate`."""
+"""Command line: `feedmapper preflight | generate | schema | evaluate | estimate | trial | run`."""
 
 from __future__ import annotations
 
 import argparse
 import sys
 from pathlib import Path
-
-from feedmapper.config import load_settings
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -19,7 +17,46 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("schema", help="summarise the target schema")
     e = sub.add_parser("evaluate", help="score a mapper on the development feeds and write a results file")
     e.add_argument("mapper", choices=["baseline"])
+    sub.add_parser("estimate", help="upper-bound cost of the trial and the development runs (no calls)")
+    tr = sub.add_parser("trial", help="PAID: one standard call mapping ten columns, then a line per column")
+    tr.add_argument("variant", choices=["A", "B", "C"])
+    rn = sub.add_parser("run", help="PAID: every development feed three times in one batch; resumable")
+    rn.add_argument("variant", choices=["A", "B", "C"])
+    rn.add_argument("--no-wait", action="store_true", help="submit or check the batch, then exit")
     a = p.parse_args(argv)
+    if a.cmd in {"estimate", "trial", "run"}:
+        from feedmapper import ledger, runner
+        from feedmapper.config import load_settings
+
+        settings = load_settings()
+        if a.cmd == "estimate":
+            est = runner.estimate_all(settings)
+            for k, v in est.items():
+                print(f"  {k:<18} up to £{v:.2f}")
+            print(f"  {'all of the above':<18} up to £{sum(est.values()):.2f}")
+            print(f"spent so far £{ledger.total_gbp(settings):.4f}; cap £{settings.cap_gbp:.2f}")
+            return 0
+        if a.cmd == "trial":
+            r = runner.trial(a.variant, settings)
+            for c in r["columns"]:
+                mark = "RIGHT" if c["correct"] else "WRONG"
+                got = ", ".join(c["predicted"]) or "no match"
+                want = ", ".join(c["gold"]) or "no match"
+                print(
+                    f"  {mark}  {c['column']:<22} -> {got:<30} gold {want:<30} "
+                    f"conf {c['confidence']:.2f}  {c['reason']}"
+                )
+            o = r["summary"]["overall"]
+            print(f"trial {a.variant}: {o['k']}/{o['n']} right; cost so far £{ledger.total_gbp(settings):.4f}")
+            return 0
+        r = runner.dev_run(a.variant, settings, wait=not a.no_wait)
+        if r:
+            g = r["range"]
+            print(
+                f"dev {a.variant}: overall {g['overall']['min']:.1%}-{g['overall']['max']:.1%} over "
+                f"{len(g['overall']['runs'])} runs; spent £{ledger.total_gbp(settings):.4f}"
+            )
+        return 0
     if a.cmd == "evaluate":
         from feedmapper.evaluate import RESULTS_DIR, evaluate_baseline
 

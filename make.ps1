@@ -1,5 +1,5 @@
 # PowerShell equivalent of the Makefile. Usage: ./make.ps1 <target>
-param([Parameter(Position = 0)][string]$Target = "check")
+param([Parameter(Position = 0)][string]$Target = "check", [Parameter(Position = 1)][string]$Variant = "")
 $ErrorActionPreference = "Stop"
 
 function Invoke-Step([string[]]$Cmd) {
@@ -16,6 +16,9 @@ switch ($Target) {
     "feeds"     { Invoke-Step @("feedmapper", "generate") }
     "schema"    { Invoke-Step @("python", "scripts/build_target_schema.py") }
     "baseline"  { Invoke-Step @("feedmapper", "evaluate", "baseline") }
+    "estimate"  { Invoke-Step @("feedmapper", "estimate") }
+    "trial"     { Invoke-Step @("feedmapper", "trial", $Variant) }
+    "run"       { Invoke-Step @("feedmapper", "run", $Variant) }
     "check"     { foreach ($t in "lint", "test", "personal", "commits") { & $PSCommandPath $t; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE } } }
-    default     { Write-Error "Unknown target '$Target'. Use: check, lint, test, personal, commits, preflight, feeds, schema, baseline"; exit 2 }
+    default     { Write-Error "Unknown target '$Target'. Use: check, lint, test, personal, commits, preflight, feeds, schema, baseline, estimate, trial <A|B|C>, run <A|B|C>"; exit 2 }
 }
