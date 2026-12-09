@@ -1,5 +1,5 @@
 # Every target has a PowerShell equivalent in make.ps1 (e.g. `./make.ps1 check`).
-.PHONY: check lint test personal commits preflight feeds schema baseline
+.PHONY: check lint test personal commits preflight feeds schema baseline estimate trial run report
 UV := uv run -q
 
 check: lint test personal commits
@@ -29,3 +29,16 @@ schema:
 
 baseline:
 	$(UV) feedmapper evaluate baseline
+
+estimate:
+	$(UV) feedmapper estimate
+
+# Paid. Usage: make trial V=A, make run V=A
+trial:
+	$(UV) feedmapper trial $(V)
+
+run:
+	$(UV) feedmapper run $(V)
+
+report:
+	$(UV) feedmapper report

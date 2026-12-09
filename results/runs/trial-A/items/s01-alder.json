@@ -1,0 +1,11 @@
+{
+ "model": "claude-opus-5-5",
+ "stop_reason": "end_turn",
+ "text": "{\"mappings\":[{\"column\":\"UPC/EAN\",\"targets\":[\"gtin\"],\"confidence\":0.95,\"reason\":\"Barcode number is the GTIN.\"},{\"column\":\"Vendor Part No\",\"targets\":[\"mpn\"],\"confidence\":0.6,\"reason\":\"Vendor part number is most likely the manufacturer's part number, though it could be the supplier's own code.\"},{\"column\":\"QOH\",\"targets\":[\"inventoryLevel\"],\"confidence\":0.9,\"reason\":\"Quantity on hand is the stock level.\"},{\"column\":\"GP%\",\"targets\":[],\"confidence\":0.95,\"reason\":\"Gross profit margin is internal data.\"},{\"column\":\"Trd \u00a3\",\"targets\":[],\"confidence\":0.95,\"reason\":\"Trade price has no target.\"},{\"column\":\"Cond\",\"targets\":[\"itemCondition\"],\"confidence\":0.85,\"reason\":\"Cond is short for the item's condition.\"},{\"column\":\"Rotor Mount\",\"targets\":[\"rotor-mounting-interface\"],\"confidence\":0.9,\"reason\":\"Rotor mount type, such as 6-bolt or Centerlock.\"},{\"column\":\"Pull Ratio\",\"targets\":[\"brake-lever-pull-type\"],\"confidence\":0.7,\"reason\":\"Pull ratio indicates the brake lever pull type (short or long pull).\"},{\"column\":\"UOM\",\"targets\":[],\"confidence\":0.6,\"reason\":\"Unit of measure is internal pack or sales-unit data.\"},{\"column\":\"Img 1\",\"targets\":[\"image\"],\"confidence\":0.95,\"reason\":\"Product image.\"}]}",
+ "usage": {
+  "cache_read_tokens": 0,
+  "cache_write_tokens": 2449,
+  "input_tokens": 81,
+  "output_tokens": 525
+ }
+}

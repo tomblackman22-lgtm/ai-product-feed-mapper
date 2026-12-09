@@ -25,6 +25,8 @@ class Settings:
     ledger: Path
     costs_doc: Path
     runs: Path
+    frozen_variant: str
+    review_threshold: float
 
     def price(self, model: str) -> dict[str, float]:
         if model not in self.pricing:
@@ -54,10 +56,14 @@ def load_settings(path: Path | None = None, root: Path = ROOT) -> Settings:
             ledger=root / d["paths"]["ledger"],
             costs_doc=root / d["paths"]["costs_doc"],
             runs=root / d["paths"]["runs"],
+            frozen_variant=str(d["frozen"]["variant"]),
+            review_threshold=float(d["frozen"]["review_threshold"]),
         )
     except (KeyError, TypeError, ValueError) as e:
         raise ConfigError(f"{path.name}: missing or malformed setting: {e}") from e
     if s.effort not in {"low", "medium", "high", "xhigh", "max"}:
         raise ConfigError(f"{path.name}: effort {s.effort!r} is not a valid level")
+    if s.frozen_variant not in {"A", "B", "C"} or not 0.0 <= s.review_threshold <= 1.0:
+        raise ConfigError(f"{path.name}: frozen variant or review threshold is invalid")
     s.price(s.model)  # the configured model must have a price
     return s

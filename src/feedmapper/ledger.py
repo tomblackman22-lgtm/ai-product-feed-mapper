@@ -14,6 +14,8 @@ class BudgetExceeded(Exception):
 
 # Prompt-cache multipliers on the input rate (5-minute cache): writes 1.25x, reads 0.1x.
 CACHE_WRITE_X, CACHE_READ_X = 1.25, 0.10
+# The Message Batches API charges half the standard rate on every kind of token.
+BATCH_X = 0.5
 
 
 def cost_gbp(
@@ -23,6 +25,7 @@ def cost_gbp(
     output_tokens: int,
     cache_write_tokens: int = 0,
     cache_read_tokens: int = 0,
+    batch: bool = False,
 ) -> float:
     p = settings.price(model)
     usd = (
@@ -31,7 +34,7 @@ def cost_gbp(
         + cache_write_tokens * p["input"] * CACHE_WRITE_X
         + cache_read_tokens * p["input"] * CACHE_READ_X
     ) / 1e6
-    return usd * settings.gbp_per_usd
+    return usd * settings.gbp_per_usd * (BATCH_X if batch else 1.0)
 
 
 def entries(settings: Settings) -> list[dict]:
@@ -64,6 +67,7 @@ def record(
     cache_write_tokens: int = 0,
     cache_read_tokens: int = 0,
     calls: int = 1,
+    batch: bool = False,
     now: datetime | None = None,
 ) -> dict:
     p = settings.price(model)
@@ -78,8 +82,9 @@ def record(
         "cache_read_tokens": cache_read_tokens,
         "usd_per_mtok": [p["input"], p["output"]],
         "gbp_per_usd": settings.gbp_per_usd,
+        "batch": batch,
         "cost_gbp": round(
-            cost_gbp(settings, model, input_tokens, output_tokens, cache_write_tokens, cache_read_tokens), 6
+            cost_gbp(settings, model, input_tokens, output_tokens, cache_write_tokens, cache_read_tokens, batch), 6
         ),
     }
     settings.ledger.parent.mkdir(parents=True, exist_ok=True)
