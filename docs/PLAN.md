@@ -216,3 +216,20 @@ SKU) written by `feedmapper world`. No model calls; nothing paid.
   reported through auto blocks (rule E7).
 - **P6 Repeatable and offline.** Two publishes give byte-identical files; tests make no network or
   API calls.
+
+## 15. Phase 7: demo page (acceptance tests)
+
+A static page at `docs/index.html`, for GitHub Pages, built by `feedmapper site` from the committed
+results only. It walks through one synthetic product end to end: the damaged supplier record, what the
+agent searched and read, each value with its confidence and source, what went to review and why, and
+the product's rows in the three platform files. Then the measured results. The approved live demo on
+real products (D24) is added as recorded examples once it has been run; the page never calls a model.
+
+- **S1 Built from results.** The committed page equals a fresh build, and every figure on it comes
+  from a results file (a test rebuilds it and compares).
+- **S2 Offline.** No script, stylesheet, image or font from the network. It opens from the file system
+  with the network off and logs no console errors.
+- **S3 Phone and accessibility.** It works at phone width with no sideways page scroll (wide tables
+  scroll inside their box). Every outcome has a text label, not just a colour.
+- **S4 Notice.** A sample-data notice at the top of the page. The live-demo section, when present, is
+  labelled real, unscored and sourced.
