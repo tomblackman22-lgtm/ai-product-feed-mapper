@@ -35,7 +35,7 @@ class Settings:
 def load_settings(path: Path | None = None, root: Path = ROOT) -> Settings:
     path = path or root / "config" / "settings.yaml"
     try:
-        d = yaml.safe_load(path.read_text())
+        d = yaml.safe_load(path.read_text(encoding="utf-8"))
     except FileNotFoundError as e:
         raise ConfigError(f"settings file not found: {path}") from e
     except yaml.YAMLError as e:

@@ -1,3 +1,4 @@
+import ast
 import json
 from datetime import UTC, datetime
 from pathlib import Path
@@ -88,3 +89,26 @@ def test_runstore_resumes_without_repeating_work(tmp_path):
     out = store.run(["a", "b", "c"], work)
     assert out == {"a": {"k": "a"}, "b": {"k": "b"}, "c": {"k": "c"}}
     assert calls == ["a", "b", "b", "c"]  # "a" was not paid for twice
+
+
+def test_costs_doc_is_utf8_with_lf(tmp_path):
+    # Windows defaults to cp1252 and CRLF; the preflight run on 9 Dec 2026 wrote "£" as an
+    # invalid byte. The doc must be the same bytes on every platform.
+    s = settings_in(tmp_path)
+    ledger.record(s, step="preflight", model=s.model, input_tokens=18, output_tokens=4)
+    raw = s.costs_doc.read_bytes()
+    assert "£".encode() in raw and b"\r\n" not in raw
+    raw.decode("utf-8")
+
+
+def test_text_io_names_its_encoding():
+    # Catches a new read_text/write_text/open call that relies on the platform default.
+    for path in (ROOT / "src").rglob("*.py"):
+        for node in ast.walk(ast.parse(path.read_text(encoding="utf-8"))):
+            if (
+                isinstance(node, ast.Call)
+                and isinstance(node.func, ast.Attribute)
+                and node.func.attr in {"read_text", "write_text", "open"}
+            ):
+                keywords = {k.arg for k in node.keywords}
+                assert "encoding" in keywords, f"{path.name}:{node.lineno} has no encoding="

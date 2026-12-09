@@ -21,11 +21,11 @@ class RunStore:
         return self._path(key).exists()
 
     def get(self, key: str) -> dict:
-        return json.loads(self._path(key).read_text())
+        return json.loads(self._path(key).read_text(encoding="utf-8"))
 
     def put(self, key: str, value: dict) -> None:
         tmp = self._path(key).with_suffix(".tmp")
-        tmp.write_text(json.dumps(value, sort_keys=True, indent=1))
+        tmp.write_text(json.dumps(value, sort_keys=True, indent=1), encoding="utf-8", newline="\n")
         tmp.replace(self._path(key))  # atomic: a crash never leaves a half-written result
 
     def run(self, keys: Iterable[str], work: Callable[[str], dict]) -> dict[str, dict]:

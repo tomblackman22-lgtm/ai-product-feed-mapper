@@ -37,7 +37,7 @@ def cost_gbp(
 def entries(settings: Settings) -> list[dict]:
     if not settings.ledger.exists():
         return []
-    return [json.loads(line) for line in settings.ledger.read_text().splitlines() if line.strip()]
+    return [json.loads(line) for line in settings.ledger.read_text(encoding="utf-8").splitlines() if line.strip()]
 
 
 def total_gbp(settings: Settings) -> float:
@@ -83,7 +83,7 @@ def record(
         ),
     }
     settings.ledger.parent.mkdir(parents=True, exist_ok=True)
-    with settings.ledger.open("a") as f:
+    with settings.ledger.open("a", encoding="utf-8", newline="\n") as f:
         f.write(json.dumps(e, sort_keys=True) + "\n")
     write_costs_doc(settings)
     return e
@@ -104,5 +104,7 @@ def write_costs_doc(settings: Settings) -> None:
         "Generated from `results/costs.jsonl` by `feedmapper.ledger`; do not edit by hand.\n"
         f"Cap: £{settings.cap_gbp:.2f}. Conversion rate £{settings.gbp_per_usd} per US$ is an assumption.\n\n"
         "| Date | Step | Model | Calls | Input tokens | Output tokens | Cost (£) | Running total (£) |\n"
-        "|---|---|---|---|---|---|---|---|\n" + body + "\n"
+        "|---|---|---|---|---|---|---|---|\n" + body + "\n",
+        encoding="utf-8",
+        newline="\n",
     )
