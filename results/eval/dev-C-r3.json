@@ -1,0 +1,8372 @@
+{
+ "run": "dev-C-r3",
+ "mapper": "ai-C",
+ "params": {
+  "variant": "C",
+  "model": "claude-opus-5-5",
+  "effort": "medium",
+  "max_tokens": 32000,
+  "prompt_sha256_16": "4555f5be17384f2f"
+ },
+ "data": {
+  "dir": "dev",
+  "seed": 1,
+  "generator_version": "1",
+  "fingerprint": "8b33bd37005fae8f3d8de750b6c63bb472ac6de8403c778d58d2c2b3519cf25a"
+ },
+ "repeat": 3,
+ "usage": {
+  "cache_read_tokens": 20730,
+  "cache_write_tokens": 20729,
+  "input_tokens": 18615,
+  "output_tokens": 22722
+ },
+ "issues": {
+  "missing": 1,
+  "duplicated": 0,
+  "clamped": 0,
+  "unusable_replies": 0
+ },
+ "summary": {
+  "overall": {
+   "k": 414,
+   "n": 423,
+   "rate": 0.9787,
+   "wilson95": [
+    0.9601,
+    0.9888
+   ]
+  },
+  "by_split": {
+   "tune": {
+    "k": 255,
+    "n": 260,
+    "rate": 0.9808,
+    "wilson95": [
+     0.9558,
+     0.9918
+    ]
+   },
+   "check": {
+    "k": 159,
+    "n": 163,
+    "rate": 0.9755,
+    "wilson95": [
+     0.9386,
+     0.9904
+    ]
+   }
+  },
+  "by_supplier": {
+   "s01-alder": {
+    "k": 49,
+    "n": 49,
+    "rate": 1.0,
+    "wilson95": [
+     0.9273,
+     1.0
+    ]
+   },
+   "s02-brennick": {
+    "k": 47,
+    "n": 47,
+    "rate": 1.0,
+    "wilson95": [
+     0.9244,
+     1.0
+    ]
+   },
+   "s03-coldharbour": {
+    "k": 45,
+    "n": 46,
+    "rate": 0.9783,
+    "wilson95": [
+     0.8866,
+     0.9962
+    ]
+   },
+   "s04-dunmore": {
+    "k": 53,
+    "n": 54,
+    "rate": 0.9815,
+    "wilson95": [
+     0.9023,
+     0.9967
+    ]
+   },
+   "s05-elsworth": {
+    "k": 61,
+    "n": 64,
+    "rate": 0.9531,
+    "wilson95": [
+     0.871,
+     0.9839
+    ]
+   },
+   "s06-farrowlane": {
+    "k": 45,
+    "n": 45,
+    "rate": 1.0,
+    "wilson95": [
+     0.9213,
+     1.0
+    ]
+   },
+   "s07-grisedale": {
+    "k": 59,
+    "n": 60,
+    "rate": 0.9833,
+    "wilson95": [
+     0.9114,
+     0.9971
+    ]
+   },
+   "s08-hartcliffe": {
+    "k": 55,
+    "n": 58,
+    "rate": 0.9483,
+    "wilson95": [
+     0.8586,
+     0.9823
+    ]
+   }
+  },
+  "by_mess": {
+   "abbreviation": {
+    "k": 168,
+    "n": 169,
+    "rate": 0.9941,
+    "wilson95": [
+     0.9672,
+     0.999
+    ]
+   },
+   "unit_in_name": {
+    "k": 33,
+    "n": 35,
+    "rate": 0.9429,
+    "wilson95": [
+     0.8139,
+     0.9842
+    ]
+   },
+   "merged": {
+    "k": 13,
+    "n": 13,
+    "rate": 1.0,
+    "wilson95": [
+     0.7719,
+     1.0
+    ]
+   },
+   "split": {
+    "k": 27,
+    "n": 27,
+    "rate": 1.0,
+    "wilson95": [
+     0.8754,
+     1.0
+    ]
+   },
+   "jargon": {
+    "k": 132,
+    "n": 134,
+    "rate": 0.9851,
+    "wilson95": [
+     0.9472,
+     0.9959
+    ]
+   },
+   "no_target": {
+    "k": 111,
+    "n": 111,
+    "rate": 1.0,
+    "wilson95": [
+     0.9665,
+     1.0
+    ]
+   },
+   "near_duplicate": {
+    "k": 14,
+    "n": 18,
+    "rate": 0.7778,
+    "wilson95": [
+     0.5478,
+     0.91
+    ]
+   },
+   "inconsistent_values": {
+    "k": 20,
+    "n": 20,
+    "rate": 1.0,
+    "wilson95": [
+     0.8389,
+     1.0
+    ]
+   },
+   "clean": {
+    "k": 79,
+    "n": 80,
+    "rate": 0.9875,
+    "wilson95": [
+     0.9325,
+     0.9978
+    ]
+   }
+  },
+  "by_gold_size": {
+   "no match": {
+    "k": 111,
+    "n": 111,
+    "rate": 1.0,
+    "wilson95": [
+     0.9665,
+     1.0
+    ]
+   },
+   "one target": {
+    "k": 290,
+    "n": 299,
+    "rate": 0.9699,
+    "wilson95": [
+     0.9438,
+     0.9841
+    ]
+   },
+   "several targets": {
+    "k": 13,
+    "n": 13,
+    "rate": 1.0,
+    "wilson95": [
+     0.7719,
+     1.0
+    ]
+   }
+  },
+  "no_match": {
+   "precision": {
+    "k": 117,
+    "n": 126,
+    "rate": 0.9286,
+    "wilson95": [
+     0.8698,
+     0.962
+    ]
+   },
+   "recall": {
+    "k": 111,
+    "n": 111,
+    "rate": 1.0,
+    "wilson95": [
+     0.9665,
+     1.0
+    ]
+   }
+  },
+  "partial": {
+   "k": 0,
+   "n": 423,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.009
+   ]
+  },
+  "confidence": {
+   "curve": [
+    {
+     "threshold": 0.0,
+     "above": 423,
+     "coverage": 1.0,
+     "accuracy_above": {
+      "k": 414,
+      "n": 423,
+      "rate": 0.9787,
+      "wilson95": [
+       0.9601,
+       0.9888
+      ]
+     },
+     "reviewed_share": 0.0,
+     "accuracy_after_review": 0.9787
+    },
+    {
+     "threshold": 0.05,
+     "above": 422,
+     "coverage": 0.9976,
+     "accuracy_above": {
+      "k": 414,
+      "n": 422,
+      "rate": 0.981,
+      "wilson95": [
+       0.963,
+       0.9904
+      ]
+     },
+     "reviewed_share": 0.0024,
+     "accuracy_after_review": 0.9811
+    },
+    {
+     "threshold": 0.1,
+     "above": 422,
+     "coverage": 0.9976,
+     "accuracy_above": {
+      "k": 414,
+      "n": 422,
+      "rate": 0.981,
+      "wilson95": [
+       0.963,
+       0.9904
+      ]
+     },
+     "reviewed_share": 0.0024,
+     "accuracy_after_review": 0.9811
+    },
+    {
+     "threshold": 0.15,
+     "above": 422,
+     "coverage": 0.9976,
+     "accuracy_above": {
+      "k": 414,
+      "n": 422,
+      "rate": 0.981,
+      "wilson95": [
+       0.963,
+       0.9904
+      ]
+     },
+     "reviewed_share": 0.0024,
+     "accuracy_after_review": 0.9811
+    },
+    {
+     "threshold": 0.2,
+     "above": 422,
+     "coverage": 0.9976,
+     "accuracy_above": {
+      "k": 414,
+      "n": 422,
+      "rate": 0.981,
+      "wilson95": [
+       0.963,
+       0.9904
+      ]
+     },
+     "reviewed_share": 0.0024,
+     "accuracy_after_review": 0.9811
+    },
+    {
+     "threshold": 0.25,
+     "above": 422,
+     "coverage": 0.9976,
+     "accuracy_above": {
+      "k": 414,
+      "n": 422,
+      "rate": 0.981,
+      "wilson95": [
+       0.963,
+       0.9904
+      ]
+     },
+     "reviewed_share": 0.0024,
+     "accuracy_after_review": 0.9811
+    },
+    {
+     "threshold": 0.3,
+     "above": 422,
+     "coverage": 0.9976,
+     "accuracy_above": {
+      "k": 414,
+      "n": 422,
+      "rate": 0.981,
+      "wilson95": [
+       0.963,
+       0.9904
+      ]
+     },
+     "reviewed_share": 0.0024,
+     "accuracy_after_review": 0.9811
+    },
+    {
+     "threshold": 0.35,
+     "above": 422,
+     "coverage": 0.9976,
+     "accuracy_above": {
+      "k": 414,
+      "n": 422,
+      "rate": 0.981,
+      "wilson95": [
+       0.963,
+       0.9904
+      ]
+     },
+     "reviewed_share": 0.0024,
+     "accuracy_after_review": 0.9811
+    },
+    {
+     "threshold": 0.4,
+     "above": 422,
+     "coverage": 0.9976,
+     "accuracy_above": {
+      "k": 414,
+      "n": 422,
+      "rate": 0.981,
+      "wilson95": [
+       0.963,
+       0.9904
+      ]
+     },
+     "reviewed_share": 0.0024,
+     "accuracy_after_review": 0.9811
+    },
+    {
+     "threshold": 0.45,
+     "above": 420,
+     "coverage": 0.9929,
+     "accuracy_above": {
+      "k": 412,
+      "n": 420,
+      "rate": 0.981,
+      "wilson95": [
+       0.9629,
+       0.9903
+      ]
+     },
+     "reviewed_share": 0.0071,
+     "accuracy_after_review": 0.9811
+    },
+    {
+     "threshold": 0.5,
+     "above": 418,
+     "coverage": 0.9882,
+     "accuracy_above": {
+      "k": 411,
+      "n": 418,
+      "rate": 0.9833,
+      "wilson95": [
+       0.9658,
+       0.9919
+      ]
+     },
+     "reviewed_share": 0.0118,
+     "accuracy_after_review": 0.9835
+    },
+    {
+     "threshold": 0.55,
+     "above": 412,
+     "coverage": 0.974,
+     "accuracy_above": {
+      "k": 408,
+      "n": 412,
+      "rate": 0.9903,
+      "wilson95": [
+       0.9753,
+       0.9962
+      ]
+     },
+     "reviewed_share": 0.026,
+     "accuracy_after_review": 0.9905
+    },
+    {
+     "threshold": 0.6,
+     "above": 406,
+     "coverage": 0.9598,
+     "accuracy_above": {
+      "k": 404,
+      "n": 406,
+      "rate": 0.9951,
+      "wilson95": [
+       0.9822,
+       0.9986
+      ]
+     },
+     "reviewed_share": 0.0402,
+     "accuracy_after_review": 0.9953
+    },
+    {
+     "threshold": 0.65,
+     "above": 396,
+     "coverage": 0.9362,
+     "accuracy_above": {
+      "k": 396,
+      "n": 396,
+      "rate": 1.0,
+      "wilson95": [
+       0.9904,
+       1.0
+      ]
+     },
+     "reviewed_share": 0.0638,
+     "accuracy_after_review": 1.0
+    },
+    {
+     "threshold": 0.7,
+     "above": 390,
+     "coverage": 0.922,
+     "accuracy_above": {
+      "k": 390,
+      "n": 390,
+      "rate": 1.0,
+      "wilson95": [
+       0.9902,
+       1.0
+      ]
+     },
+     "reviewed_share": 0.078,
+     "accuracy_after_review": 1.0
+    },
+    {
+     "threshold": 0.75,
+     "above": 374,
+     "coverage": 0.8842,
+     "accuracy_above": {
+      "k": 374,
+      "n": 374,
+      "rate": 1.0,
+      "wilson95": [
+       0.9898,
+       1.0
+      ]
+     },
+     "reviewed_share": 0.1158,
+     "accuracy_after_review": 1.0
+    },
+    {
+     "threshold": 0.8,
+     "above": 358,
+     "coverage": 0.8463,
+     "accuracy_above": {
+      "k": 358,
+      "n": 358,
+      "rate": 1.0,
+      "wilson95": [
+       0.9894,
+       1.0
+      ]
+     },
+     "reviewed_share": 0.1537,
+     "accuracy_after_review": 1.0
+    },
+    {
+     "threshold": 0.85,
+     "above": 320,
+     "coverage": 0.7565,
+     "accuracy_above": {
+      "k": 320,
+      "n": 320,
+      "rate": 1.0,
+      "wilson95": [
+       0.9881,
+       1.0
+      ]
+     },
+     "reviewed_share": 0.2435,
+     "accuracy_after_review": 1.0
+    },
+    {
+     "threshold": 0.9,
+     "above": 253,
+     "coverage": 0.5981,
+     "accuracy_above": {
+      "k": 253,
+      "n": 253,
+      "rate": 1.0,
+      "wilson95": [
+       0.985,
+       1.0
+      ]
+     },
+     "reviewed_share": 0.4019,
+     "accuracy_after_review": 1.0
+    },
+    {
+     "threshold": 0.95,
+     "above": 109,
+     "coverage": 0.2577,
+     "accuracy_above": {
+      "k": 109,
+      "n": 109,
+      "rate": 1.0,
+      "wilson95": [
+       0.966,
+       1.0
+      ]
+     },
+     "reviewed_share": 0.7423,
+     "accuracy_after_review": 1.0
+    },
+    {
+     "threshold": 1.0,
+     "above": 0,
+     "coverage": 0.0,
+     "accuracy_above": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson95": [
+       0.0,
+       1.0
+      ]
+     },
+     "reviewed_share": 1.0,
+     "accuracy_after_review": 1.0
+    }
+   ],
+   "h2_lowest_threshold_at_95pct": 0.0,
+   "h2_coverage_at_that_threshold": 1.0,
+   "h3_least_review_for_99pct": 0.026
+  }
+ },
+ "columns": [
+  {
+   "feed": "s01-alder",
+   "column": "UPC/EAN",
+   "predicted": [
+    "gtin"
+   ],
+   "gold": [
+    "gtin"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "gtin",
+   "confidence": 0.97,
+   "reason": "13-digit barcode numbers"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Cat No",
+   "predicted": [
+    "sku"
+   ],
+   "gold": [
+    "sku"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "jargon"
+   ],
+   "concept": "sku",
+   "confidence": 0.93,
+   "reason": "Supplier's own catalogue code, used in the product URL"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Manuf.",
+   "predicted": [
+    "manufacturer"
+   ],
+   "gold": [
+    "manufacturer"
+   ],
+   "alternatives": [
+    [
+     "brand"
+    ]
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "manufacturer",
+   "confidence": 0.8,
+   "reason": "Full manufacturer company name"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Mfr",
+   "predicted": [
+    "brand"
+   ],
+   "gold": [
+    "brand"
+   ],
+   "alternatives": [
+    [
+     "manufacturer"
+    ]
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "brand",
+   "confidence": 0.7,
+   "reason": "Short brand name, used in the product titles"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Vendor Part No",
+   "predicted": [
+    "mpn"
+   ],
+   "gold": [
+    "mpn"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "mpn",
+   "confidence": 0.92,
+   "reason": "Manufacturer part number"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Series",
+   "predicted": [
+    "model"
+   ],
+   "gold": [
+    "model"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "model",
+   "confidence": 0.8,
+   "reason": "Product model line name"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Dept > Category",
+   "predicted": [
+    "category"
+   ],
+   "gold": [
+    "category"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "category",
+   "confidence": 0.96,
+   "reason": "Category hierarchy"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Short Desc",
+   "predicted": [
+    "name"
+   ],
+   "gold": [
+    "name"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "jargon"
+   ],
+   "concept": "name",
+   "confidence": 0.9,
+   "reason": "Product title"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "QOH",
+   "predicted": [
+    "inventoryLevel"
+   ],
+   "gold": [
+    "inventoryLevel"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "jargon"
+   ],
+   "concept": "inventoryLevel",
+   "confidence": 0.93,
+   "reason": "Quantity on hand"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Availability",
+   "predicted": [
+    "availability"
+   ],
+   "gold": [
+    "availability"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "availability",
+   "confidence": 0.96,
+   "reason": "Stock status"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "RRP inc VAT",
+   "predicted": [
+    "price"
+   ],
+   "gold": [
+    "price"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "near_duplicate",
+    "inconsistent_values"
+   ],
+   "concept": "price_pair",
+   "confidence": 0.93,
+   "reason": "Consumer price including VAT"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Retail ex VAT",
+   "predicted": [],
+   "gold": [
+    "price"
+   ],
+   "alternatives": [
+    []
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "near_duplicate",
+    "inconsistent_values"
+   ],
+   "concept": "price_pair",
+   "confidence": 0.85,
+   "reason": "Price excluding VAT, not the target price"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "GP%",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "no_target"
+   ],
+   "concept": "margin",
+   "confidence": 0.95,
+   "reason": "Margin, internal data"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Col",
+   "predicted": [
+    "color"
+   ],
+   "gold": [
+    "color"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "color",
+   "confidence": 0.95,
+   "reason": "Colour"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "MOQ",
+   "predicted": [
+    "eligibleQuantity"
+   ],
+   "gold": [
+    "eligibleQuantity"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "eligibleQuantity",
+   "confidence": 0.7,
+   "reason": "Minimum order quantity"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "COO",
+   "predicted": [
+    "countryOfOrigin"
+   ],
+   "gold": [
+    "countryOfOrigin"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "countryOfOrigin",
+   "confidence": 0.96,
+   "reason": "Country of origin"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Trd £",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "no_target"
+   ],
+   "concept": "trade",
+   "confidence": 0.95,
+   "reason": "Trade price, internal"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Bar Type",
+   "predicted": [
+    "intended-handlebar-style"
+   ],
+   "gold": [
+    "intended-handlebar-style"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "intended-handlebar-style",
+   "confidence": 0.88,
+   "reason": "Handlebar style for levers"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Diameter",
+   "predicted": [
+    "size"
+   ],
+   "gold": [
+    "size"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "rotor_diameter",
+   "confidence": 0.6,
+   "reason": "Rotor diameter as a standard size"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Brake System",
+   "predicted": [
+    "bicycle-brake-type"
+   ],
+   "gold": [
+    "bicycle-brake-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "inconsistent_values"
+   ],
+   "concept": "bicycle-brake-type",
+   "confidence": 0.88,
+   "reason": "Brake type such as V or disc"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Cond",
+   "predicted": [
+    "itemCondition"
+   ],
+   "gold": [
+    "itemCondition"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "itemCondition",
+   "confidence": 0.96,
+   "reason": "Item condition"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Reach Adj.",
+   "predicted": [
+    "reach-adjustment-type"
+   ],
+   "gold": [
+    "reach-adjustment-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "reach-adjustment-type",
+   "confidence": 0.93,
+   "reason": "Lever reach adjustment"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Hydraulic/Cable",
+   "predicted": [
+    "actuation-mechanism"
+   ],
+   "gold": [
+    "actuation-mechanism"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "actuation-mechanism",
+   "confidence": 0.9,
+   "reason": "Lever actuation type"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Application",
+   "predicted": [
+    "compatible-bike-type"
+   ],
+   "gold": [
+    "compatible-bike-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "compatible-bike-type",
+   "confidence": 0.65,
+   "reason": "Bike type such as E-Bike or Road"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Rotor Mount",
+   "predicted": [
+    "rotor-mounting-interface"
+   ],
+   "gold": [
+    "rotor-mounting-interface"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "rotor-mounting-interface",
+   "confidence": 0.94,
+   "reason": "Rotor hub interface"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Backing Plate Material",
+   "predicted": [
+    "brake-pad-backing-plate-material"
+   ],
+   "gold": [
+    "brake-pad-backing-plate-material"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "brake-pad-backing-plate-material",
+   "confidence": 0.94,
+   "reason": "Pad backing plate material"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Fluid",
+   "predicted": [
+    "hydraulic-fluid-type"
+   ],
+   "gold": [
+    "hydraulic-fluid-type"
+   ],
+   "alternatives": [
+    [
+     "brake-fluid-base"
+    ]
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "hydraulic-fluid-type",
+   "confidence": 0.6,
+   "reason": "Brake fluid for the lever"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Pad Compat.",
+   "predicted": [
+    "compatible-brake-pad"
+   ],
+   "gold": [
+    "compatible-brake-pad"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "compatible-brake-pad",
+   "confidence": 0.92,
+   "reason": "Rotor pad compatibility"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Pull Ratio",
+   "predicted": [
+    "brake-lever-pull-type"
+   ],
+   "gold": [
+    "brake-lever-pull-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "brake-lever-pull-type",
+   "confidence": 0.92,
+   "reason": "Lever pull type"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Rotor Type",
+   "predicted": [
+    "rotor-construction-type"
+   ],
+   "gold": [
+    "rotor-construction-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "rotor-construction-type",
+   "confidence": 0.9,
+   "reason": "Rotor construction"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Dims LxWxH (mm)",
+   "predicted": [
+    "depth",
+    "height",
+    "width"
+   ],
+   "gold": [
+    "depth",
+    "height",
+    "width"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "merged"
+   ],
+   "concept": "dims",
+   "confidence": 0.9,
+   "reason": "LxWxH dimensions; length maps to depth"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Net Weight",
+   "predicted": [
+    "weight"
+   ],
+   "gold": [
+    "weight"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "split"
+   ],
+   "concept": "weight_split",
+   "confidence": 0.93,
+   "reason": "Weight value"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "UOM",
+   "predicted": [
+    "weight"
+   ],
+   "gold": [
+    "weight"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "split",
+    "jargon"
+   ],
+   "concept": "weight_split",
+   "confidence": 0.75,
+   "reason": "Weight unit (g)"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Desc Line 1",
+   "predicted": [
+    "description"
+   ],
+   "gold": [
+    "description"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "desc_split",
+   "confidence": 0.9,
+   "reason": "Description part 1"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Desc Line 2",
+   "predicted": [
+    "description"
+   ],
+   "gold": [
+    "description"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "desc_split",
+   "confidence": 0.88,
+   "reason": "Description part 2"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Keywords",
+   "predicted": [
+    "keywords"
+   ],
+   "gold": [
+    "keywords"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "keywords",
+   "confidence": 0.97,
+   "reason": "Comma-separated tags"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Img 1",
+   "predicted": [
+    "image"
+   ],
+   "gold": [
+    "image"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "image",
+   "confidence": 0.97,
+   "reason": "Image URL"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Product URL",
+   "predicted": [
+    "url"
+   ],
+   "gold": [
+    "url"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "url",
+   "confidence": 0.97,
+   "reason": "Product page URL"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Supp Code",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "supplier_id",
+   "confidence": 0.9,
+   "reason": "Supplier account code, internal"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Int. Notes",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "notes",
+   "confidence": 0.97,
+   "reason": "Internal notes"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Pack Qty",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "no_target"
+   ],
+   "concept": "pack_qty",
+   "confidence": 0.8,
+   "reason": "Pack quantity, internal"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Ctn Qty",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "carton_qty",
+   "confidence": 0.93,
+   "reason": "Carton quantity"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Tariff Code",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "no_target"
+   ],
+   "concept": "hs_code",
+   "confidence": 0.93,
+   "reason": "Customs code, no target"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Promo Y/N",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "promo",
+   "confidence": 0.9,
+   "reason": "Internal promo flag"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Bin Loc",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "bin",
+   "confidence": 0.97,
+   "reason": "Warehouse bin location"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "VAT Rate",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "no_target"
+   ],
+   "concept": "vat",
+   "confidence": 0.95,
+   "reason": "Tax rate"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "EOL",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [
+    [
+     "availability"
+    ]
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "jargon",
+    "no_target"
+   ],
+   "concept": "discontinued",
+   "confidence": 0.85,
+   "reason": "End of life flag, internal"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Buyer Ref",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "buyer",
+   "confidence": 0.96,
+   "reason": "Buyer initials"
+  },
+  {
+   "feed": "s01-alder",
+   "column": "Upd Date",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "updated",
+   "confidence": 0.96,
+   "reason": "Update date"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "MPN",
+   "predicted": [
+    "mpn"
+   ],
+   "gold": [
+    "mpn"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "mpn",
+   "confidence": 0.95,
+   "reason": "Manufacturer part number"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "BRAND / MODEL",
+   "predicted": [
+    "brand",
+    "model"
+   ],
+   "gold": [
+    "brand",
+    "model"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "merged"
+   ],
+   "concept": "brand_model",
+   "confidence": 0.9,
+   "reason": "Combined brand and model"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "SKU",
+   "predicted": [
+    "sku"
+   ],
+   "gold": [
+    "sku"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "sku",
+   "confidence": 0.95,
+   "reason": "Supplier product code"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "CAT",
+   "predicted": [
+    "category"
+   ],
+   "gold": [
+    "category"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "category",
+   "confidence": 0.95,
+   "reason": "Product category"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "EAN13",
+   "predicted": [
+    "gtin"
+   ],
+   "gold": [
+    "gtin"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "near_duplicate"
+   ],
+   "concept": "gtin_pair",
+   "confidence": 0.9,
+   "reason": "EAN-13 barcode is a GTIN"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "BARCODE",
+   "predicted": [
+    "gtin"
+   ],
+   "gold": [
+    "gtin"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "near_duplicate"
+   ],
+   "concept": "gtin_pair",
+   "confidence": 0.85,
+   "reason": "Same barcode values as EAN13"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "PRODUCT NAME",
+   "predicted": [
+    "name"
+   ],
+   "gold": [
+    "name"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "name",
+   "confidence": 0.95,
+   "reason": "Product name"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "MANUF.",
+   "predicted": [
+    "manufacturer"
+   ],
+   "gold": [
+    "manufacturer"
+   ],
+   "alternatives": [
+    [
+     "brand"
+    ]
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "manufacturer",
+   "confidence": 0.9,
+   "reason": "Manufacturer name"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "TRADE PRICE",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "no_target",
+    "inconsistent_values"
+   ],
+   "concept": "trade",
+   "confidence": 0.9,
+   "reason": "Trade price is internal"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "QTY AVAIL",
+   "predicted": [
+    "inventoryLevel"
+   ],
+   "gold": [
+    "inventoryLevel"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "inventoryLevel",
+   "confidence": 0.9,
+   "reason": "Stock quantity"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "AVAIL",
+   "predicted": [
+    "availability"
+   ],
+   "gold": [
+    "availability"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "availability",
+   "confidence": 0.95,
+   "reason": "Stock status"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "MOQ",
+   "predicted": [
+    "eligibleQuantity"
+   ],
+   "gold": [
+    "eligibleQuantity"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "eligibleQuantity",
+   "confidence": 0.7,
+   "reason": "Minimum order quantity"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "CURR",
+   "predicted": [
+    "priceCurrency"
+   ],
+   "gold": [
+    "priceCurrency"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "priceCurrency",
+   "confidence": 0.9,
+   "reason": "Currency code"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "GP%",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "no_target"
+   ],
+   "concept": "margin",
+   "confidence": 0.9,
+   "reason": "Margin is internal"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "COGS",
+   "predicted": [
+    "size"
+   ],
+   "gold": [
+    "size"
+   ],
+   "alternatives": [
+    []
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "cassette_range",
+   "confidence": 0.45,
+   "reason": "Values are cassette tooth ranges despite header"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "RRP INC VAT",
+   "predicted": [
+    "price"
+   ],
+   "gold": [
+    "price"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "price",
+   "confidence": 0.9,
+   "reason": "Consumer price incl VAT"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "LINK COUNT",
+   "predicted": [
+    "size"
+   ],
+   "gold": [
+    "size"
+   ],
+   "alternatives": [
+    []
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "chain_links",
+   "confidence": 0.4,
+   "reason": "Chain length in links as size"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "ORIGIN",
+   "predicted": [
+    "countryOfOrigin"
+   ],
+   "gold": [
+    "countryOfOrigin"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "countryOfOrigin",
+   "confidence": 0.9,
+   "reason": "Country codes"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "LEAD TIME",
+   "predicted": [
+    "deliveryLeadTime"
+   ],
+   "gold": [
+    "deliveryLeadTime"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "deliveryLeadTime",
+   "confidence": 0.85,
+   "reason": "Lead time in days"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "COND",
+   "predicted": [
+    "itemCondition"
+   ],
+   "gold": [
+    "itemCondition"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "itemCondition",
+   "confidence": 0.9,
+   "reason": "Item condition"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "SUITABLE FOR",
+   "predicted": [
+    "compatible-bike-type"
+   ],
+   "gold": [
+    "compatible-bike-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "compatible-bike-type",
+   "confidence": 0.8,
+   "reason": "Bike types"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "TOOTH COUNT",
+   "predicted": [
+    "size"
+   ],
+   "gold": [
+    "size"
+   ],
+   "alternatives": [
+    []
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "chainring_teeth",
+   "confidence": 0.4,
+   "reason": "Chainring tooth count as size"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "DRIVETRAIN",
+   "predicted": [
+    "drivetrain-speed-compatibility"
+   ],
+   "gold": [
+    "drivetrain-speed-compatibility"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "drivetrain-speed-compatibility",
+   "confidence": 0.75,
+   "reason": "Chainring speed compatibility"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "SPD",
+   "predicted": [
+    "cassette-speed-compatibility"
+   ],
+   "gold": [
+    "cassette-speed-compatibility"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "cassette-speed-compatibility",
+   "confidence": 0.75,
+   "reason": "Cassette speeds"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "OVAL/ROUND",
+   "predicted": [
+    "chainring-shape"
+   ],
+   "gold": [
+    "chainring-shape"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "chainring-shape",
+   "confidence": 0.9,
+   "reason": "Chainring shape"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "JOINER",
+   "predicted": [
+    "chain-connection-type"
+   ],
+   "gold": [
+    "chain-connection-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "chain-connection-type",
+   "confidence": 0.9,
+   "reason": "Chain closure method"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "PKG WIDTH (MM)",
+   "predicted": [
+    "width"
+   ],
+   "gold": [
+    "width"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "unit_in_name"
+   ],
+   "concept": "width",
+   "confidence": 0.8,
+   "reason": "Width"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "L MM",
+   "predicted": [
+    "depth"
+   ],
+   "gold": [
+    "depth"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "jargon"
+   ],
+   "concept": "depth",
+   "confidence": 0.8,
+   "reason": "Length maps to depth"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "H MM",
+   "predicted": [
+    "height"
+   ],
+   "gold": [
+    "height"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "unit_in_name"
+   ],
+   "concept": "height",
+   "confidence": 0.85,
+   "reason": "Height"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "WEIGHT KG",
+   "predicted": [
+    "weight"
+   ],
+   "gold": [
+    "weight"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "unit_in_name",
+    "inconsistent_values"
+   ],
+   "concept": "weight",
+   "confidence": 0.9,
+   "reason": "Weight"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "PLATING",
+   "predicted": [
+    "chain-coating-finish"
+   ],
+   "gold": [
+    "chain-coating-finish"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "chain-coating-finish",
+   "confidence": 0.85,
+   "reason": "Chain coating"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "COL",
+   "predicted": [
+    "color"
+   ],
+   "gold": [
+    "color"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "color",
+   "confidence": 0.95,
+   "reason": "Colour"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "DESC LINE 1",
+   "predicted": [
+    "description"
+   ],
+   "gold": [
+    "description"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "desc_split",
+   "confidence": 0.9,
+   "reason": "Description part 1"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "DESC LINE 2",
+   "predicted": [
+    "description"
+   ],
+   "gold": [
+    "description"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "desc_split",
+   "confidence": 0.9,
+   "reason": "Description part 2"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "KEYWORDS",
+   "predicted": [
+    "keywords"
+   ],
+   "gold": [
+    "keywords"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "keywords",
+   "confidence": 0.95,
+   "reason": "Keywords"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "IMG 1",
+   "predicted": [
+    "image"
+   ],
+   "gold": [
+    "image"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "image",
+   "confidence": 0.95,
+   "reason": "Image URL"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "WEB LINK",
+   "predicted": [
+    "url"
+   ],
+   "gold": [
+    "url"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "url",
+   "confidence": 0.9,
+   "reason": "Product page URL"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "PACK QTY",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "no_target"
+   ],
+   "concept": "pack_qty",
+   "confidence": 0.75,
+   "reason": "Pack quantity internal"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "COMMODITY CODE",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "no_target"
+   ],
+   "concept": "hs_code",
+   "confidence": 0.85,
+   "reason": "Customs code"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "BUYER",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "no_target"
+   ],
+   "concept": "buyer",
+   "confidence": 0.95,
+   "reason": "Internal buyer"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "SUPP CODE",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "supplier_id",
+   "confidence": 0.9,
+   "reason": "Supplier code internal"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "BIN LOC",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "bin",
+   "confidence": 0.95,
+   "reason": "Bin location"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "PROMO FLAG",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "no_target"
+   ],
+   "concept": "promo",
+   "confidence": 0.85,
+   "reason": "Internal flag"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "INT. NOTES",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "notes",
+   "confidence": 0.95,
+   "reason": "Internal notes"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "EOL",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [
+    [
+     "availability"
+    ]
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "jargon",
+    "no_target"
+   ],
+   "concept": "discontinued",
+   "confidence": 0.8,
+   "reason": "Internal lifecycle flag"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "CTN QTY",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "carton_qty",
+   "confidence": 0.9,
+   "reason": "Carton quantity"
+  },
+  {
+   "feed": "s02-brennick",
+   "column": "VAT CODE",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "vat",
+   "confidence": 0.9,
+   "reason": "Tax rate"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "cat_no",
+   "predicted": [
+    "sku"
+   ],
+   "gold": [
+    "sku"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "jargon"
+   ],
+   "concept": "sku",
+   "confidence": 0.95,
+   "reason": "Supplier's own product code"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "mfr_part_no",
+   "predicted": [
+    "mpn"
+   ],
+   "gold": [
+    "mpn"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "mpn",
+   "confidence": 0.95,
+   "reason": "Manufacturer part number"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "series",
+   "predicted": [
+    "model"
+   ],
+   "gold": [
+    "model"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "model",
+   "confidence": 0.8,
+   "reason": "Product model/series name"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "category",
+   "predicted": [
+    "category"
+   ],
+   "gold": [
+    "category"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "category",
+   "confidence": 0.9,
+   "reason": "Category hierarchy"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "barcode",
+   "predicted": [
+    "gtin"
+   ],
+   "gold": [
+    "gtin"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "gtin",
+   "confidence": 0.95,
+   "reason": "EAN-13 barcode"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "make",
+   "predicted": [
+    "brand"
+   ],
+   "gold": [
+    "brand"
+   ],
+   "alternatives": [
+    [
+     "manufacturer"
+    ]
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "brand",
+   "confidence": 0.8,
+   "reason": "Brand name"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "ccy",
+   "predicted": [
+    "priceCurrency"
+   ],
+   "gold": [
+    "priceCurrency"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "jargon"
+   ],
+   "concept": "priceCurrency",
+   "confidence": 0.95,
+   "reason": "Currency code"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "item_name",
+   "predicted": [
+    "name"
+   ],
+   "gold": [
+    "name"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "name",
+   "confidence": 0.95,
+   "reason": "Product title"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "moq",
+   "predicted": [
+    "eligibleQuantity"
+   ],
+   "gold": [
+    "eligibleQuantity"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "eligibleQuantity",
+   "confidence": 0.7,
+   "reason": "Minimum order quantity"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "gp_pct",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "no_target"
+   ],
+   "concept": "margin",
+   "confidence": 0.9,
+   "reason": "Margin is internal"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "despatch_days",
+   "predicted": [
+    "deliveryLeadTime"
+   ],
+   "gold": [
+    "deliveryLeadTime"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "deliveryLeadTime",
+   "confidence": 0.85,
+   "reason": "Days to despatch"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "condition",
+   "predicted": [
+    "itemCondition"
+   ],
+   "gold": [
+    "itemCondition"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "itemCondition",
+   "confidence": 0.95,
+   "reason": "Item condition"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "retail_price",
+   "predicted": [
+    "price"
+   ],
+   "gold": [
+    "price"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "price",
+   "confidence": 0.9,
+   "reason": "Consumer retail price"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "physical_stock",
+   "predicted": [],
+   "gold": [
+    "inventoryLevel"
+   ],
+   "alternatives": [],
+   "correct": false,
+   "partial": false,
+   "mess": [
+    "near_duplicate"
+   ],
+   "concept": "stock_pair",
+   "confidence": 0.6,
+   "reason": "Physical stock includes allocated; free stock used instead"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "free_stock",
+   "predicted": [
+    "inventoryLevel"
+   ],
+   "gold": [
+    "inventoryLevel"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "near_duplicate"
+   ],
+   "concept": "stock_pair",
+   "confidence": 0.7,
+   "reason": "Available stock quantity"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "bike_type",
+   "predicted": [
+    "compatible-bike-type"
+   ],
+   "gold": [
+    "compatible-bike-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "compatible-bike-type",
+   "confidence": 0.9,
+   "reason": "Bike type the product fits"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "avail",
+   "predicted": [
+    "availability"
+   ],
+   "gold": [
+    "availability"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "availability",
+   "confidence": 0.95,
+   "reason": "Stock status"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "wall",
+   "predicted": [
+    "tube-weight-category"
+   ],
+   "gold": [
+    "tube-weight-category"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "tube-weight-category",
+   "confidence": 0.8,
+   "reason": "Tube weight class Light/Std/UL/HD"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "valve_mm",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "no_target"
+   ],
+   "concept": "valve_len",
+   "confidence": 0.7,
+   "reason": "Valve length has no target"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "profile",
+   "predicted": [
+    "tread-pattern-type"
+   ],
+   "gold": [
+    "tread-pattern-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "tread-pattern-type",
+   "confidence": 0.9,
+   "reason": "Tread pattern"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "origin",
+   "predicted": [
+    "countryOfOrigin"
+   ],
+   "gold": [
+    "countryOfOrigin"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "inconsistent_values"
+   ],
+   "concept": "countryOfOrigin",
+   "confidence": 0.95,
+   "reason": "Country of origin"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "valve",
+   "predicted": [
+    "valve-type"
+   ],
+   "gold": [
+    "valve-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon",
+    "inconsistent_values"
+   ],
+   "concept": "valve-type",
+   "confidence": 0.9,
+   "reason": "Valve type codes"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "casing",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "tpi",
+   "confidence": 0.7,
+   "reason": "Casing TPI has no target"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "puncture_protection",
+   "predicted": [
+    "puncture-protection-technology"
+   ],
+   "gold": [
+    "puncture-protection-technology"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "puncture-protection-technology",
+   "confidence": 0.9,
+   "reason": "Puncture protection layer"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "spec",
+   "predicted": [
+    "size"
+   ],
+   "gold": [
+    "size"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon",
+    "inconsistent_values"
+   ],
+   "concept": "size",
+   "confidence": 0.85,
+   "reason": "Tyre/tube size"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "e_bike_ready",
+   "predicted": [
+    "e-bike-certification-class"
+   ],
+   "gold": [
+    "e-bike-speed-rating"
+   ],
+   "alternatives": [
+    [
+     "e-bike-certification-class"
+    ]
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "e-bike-speed-rating",
+   "confidence": 0.5,
+   "reason": "E-25/E-50 e-bike rating; two similar targets"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "box_size_lxwxh",
+   "predicted": [
+    "depth",
+    "height",
+    "width"
+   ],
+   "gold": [
+    "depth",
+    "height",
+    "width"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "merged",
+    "jargon"
+   ],
+   "concept": "dims",
+   "confidence": 0.55,
+   "reason": "LxWxH dimensions"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "folding_wire",
+   "predicted": [
+    "tire-bead-type"
+   ],
+   "gold": [
+    "tire-bead-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "tire-bead-type",
+   "confidence": 0.9,
+   "reason": "Folding or wire bead"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "max_psi",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "unit_in_name",
+    "no_target"
+   ],
+   "concept": "max_psi",
+   "confidence": 0.75,
+   "reason": "Max pressure has no target"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "col",
+   "predicted": [
+    "color"
+   ],
+   "gold": [
+    "color"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "color",
+   "confidence": 0.9,
+   "reason": "Colour code"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "nett_wt_g",
+   "predicted": [
+    "weight"
+   ],
+   "gold": [
+    "weight"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "near_duplicate"
+   ],
+   "concept": "weight_pair",
+   "confidence": 0.85,
+   "reason": "Net product weight"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "gross_wt_g",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [
+    [
+     "weight"
+    ]
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "no_target",
+    "near_duplicate"
+   ],
+   "concept": "weight_pair",
+   "confidence": 0.7,
+   "reason": "Packaged weight; net used for weight"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "marketing_copy",
+   "predicted": [
+    "description"
+   ],
+   "gold": [
+    "description"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "description",
+   "confidence": 0.95,
+   "reason": "Product description"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "img1",
+   "predicted": [
+    "image"
+   ],
+   "gold": [
+    "image"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "images",
+   "confidence": 0.95,
+   "reason": "Image URL"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "img2",
+   "predicted": [
+    "image"
+   ],
+   "gold": [
+    "image"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "images",
+   "confidence": 0.9,
+   "reason": "Image URL"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "img3",
+   "predicted": [
+    "image"
+   ],
+   "gold": [
+    "image"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "images",
+   "confidence": 0.9,
+   "reason": "Image URL"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "search_terms",
+   "predicted": [
+    "keywords"
+   ],
+   "gold": [
+    "keywords"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "keywords",
+   "confidence": 0.9,
+   "reason": "Comma-separated keywords"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "web_link",
+   "predicted": [
+    "url"
+   ],
+   "gold": [
+    "url"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "url",
+   "confidence": 0.95,
+   "reason": "Product page URL"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "eol",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [
+    [
+     "availability"
+    ]
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "jargon",
+    "no_target"
+   ],
+   "concept": "discontinued",
+   "confidence": 0.8,
+   "reason": "End-of-life flag internal"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "ctn_qty",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "carton_qty",
+   "confidence": 0.9,
+   "reason": "Carton quantity internal"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "notes",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "no_target"
+   ],
+   "concept": "notes",
+   "confidence": 0.95,
+   "reason": "Buyer notes"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "upd_date",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "updated",
+   "confidence": 0.95,
+   "reason": "Update date"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "on_offer",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "promo",
+   "confidence": 0.8,
+   "reason": "Promo flag has no target"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "vendor_no",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "supplier_id",
+   "confidence": 0.9,
+   "reason": "Internal vendor code"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "internal_bin_loc",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "bin",
+   "confidence": 0.95,
+   "reason": "Bin location"
+  },
+  {
+   "feed": "s03-coldharbour",
+   "column": "hs_code",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "hs_code",
+   "confidence": 0.9,
+   "reason": "Customs tariff code"
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Mfr",
+   "predicted": [
+    "brand"
+   ],
+   "gold": [
+    "brand"
+   ],
+   "alternatives": [
+    [
+     "manufacturer"
+    ]
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "brand",
+   "confidence": 0.8,
+   "reason": "Brand name; a separate Manufactured By column covers the manufacturer."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Model",
+   "predicted": [
+    "model"
+   ],
+   "gold": [
+    "model"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "model",
+   "confidence": 0.95,
+   "reason": "Model name."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "EAN13",
+   "predicted": [
+    "gtin"
+   ],
+   "gold": [
+    "gtin"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "gtin",
+   "confidence": 0.97,
+   "reason": "EAN-13 barcode is a GTIN."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Mfr Part #",
+   "predicted": [
+    "mpn"
+   ],
+   "gold": [
+    "mpn"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "mpn",
+   "confidence": 0.95,
+   "reason": "Manufacturer part number."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Manufactured By",
+   "predicted": [
+    "manufacturer"
+   ],
+   "gold": [
+    "manufacturer"
+   ],
+   "alternatives": [
+    [
+     "brand"
+    ]
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "manufacturer",
+   "confidence": 0.85,
+   "reason": "Actual maker, which sometimes differs from the brand."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Product Code",
+   "predicted": [
+    "sku"
+   ],
+   "gold": [
+    "sku"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "sku",
+   "confidence": 0.93,
+   "reason": "Supplier's own product code."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Short Desc",
+   "predicted": [
+    "name"
+   ],
+   "gold": [
+    "name"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "jargon"
+   ],
+   "concept": "name",
+   "confidence": 0.88,
+   "reason": "Short product title."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Product Group",
+   "predicted": [
+    "category"
+   ],
+   "gold": [
+    "category"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "category",
+   "confidence": 0.92,
+   "reason": "Product category."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Margin %",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "unit_in_name",
+    "no_target"
+   ],
+   "concept": "margin",
+   "confidence": 0.95,
+   "reason": "Internal margin."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Retail Price",
+   "predicted": [
+    "price"
+   ],
+   "gold": [
+    "price"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "price",
+   "confidence": 0.88,
+   "reason": "Consumer retail price."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Despatch Days",
+   "predicted": [
+    "deliveryLeadTime"
+   ],
+   "gold": [
+    "deliveryLeadTime"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "deliveryLeadTime",
+   "confidence": 0.88,
+   "reason": "Days until dispatch."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Cond",
+   "predicted": [
+    "itemCondition"
+   ],
+   "gold": [
+    "itemCondition"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "itemCondition",
+   "confidence": 0.95,
+   "reason": "Item condition."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "CCY",
+   "predicted": [
+    "priceCurrency"
+   ],
+   "gold": [
+    "priceCurrency"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "jargon"
+   ],
+   "concept": "priceCurrency",
+   "confidence": 0.93,
+   "reason": "Currency code."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Cost ex VAT",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "trade",
+   "confidence": 0.95,
+   "reason": "Trade cost price."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Min Qty",
+   "predicted": [
+    "eligibleQuantity"
+   ],
+   "gold": [
+    "eligibleQuantity"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "eligibleQuantity",
+   "confidence": 0.75,
+   "reason": "Minimum order quantity."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Stock Qty",
+   "predicted": [],
+   "gold": [
+    "inventoryLevel"
+   ],
+   "alternatives": [],
+   "correct": false,
+   "partial": false,
+   "mess": [
+    "near_duplicate"
+   ],
+   "concept": "stock_pair",
+   "confidence": 0.55,
+   "reason": "Gross stock; available quantity is used for inventory instead."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Avail Qty",
+   "predicted": [
+    "inventoryLevel"
+   ],
+   "gold": [
+    "inventoryLevel"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "near_duplicate"
+   ],
+   "concept": "stock_pair",
+   "confidence": 0.65,
+   "reason": "Sellable stock quantity."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Cut-Out",
+   "predicted": [
+    "saddle-design"
+   ],
+   "gold": [
+    "saddle-design"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "saddle-design",
+   "confidence": 0.88,
+   "reason": "Saddle relief design."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Fit",
+   "predicted": [
+    "target-gender"
+   ],
+   "gold": [
+    "target-gender"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "target-gender",
+   "confidence": 0.92,
+   "reason": "Gender values."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "In Stock?",
+   "predicted": [
+    "availability"
+   ],
+   "gold": [
+    "availability"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "availability",
+   "confidence": 0.92,
+   "reason": "Availability status."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Cleat System",
+   "predicted": [
+    "compatible-cleat-system"
+   ],
+   "gold": [
+    "compatible-cleat-system"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "compatible-cleat-system",
+   "confidence": 0.93,
+   "reason": "Cleat compatibility."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Origin",
+   "predicted": [
+    "countryOfOrigin"
+   ],
+   "gold": [
+    "countryOfOrigin"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "countryOfOrigin",
+   "confidence": 0.93,
+   "reason": "Country of origin."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Pedal Style",
+   "predicted": [
+    "bicycle-pedal-type"
+   ],
+   "gold": [
+    "bicycle-pedal-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon",
+    "inconsistent_values"
+   ],
+   "concept": "bicycle-pedal-type",
+   "confidence": 0.93,
+   "reason": "Pedal type."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Size/Colour",
+   "predicted": [
+    "color",
+    "size"
+   ],
+   "gold": [
+    "color",
+    "size"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "merged"
+   ],
+   "concept": "size_colour",
+   "confidence": 0.8,
+   "reason": "Holds both size and colour."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Suitable For",
+   "predicted": [
+    "compatible-bike-type"
+   ],
+   "gold": [
+    "compatible-bike-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "compatible-bike-type",
+   "confidence": 0.9,
+   "reason": "Bike types."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Rail Material",
+   "predicted": [
+    "saddle-rail-material"
+   ],
+   "gold": [
+    "saddle-rail-material"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "saddle-rail-material",
+   "confidence": 0.95,
+   "reason": "Saddle rail material."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Discipline",
+   "predicted": [
+    "cycling-style"
+   ],
+   "gold": [
+    "cycling-style"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "cycling-style",
+   "confidence": 0.9,
+   "reason": "Riding style."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Mounting Type",
+   "predicted": [
+    "saddle-mounting-type"
+   ],
+   "gold": [
+    "saddle-mounting-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "saddle-mounting-type",
+   "confidence": 0.9,
+   "reason": "Saddle mount type."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Cover",
+   "predicted": [
+    "saddle-material"
+   ],
+   "gold": [
+    "saddle-material"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "saddle-material",
+   "confidence": 0.75,
+   "reason": "Saddle cover material."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Axle Material",
+   "predicted": [
+    "pedal-spindle-material"
+   ],
+   "gold": [
+    "pedal-spindle-material"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "pedal-spindle-material",
+   "confidence": 0.9,
+   "reason": "Pedal axle material."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Seat Width",
+   "predicted": [
+    "width"
+   ],
+   "gold": [
+    "width"
+   ],
+   "alternatives": [
+    [
+     "size"
+    ]
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "saddle_width",
+   "confidence": 0.7,
+   "reason": "Saddle width in mm."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Wt (g)",
+   "predicted": [
+    "weight"
+   ],
+   "gold": [
+    "weight"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "unit_in_name"
+   ],
+   "concept": "weight",
+   "confidence": 0.93,
+   "reason": "Weight in grams."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Spindle Thread",
+   "predicted": [
+    "pedal-spindle-thread-size"
+   ],
+   "gold": [
+    "pedal-spindle-thread-size"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "pedal-spindle-thread-size",
+   "confidence": 0.95,
+   "reason": "Spindle thread size."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Padding Material",
+   "predicted": [
+    "saddle-padding-material"
+   ],
+   "gold": [
+    "saddle-padding-material"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "saddle-padding-material",
+   "confidence": 0.93,
+   "reason": "Saddle padding."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Mat'l",
+   "predicted": [
+    "material"
+   ],
+   "gold": [
+    "material"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "inconsistent_values"
+   ],
+   "concept": "material",
+   "confidence": 0.85,
+   "reason": "Primary material."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Box Size LxWxH",
+   "predicted": [
+    "depth",
+    "height",
+    "width"
+   ],
+   "gold": [
+    "depth",
+    "height",
+    "width"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "merged",
+    "jargon"
+   ],
+   "concept": "dims",
+   "confidence": 0.6,
+   "reason": "LxWxH dimensions of the box."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Desc Line 1",
+   "predicted": [
+    "description"
+   ],
+   "gold": [
+    "description"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "desc_split",
+   "confidence": 0.88,
+   "reason": "First description line."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Description 2",
+   "predicted": [
+    "description"
+   ],
+   "gold": [
+    "description"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "split"
+   ],
+   "concept": "desc_split",
+   "confidence": 0.85,
+   "reason": "Second description line."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Web Link",
+   "predicted": [
+    "url"
+   ],
+   "gold": [
+    "url"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "url",
+   "confidence": 0.93,
+   "reason": "Product URL."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Img1",
+   "predicted": [
+    "image"
+   ],
+   "gold": [
+    "image"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "images",
+   "confidence": 0.95,
+   "reason": "Image URL."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Img2",
+   "predicted": [
+    "image"
+   ],
+   "gold": [
+    "image"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "images",
+   "confidence": 0.95,
+   "reason": "Image URL."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Image 3",
+   "predicted": [
+    "image"
+   ],
+   "gold": [
+    "image"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "split"
+   ],
+   "concept": "images",
+   "confidence": 0.95,
+   "reason": "Image URL."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Search Terms",
+   "predicted": [
+    "keywords"
+   ],
+   "gold": [
+    "keywords"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "keywords",
+   "confidence": 0.93,
+   "reason": "Keywords."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Tariff Code",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "no_target"
+   ],
+   "concept": "hs_code",
+   "confidence": 0.9,
+   "reason": "Customs code; no target."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "VAT Rate",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "no_target"
+   ],
+   "concept": "vat",
+   "confidence": 0.95,
+   "reason": "Tax rate."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Buyer Ref",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "buyer",
+   "confidence": 0.95,
+   "reason": "Internal buyer reference."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Warehouse Location",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "no_target"
+   ],
+   "concept": "bin",
+   "confidence": 0.97,
+   "reason": "Bin location."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Pack Qty",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "no_target"
+   ],
+   "concept": "pack_qty",
+   "confidence": 0.8,
+   "reason": "Pack quantity."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "On Offer",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "promo",
+   "confidence": 0.85,
+   "reason": "Internal promo flag."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Vendor No",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "supplier_id",
+   "confidence": 0.93,
+   "reason": "Supplier ID."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Ctn Qty",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "carton_qty",
+   "confidence": 0.95,
+   "reason": "Carton quantity."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Upd Date",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "updated",
+   "confidence": 0.95,
+   "reason": "Update date."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "Notes",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "no_target"
+   ],
+   "concept": "notes",
+   "confidence": 0.95,
+   "reason": "Internal note."
+  },
+  {
+   "feed": "s04-dunmore",
+   "column": "EOL",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [
+    [
+     "availability"
+    ]
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "jargon",
+    "no_target"
+   ],
+   "concept": "discontinued",
+   "confidence": 0.85,
+   "reason": "Internal end-of-life flag."
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "manuf.",
+   "predicted": [
+    "manufacturer"
+   ],
+   "gold": [
+    "manufacturer"
+   ],
+   "alternatives": [
+    [
+     "brand"
+    ]
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "manufacturer",
+   "confidence": 0.85,
+   "reason": "Manufacturer company names"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "ean13",
+   "predicted": [
+    "gtin"
+   ],
+   "gold": [
+    "gtin"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "gtin",
+   "confidence": 0.95,
+   "reason": "EAN-13 barcode is a GTIN"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "product type",
+   "predicted": [
+    "category"
+   ],
+   "gold": [
+    "category"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "category",
+   "confidence": 0.9,
+   "reason": "Category hierarchy"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "cat no",
+   "predicted": [
+    "sku"
+   ],
+   "gold": [
+    "sku"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "jargon"
+   ],
+   "concept": "sku",
+   "confidence": 0.9,
+   "reason": "Supplier's own catalogue code"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "item name",
+   "predicted": [
+    "name"
+   ],
+   "gold": [
+    "name"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "name",
+   "confidence": 0.95,
+   "reason": "Product name"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "mpn",
+   "predicted": [
+    "mpn"
+   ],
+   "gold": [
+    "mpn"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "mpn",
+   "confidence": 0.95,
+   "reason": "Manufacturer part number"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "make & model",
+   "predicted": [
+    "brand",
+    "model"
+   ],
+   "gold": [
+    "brand",
+    "model"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "merged"
+   ],
+   "concept": "brand_model",
+   "confidence": 0.8,
+   "reason": "Combined brand / model"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "rrp inc vat",
+   "predicted": [
+    "price"
+   ],
+   "gold": [
+    "price"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "price",
+   "confidence": 0.9,
+   "reason": "Consumer price incl VAT"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "dealer net",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "trade",
+   "confidence": 0.9,
+   "reason": "Trade price"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "size/colour",
+   "predicted": [
+    "color",
+    "size"
+   ],
+   "gold": [
+    "color",
+    "size"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "merged"
+   ],
+   "concept": "size_colour",
+   "confidence": 0.8,
+   "reason": "Combined size and colour"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "min qty",
+   "predicted": [
+    "eligibleQuantity"
+   ],
+   "gold": [
+    "eligibleQuantity"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "eligibleQuantity",
+   "confidence": 0.7,
+   "reason": "Minimum order quantity"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "avail",
+   "predicted": [
+    "availability"
+   ],
+   "gold": [
+    "availability"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "availability",
+   "confidence": 0.9,
+   "reason": "Stock status"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "stock qty",
+   "predicted": [],
+   "gold": [
+    "inventoryLevel"
+   ],
+   "alternatives": [],
+   "correct": false,
+   "partial": false,
+   "mess": [
+    "near_duplicate"
+   ],
+   "concept": "stock_pair",
+   "confidence": 0.5,
+   "reason": "Gross stock; available qty used for inventory"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "avail qty",
+   "predicted": [
+    "inventoryLevel"
+   ],
+   "gold": [
+    "inventoryLevel"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "near_duplicate"
+   ],
+   "concept": "stock_pair",
+   "confidence": 0.6,
+   "reason": "Available inventory quantity"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "ccy",
+   "predicted": [
+    "priceCurrency"
+   ],
+   "gold": [
+    "priceCurrency"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "jargon"
+   ],
+   "concept": "priceCurrency",
+   "confidence": 0.9,
+   "reason": "Currency code"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "lead time (days)",
+   "predicted": [
+    "deliveryLeadTime"
+   ],
+   "gold": [
+    "deliveryLeadTime"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "unit_in_name"
+   ],
+   "concept": "deliveryLeadTime",
+   "confidence": 0.85,
+   "reason": "Lead time"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "joiner",
+   "predicted": [
+    "chain-connection-type"
+   ],
+   "gold": [
+    "chain-connection-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "chain-connection-type",
+   "confidence": 0.85,
+   "reason": "Chain joining method"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "margin %",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "unit_in_name",
+    "no_target"
+   ],
+   "concept": "margin",
+   "confidence": 0.95,
+   "reason": "Internal margin"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "cogs",
+   "predicted": [],
+   "gold": [
+    "size"
+   ],
+   "alternatives": [
+    []
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "cassette_range",
+   "confidence": 0.5,
+   "reason": "Cassette cog range; no dedicated target, size covered elsewhere"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "etrto",
+   "predicted": [],
+   "gold": [
+    "size"
+   ],
+   "alternatives": [],
+   "correct": false,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "tyre_size",
+   "confidence": 0.5,
+   "reason": "Tyre size duplicated in size/colour"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "gears",
+   "predicted": [
+    "cassette-speed-compatibility"
+   ],
+   "gold": [
+    "cassette-speed-compatibility"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "cassette-speed-compatibility",
+   "confidence": 0.6,
+   "reason": "Speed count for cassettes/chains"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "coo",
+   "predicted": [
+    "countryOfOrigin"
+   ],
+   "gold": [
+    "countryOfOrigin"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "countryOfOrigin",
+   "confidence": 0.9,
+   "reason": "Country code"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "construction",
+   "predicted": [
+    "rotor-construction-type"
+   ],
+   "gold": [
+    "rotor-construction-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "rotor-construction-type",
+   "confidence": 0.8,
+   "reason": "Rotor piece construction"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "condition",
+   "predicted": [
+    "itemCondition"
+   ],
+   "gold": [
+    "itemCondition"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "itemCondition",
+   "confidence": 0.9,
+   "reason": "Item condition"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "pad cmpd",
+   "predicted": [
+    "brake-pad-compound"
+   ],
+   "gold": [
+    "brake-pad-compound"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "inconsistent_values"
+   ],
+   "concept": "brake-pad-compound",
+   "confidence": 0.9,
+   "reason": "Pad compound"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "lnks",
+   "predicted": [],
+   "gold": [
+    "size"
+   ],
+   "alternatives": [
+    []
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "chain_links",
+   "confidence": 0.6,
+   "reason": "Chain link count; no target"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "max pressure (psi)",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "unit_in_name",
+    "no_target"
+   ],
+   "concept": "max_psi",
+   "confidence": 0.75,
+   "reason": "No pressure target"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "application",
+   "predicted": [
+    "compatible-bike-type"
+   ],
+   "gold": [
+    "compatible-bike-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "compatible-bike-type",
+   "confidence": 0.7,
+   "reason": "Bike type the part suits"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "weight (g)",
+   "predicted": [
+    "weight"
+   ],
+   "gold": [
+    "weight"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "unit_in_name"
+   ],
+   "concept": "weight",
+   "confidence": 0.9,
+   "reason": "Weight in grams"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "plating",
+   "predicted": [
+    "chain-coating-finish"
+   ],
+   "gold": [
+    "chain-coating-finish"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon",
+    "inconsistent_values"
+   ],
+   "concept": "chain-coating-finish",
+   "confidence": 0.85,
+   "reason": "Chain finish"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "backplate",
+   "predicted": [
+    "brake-pad-backing-plate-material"
+   ],
+   "gold": [
+    "brake-pad-backing-plate-material"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "brake-pad-backing-plate-material",
+   "confidence": 0.85,
+   "reason": "Backing plate material"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "ece-r75",
+   "predicted": [
+    "e-bike-speed-rating"
+   ],
+   "gold": [
+    "e-bike-speed-rating"
+   ],
+   "alternatives": [
+    [
+     "e-bike-certification-class"
+    ]
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "e-bike-speed-rating",
+   "confidence": 0.5,
+   "reason": "E-bike tyre speed rating"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "breaker",
+   "predicted": [
+    "puncture-protection-technology"
+   ],
+   "gold": [
+    "puncture-protection-technology"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "puncture-protection-technology",
+   "confidence": 0.75,
+   "reason": "Puncture breaker layer"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "discipline",
+   "predicted": [
+    "cycling-style"
+   ],
+   "gold": [
+    "cycling-style"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon",
+    "inconsistent_values"
+   ],
+   "concept": "cycling-style",
+   "confidence": 0.8,
+   "reason": "Riding style"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "compatible pads",
+   "predicted": [
+    "compatible-brake-pad"
+   ],
+   "gold": [
+    "compatible-brake-pad"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "compatible-brake-pad",
+   "confidence": 0.9,
+   "reason": "Rotor-approved pads"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "profile",
+   "predicted": [
+    "tread-pattern-type"
+   ],
+   "gold": [
+    "tread-pattern-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "tread-pattern-type",
+   "confidence": 0.85,
+   "reason": "Tread type"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "rotor dia (mm)",
+   "predicted": [],
+   "gold": [
+    "size"
+   ],
+   "alternatives": [],
+   "correct": false,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "unit_in_name"
+   ],
+   "concept": "rotor_diameter",
+   "confidence": 0.5,
+   "reason": "Rotor size duplicated in size/colour"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "pkg height (mm)",
+   "predicted": [
+    "height"
+   ],
+   "gold": [
+    "height"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "unit_in_name"
+   ],
+   "concept": "height",
+   "confidence": 0.55,
+   "reason": "Height dimension"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "output (lm)",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "no_target"
+   ],
+   "concept": "lumens",
+   "confidence": 0.8,
+   "reason": "No light output target"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "cell type",
+   "predicted": [
+    "battery-size"
+   ],
+   "gold": [
+    "battery-size"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "battery-size",
+   "confidence": 0.8,
+   "reason": "Battery size e.g. AAA"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "w mm",
+   "predicted": [
+    "width"
+   ],
+   "gold": [
+    "width"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "unit_in_name"
+   ],
+   "concept": "width",
+   "confidence": 0.85,
+   "reason": "Width"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "burn time",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "runtime",
+   "confidence": 0.8,
+   "reason": "No burn time target"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "battery type",
+   "predicted": [
+    "battery-type"
+   ],
+   "gold": [
+    "battery-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "battery-type",
+   "confidence": 0.85,
+   "reason": "Battery type"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "mount",
+   "predicted": [
+    "rotor-mounting-interface"
+   ],
+   "gold": [
+    "rotor-mounting-interface"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "rotor-mounting-interface",
+   "confidence": 0.85,
+   "reason": "Centre lock / 6 bolt"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "bead type",
+   "predicted": [
+    "tire-bead-type"
+   ],
+   "gold": [
+    "tire-bead-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "tire-bead-type",
+   "confidence": 0.9,
+   "reason": "Folding/wire bead"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "brk type",
+   "predicted": [
+    "bicycle-brake-type"
+   ],
+   "gold": [
+    "bicycle-brake-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "bicycle-brake-type",
+   "confidence": 0.85,
+   "reason": "Brake system type"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "casing",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "tpi",
+   "confidence": 0.6,
+   "reason": "TPI casing count; no target"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "l mm",
+   "predicted": [
+    "depth"
+   ],
+   "gold": [
+    "depth"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "jargon"
+   ],
+   "concept": "depth",
+   "confidence": 0.85,
+   "reason": "Length maps to depth"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "desc line 1",
+   "predicted": [
+    "description"
+   ],
+   "gold": [
+    "description"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "desc_split",
+   "confidence": 0.9,
+   "reason": "Description part 1"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "desc line 2",
+   "predicted": [
+    "description"
+   ],
+   "gold": [
+    "description"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "desc_split",
+   "confidence": 0.9,
+   "reason": "Description part 2"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "web link",
+   "predicted": [
+    "url"
+   ],
+   "gold": [
+    "url"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "url",
+   "confidence": 0.9,
+   "reason": "Product URL"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "keywords",
+   "predicted": [
+    "keywords"
+   ],
+   "gold": [
+    "keywords"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "keywords",
+   "confidence": 0.95,
+   "reason": "Keywords"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "img 1",
+   "predicted": [
+    "image"
+   ],
+   "gold": [
+    "image"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "image",
+   "confidence": 0.95,
+   "reason": "Image URL"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "internal bin loc",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "bin",
+   "confidence": 0.95,
+   "reason": "Internal"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "int. notes",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "notes",
+   "confidence": 0.95,
+   "reason": "Internal"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "supp code",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "supplier_id",
+   "confidence": 0.9,
+   "reason": "Supplier code"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "ctn qty",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "carton_qty",
+   "confidence": 0.9,
+   "reason": "Carton quantity"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "buyer ref",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "buyer",
+   "confidence": 0.95,
+   "reason": "Internal"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "discontinued",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [
+    [
+     "availability"
+    ]
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "no_target"
+   ],
+   "concept": "discontinued",
+   "confidence": 0.7,
+   "reason": "Internal flag"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "last updated",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "no_target"
+   ],
+   "concept": "updated",
+   "confidence": 0.95,
+   "reason": "Update date"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "on offer",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "promo",
+   "confidence": 0.8,
+   "reason": "Internal flag"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "vat rate",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "no_target"
+   ],
+   "concept": "vat",
+   "confidence": 0.95,
+   "reason": "Tax rate"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "commodity code",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "no_target"
+   ],
+   "concept": "hs_code",
+   "confidence": 0.85,
+   "reason": "Customs code"
+  },
+  {
+   "feed": "s05-elsworth",
+   "column": "units per pack",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "no_target"
+   ],
+   "concept": "pack_qty",
+   "confidence": 0.75,
+   "reason": "Pack quantity"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Cat No",
+   "predicted": [
+    "sku"
+   ],
+   "gold": [
+    "sku"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "jargon"
+   ],
+   "concept": "sku",
+   "confidence": 0.93,
+   "reason": "Supplier's own product code"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Dept > Category",
+   "predicted": [
+    "category"
+   ],
+   "gold": [
+    "category"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "category",
+   "confidence": 0.95,
+   "reason": "Category hierarchy"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Manufactured By",
+   "predicted": [
+    "manufacturer"
+   ],
+   "gold": [
+    "manufacturer"
+   ],
+   "alternatives": [
+    [
+     "brand"
+    ]
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "manufacturer",
+   "confidence": 0.9,
+   "reason": "Manufacturer name"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Product Name",
+   "predicted": [
+    "name"
+   ],
+   "gold": [
+    "name"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "name",
+   "confidence": 0.97,
+   "reason": "Product title"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Brand / Model",
+   "predicted": [
+    "brand",
+    "model"
+   ],
+   "gold": [
+    "brand",
+    "model"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "merged"
+   ],
+   "concept": "brand_model",
+   "confidence": 0.88,
+   "reason": "Combined brand and model"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Barcode",
+   "predicted": [
+    "gtin"
+   ],
+   "gold": [
+    "gtin"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "gtin",
+   "confidence": 0.93,
+   "reason": "13-digit barcode is a GTIN"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Cost ex VAT",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon",
+    "no_target",
+    "inconsistent_values"
+   ],
+   "concept": "trade",
+   "confidence": 0.93,
+   "reason": "Cost price is internal"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "QOH",
+   "predicted": [
+    "inventoryLevel"
+   ],
+   "gold": [
+    "inventoryLevel"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "jargon"
+   ],
+   "concept": "inventoryLevel",
+   "confidence": 0.92,
+   "reason": "Quantity on hand"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "GP%",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "no_target"
+   ],
+   "concept": "margin",
+   "confidence": 0.95,
+   "reason": "Margin is internal"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Curr",
+   "predicted": [
+    "priceCurrency"
+   ],
+   "gold": [
+    "priceCurrency"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "priceCurrency",
+   "confidence": 0.92,
+   "reason": "Currency code"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "COO",
+   "predicted": [
+    "countryOfOrigin"
+   ],
+   "gold": [
+    "countryOfOrigin"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "countryOfOrigin",
+   "confidence": 0.95,
+   "reason": "Country of origin"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "SRP",
+   "predicted": [
+    "price"
+   ],
+   "gold": [
+    "price"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "price",
+   "confidence": 0.9,
+   "reason": "Consumer retail price"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Vlv",
+   "predicted": [
+    "valve-type"
+   ],
+   "gold": [
+    "valve-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "valve-type",
+   "confidence": 0.93,
+   "reason": "Valve type values"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Colourway",
+   "predicted": [
+    "color"
+   ],
+   "gold": [
+    "color"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "color",
+   "confidence": 0.93,
+   "reason": "Colour"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Condition",
+   "predicted": [
+    "itemCondition"
+   ],
+   "gold": [
+    "itemCondition"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "itemCondition",
+   "confidence": 0.93,
+   "reason": "Item condition"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "MOQ",
+   "predicted": [
+    "eligibleQuantity"
+   ],
+   "gold": [
+    "eligibleQuantity"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "eligibleQuantity",
+   "confidence": 0.65,
+   "reason": "Minimum order quantity"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Battery Type",
+   "predicted": [
+    "battery-type"
+   ],
+   "gold": [
+    "battery-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "battery-type",
+   "confidence": 0.9,
+   "reason": "Rechargeable/disposable"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Valve mm",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "no_target"
+   ],
+   "concept": "valve_len",
+   "confidence": 0.7,
+   "reason": "Valve length has no target"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Despatch Days",
+   "predicted": [
+    "deliveryLeadTime"
+   ],
+   "gold": [
+    "deliveryLeadTime"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "deliveryLeadTime",
+   "confidence": 0.85,
+   "reason": "Days to despatch"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Suitable For",
+   "predicted": [
+    "compatible-bike-type"
+   ],
+   "gold": [
+    "compatible-bike-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "inconsistent_values"
+   ],
+   "concept": "compatible-bike-type",
+   "confidence": 0.85,
+   "reason": "Bike types"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Tube Weight",
+   "predicted": [
+    "tube-weight-category"
+   ],
+   "gold": [
+    "tube-weight-category"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "tube-weight-category",
+   "confidence": 0.93,
+   "reason": "Tube weight category"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Friction Material",
+   "predicted": [
+    "brake-pad-compound"
+   ],
+   "gold": [
+    "brake-pad-compound"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "brake-pad-compound",
+   "confidence": 0.9,
+   "reason": "Pad compound"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Run Time (hrs)",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "no_target"
+   ],
+   "concept": "runtime",
+   "confidence": 0.8,
+   "reason": "No run-time target"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Backplate",
+   "predicted": [
+    "brake-pad-backing-plate-material"
+   ],
+   "gold": [
+    "brake-pad-backing-plate-material"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "brake-pad-backing-plate-material",
+   "confidence": 0.92,
+   "reason": "Backing plate material"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Brake Type",
+   "predicted": [
+    "bicycle-brake-type"
+   ],
+   "gold": [
+    "bicycle-brake-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "bicycle-brake-type",
+   "confidence": 0.9,
+   "reason": "Brake system type"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Nett Wt (g)",
+   "predicted": [
+    "weight"
+   ],
+   "gold": [
+    "weight"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "near_duplicate"
+   ],
+   "concept": "weight_pair",
+   "confidence": 0.9,
+   "reason": "Product net weight"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Gross Wt (g)",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [
+    [
+     "weight"
+    ]
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "no_target",
+    "near_duplicate"
+   ],
+   "concept": "weight_pair",
+   "confidence": 0.75,
+   "reason": "Packaged weight; net used for weight"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Batt.",
+   "predicted": [
+    "battery-size"
+   ],
+   "gold": [
+    "battery-size"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "battery-size",
+   "confidence": 0.88,
+   "reason": "AAA/AA sizes"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Dims LxWxH (mm)",
+   "predicted": [
+    "depth",
+    "height",
+    "width"
+   ],
+   "gold": [
+    "depth",
+    "height",
+    "width"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "merged"
+   ],
+   "concept": "dims",
+   "confidence": 0.9,
+   "reason": "LxWxH dimensions"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Marketing Copy",
+   "predicted": [
+    "description"
+   ],
+   "gold": [
+    "description"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "description",
+   "confidence": 0.95,
+   "reason": "Product description"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "URL",
+   "predicted": [
+    "url"
+   ],
+   "gold": [
+    "url"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "url",
+   "confidence": 0.95,
+   "reason": "Product URL"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Search Terms",
+   "predicted": [
+    "keywords"
+   ],
+   "gold": [
+    "keywords"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "keywords",
+   "confidence": 0.93,
+   "reason": "Comma-separated keywords"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Img1",
+   "predicted": [
+    "image"
+   ],
+   "gold": [
+    "image"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "images",
+   "confidence": 0.95,
+   "reason": "Image URL"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Img2",
+   "predicted": [
+    "image"
+   ],
+   "gold": [
+    "image"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "images",
+   "confidence": 0.93,
+   "reason": "Image URL"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Img3",
+   "predicted": [
+    "image"
+   ],
+   "gold": [
+    "image"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "images",
+   "confidence": 0.93,
+   "reason": "Image URL"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "VAT Rate",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "no_target"
+   ],
+   "concept": "vat",
+   "confidence": 0.95,
+   "reason": "Tax rate internal"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Buyer Ref",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "buyer",
+   "confidence": 0.95,
+   "reason": "Internal buyer initials"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Tariff Code",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "no_target"
+   ],
+   "concept": "hs_code",
+   "confidence": 0.9,
+   "reason": "Customs code, no target"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Supp Code",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "supplier_id",
+   "confidence": 0.85,
+   "reason": "Supplier account code"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Bin Loc",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "bin",
+   "confidence": 0.97,
+   "reason": "Warehouse location"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Units per Pack",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "no_target"
+   ],
+   "concept": "pack_qty",
+   "confidence": 0.8,
+   "reason": "Pack quantity internal"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "On Offer",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "promo",
+   "confidence": 0.8,
+   "reason": "Promo flag, no target"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Last Updated",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "no_target"
+   ],
+   "concept": "updated",
+   "confidence": 0.95,
+   "reason": "Update date"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "EOL",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [
+    [
+     "availability"
+    ]
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "jargon",
+    "no_target"
+   ],
+   "concept": "discontinued",
+   "confidence": 0.55,
+   "reason": "Internal end-of-life flag"
+  },
+  {
+   "feed": "s06-farrowlane",
+   "column": "Int. Notes",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "notes",
+   "confidence": 0.97,
+   "reason": "Internal notes"
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "BRAND / MODEL",
+   "predicted": [
+    "brand",
+    "model"
+   ],
+   "gold": [
+    "brand",
+    "model"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "merged"
+   ],
+   "concept": "brand_model",
+   "confidence": 0.85,
+   "reason": "Combined brand and model separated by slash."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "MANUFACTURER",
+   "predicted": [
+    "manufacturer"
+   ],
+   "gold": [
+    "manufacturer"
+   ],
+   "alternatives": [
+    [
+     "brand"
+    ]
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "manufacturer",
+   "confidence": 0.95,
+   "reason": "Manufacturer name."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "CAT",
+   "predicted": [
+    "category"
+   ],
+   "gold": [
+    "category"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "category",
+   "confidence": 0.95,
+   "reason": "Category hierarchy."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "CAT NO",
+   "predicted": [
+    "sku"
+   ],
+   "gold": [
+    "sku"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "jargon"
+   ],
+   "concept": "sku",
+   "confidence": 0.9,
+   "reason": "Supplier's own product code."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "BARCODE",
+   "predicted": [
+    "gtin"
+   ],
+   "gold": [
+    "gtin"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "gtin",
+   "confidence": 0.95,
+   "reason": "13-digit barcode."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "MANUF REF",
+   "predicted": [
+    "mpn"
+   ],
+   "gold": [
+    "mpn"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "jargon"
+   ],
+   "concept": "mpn",
+   "confidence": 0.92,
+   "reason": "Manufacturer part number."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "SHORT DESC",
+   "predicted": [
+    "name"
+   ],
+   "gold": [
+    "name"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "jargon"
+   ],
+   "concept": "name",
+   "confidence": 0.85,
+   "reason": "Short product title."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "COST EX VAT",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "trade",
+   "confidence": 0.95,
+   "reason": "Cost price, no target."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "CURR",
+   "predicted": [
+    "priceCurrency"
+   ],
+   "gold": [
+    "priceCurrency"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "priceCurrency",
+   "confidence": 0.9,
+   "reason": "Currency code."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "PHYSICAL STOCK",
+   "predicted": [],
+   "gold": [
+    "inventoryLevel"
+   ],
+   "alternatives": [],
+   "correct": false,
+   "partial": false,
+   "mess": [
+    "near_duplicate"
+   ],
+   "concept": "stock_pair",
+   "confidence": 0.6,
+   "reason": "Free stock is the better inventory level."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "FREE STOCK",
+   "predicted": [
+    "inventoryLevel"
+   ],
+   "gold": [
+    "inventoryLevel"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "near_duplicate"
+   ],
+   "concept": "stock_pair",
+   "confidence": 0.65,
+   "reason": "Available stock quantity."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "GP%",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "no_target"
+   ],
+   "concept": "margin",
+   "confidence": 0.95,
+   "reason": "Margin, internal."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "SRP",
+   "predicted": [
+    "price"
+   ],
+   "gold": [
+    "price"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "price",
+   "confidence": 0.9,
+   "reason": "Suggested retail price."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "IN STOCK?",
+   "predicted": [
+    "availability"
+   ],
+   "gold": [
+    "availability"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "availability",
+   "confidence": 0.92,
+   "reason": "Stock status."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "DESPATCH DAYS",
+   "predicted": [
+    "deliveryLeadTime"
+   ],
+   "gold": [
+    "deliveryLeadTime"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "deliveryLeadTime",
+   "confidence": 0.88,
+   "reason": "Days to despatch."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "COUNTRY OF ORIGIN",
+   "predicted": [
+    "countryOfOrigin"
+   ],
+   "gold": [
+    "countryOfOrigin"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "countryOfOrigin",
+   "confidence": 0.95,
+   "reason": "Country codes."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "CONDITION",
+   "predicted": [
+    "itemCondition"
+   ],
+   "gold": [
+    "itemCondition"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "itemCondition",
+   "confidence": 0.95,
+   "reason": "Item condition."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "CLEAT",
+   "predicted": [
+    "compatible-cleat-system"
+   ],
+   "gold": [
+    "compatible-cleat-system"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon",
+    "inconsistent_values"
+   ],
+   "concept": "compatible-cleat-system",
+   "confidence": 0.88,
+   "reason": "Cleat system."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "CUSHIONING",
+   "predicted": [
+    "saddle-padding-material"
+   ],
+   "gold": [
+    "saddle-padding-material"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "saddle-padding-material",
+   "confidence": 0.88,
+   "reason": "Saddle padding."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "THREAD",
+   "predicted": [
+    "pedal-spindle-thread-size"
+   ],
+   "gold": [
+    "pedal-spindle-thread-size"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "pedal-spindle-thread-size",
+   "confidence": 0.88,
+   "reason": "Pedal thread sizes."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "BRK TYPE",
+   "predicted": [
+    "bicycle-brake-type"
+   ],
+   "gold": [
+    "bicycle-brake-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "bicycle-brake-type",
+   "confidence": 0.88,
+   "reason": "Brake system type."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "CLAMP",
+   "predicted": [
+    "saddle-mounting-type"
+   ],
+   "gold": [
+    "saddle-mounting-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "saddle-mounting-type",
+   "confidence": 0.82,
+   "reason": "Saddle rail mounting."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "SIZING",
+   "predicted": [
+    "size"
+   ],
+   "gold": [
+    "size"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "size",
+   "confidence": 0.8,
+   "reason": "Tooth count / width size."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "MIN QTY",
+   "predicted": [
+    "eligibleQuantity"
+   ],
+   "gold": [
+    "eligibleQuantity"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "eligibleQuantity",
+   "confidence": 0.65,
+   "reason": "Minimum order quantity."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "HYDRAULIC/CABLE",
+   "predicted": [
+    "actuation-mechanism"
+   ],
+   "gold": [
+    "actuation-mechanism"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "actuation-mechanism",
+   "confidence": 0.88,
+   "reason": "Lever actuation."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "COVER",
+   "predicted": [
+    "saddle-material"
+   ],
+   "gold": [
+    "saddle-material"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "saddle-material",
+   "confidence": 0.82,
+   "reason": "Saddle cover material."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "BODY MATERIAL",
+   "predicted": [
+    "material"
+   ],
+   "gold": [
+    "material"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "material",
+   "confidence": 0.8,
+   "reason": "Primary material."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "COLOUR",
+   "predicted": [
+    "color"
+   ],
+   "gold": [
+    "color"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "color",
+   "confidence": 0.95,
+   "reason": "Colour."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "INTENDED USE",
+   "predicted": [
+    "cycling-style"
+   ],
+   "gold": [
+    "cycling-style"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "cycling-style",
+   "confidence": 0.75,
+   "reason": "Riding style."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "PULL TYPE",
+   "predicted": [
+    "brake-lever-pull-type"
+   ],
+   "gold": [
+    "brake-lever-pull-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "brake-lever-pull-type",
+   "confidence": 0.9,
+   "reason": "Lever pull type."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "RELIEF",
+   "predicted": [
+    "saddle-design"
+   ],
+   "gold": [
+    "saddle-design"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "saddle-design",
+   "confidence": 0.85,
+   "reason": "Saddle relief design."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "RING SHAPE",
+   "predicted": [
+    "chainring-shape"
+   ],
+   "gold": [
+    "chainring-shape"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "chainring-shape",
+   "confidence": 0.93,
+   "reason": "Chainring shape."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "RAILS",
+   "predicted": [
+    "saddle-rail-material"
+   ],
+   "gold": [
+    "saddle-rail-material"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "saddle-rail-material",
+   "confidence": 0.9,
+   "reason": "Rail material."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "FOR BAR",
+   "predicted": [
+    "intended-handlebar-style"
+   ],
+   "gold": [
+    "intended-handlebar-style"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "intended-handlebar-style",
+   "confidence": 0.88,
+   "reason": "Handlebar style."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "SPD COMPAT",
+   "predicted": [
+    "drivetrain-speed-compatibility"
+   ],
+   "gold": [
+    "drivetrain-speed-compatibility"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "drivetrain-speed-compatibility",
+   "confidence": 0.8,
+   "reason": "Chainring speed compatibility."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "APPLICATION",
+   "predicted": [
+    "compatible-bike-type"
+   ],
+   "gold": [
+    "compatible-bike-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon",
+    "inconsistent_values"
+   ],
+   "concept": "compatible-bike-type",
+   "confidence": 0.75,
+   "reason": "Bike type."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "FLUID",
+   "predicted": [
+    "hydraulic-fluid-type"
+   ],
+   "gold": [
+    "hydraulic-fluid-type"
+   ],
+   "alternatives": [
+    [
+     "brake-fluid-base"
+    ]
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "hydraulic-fluid-type",
+   "confidence": 0.7,
+   "reason": "Lever brake fluid."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "BOX SIZE LXWXH",
+   "predicted": [
+    "depth",
+    "height",
+    "width"
+   ],
+   "gold": [
+    "depth",
+    "height",
+    "width"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "merged",
+    "jargon"
+   ],
+   "concept": "dims",
+   "confidence": 0.8,
+   "reason": "LxWxH dimensions."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "FIT",
+   "predicted": [
+    "target-gender"
+   ],
+   "gold": [
+    "target-gender"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "target-gender",
+   "confidence": 0.88,
+   "reason": "Gender fit."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "AXLE MATERIAL",
+   "predicted": [
+    "pedal-spindle-material"
+   ],
+   "gold": [
+    "pedal-spindle-material"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "pedal-spindle-material",
+   "confidence": 0.88,
+   "reason": "Pedal axle material."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "PEDAL STYLE",
+   "predicted": [
+    "bicycle-pedal-type"
+   ],
+   "gold": [
+    "bicycle-pedal-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon",
+    "inconsistent_values"
+   ],
+   "concept": "bicycle-pedal-type",
+   "confidence": 0.92,
+   "reason": "Pedal type."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "TOOL-FREE REACH",
+   "predicted": [
+    "reach-adjustment-type"
+   ],
+   "gold": [
+    "reach-adjustment-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "reach-adjustment-type",
+   "confidence": 0.88,
+   "reason": "Reach adjustment."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "WEIGHT",
+   "predicted": [
+    "weight"
+   ],
+   "gold": [
+    "weight"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "split"
+   ],
+   "concept": "weight_split",
+   "confidence": 0.93,
+   "reason": "Weight value."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "UOM",
+   "predicted": [
+    "weight"
+   ],
+   "gold": [
+    "weight"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "split",
+    "jargon"
+   ],
+   "concept": "weight_split",
+   "confidence": 0.8,
+   "reason": "Weight unit."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "DESC LINE 1",
+   "predicted": [
+    "description"
+   ],
+   "gold": [
+    "description"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "desc_split",
+   "confidence": 0.9,
+   "reason": "Description part 1."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "DESC LINE 2",
+   "predicted": [
+    "description"
+   ],
+   "gold": [
+    "description"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "desc_split",
+   "confidence": 0.88,
+   "reason": "Description part 2."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "IMAGE URL",
+   "predicted": [
+    "image"
+   ],
+   "gold": [
+    "image"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "image",
+   "confidence": 0.95,
+   "reason": "Image link."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "TAGS",
+   "predicted": [
+    "keywords"
+   ],
+   "gold": [
+    "keywords"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "keywords",
+   "confidence": 0.92,
+   "reason": "Keyword tags."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "PRODUCT URL",
+   "predicted": [
+    "url"
+   ],
+   "gold": [
+    "url"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "url",
+   "confidence": 0.95,
+   "reason": "Product page."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "VAT RATE",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "no_target"
+   ],
+   "concept": "vat",
+   "confidence": 0.95,
+   "reason": "Tax rate, internal."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "INTERNAL BIN LOC",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "bin",
+   "confidence": 0.97,
+   "reason": "Bin location."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "BUYER REF",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "buyer",
+   "confidence": 0.97,
+   "reason": "Buyer initials."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "CTN QTY",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "carton_qty",
+   "confidence": 0.95,
+   "reason": "Carton quantity."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "EOL",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [
+    [
+     "availability"
+    ]
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "jargon",
+    "no_target"
+   ],
+   "concept": "discontinued",
+   "confidence": 0.85,
+   "reason": "Internal lifecycle flag."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "VENDOR NO",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "supplier_id",
+   "confidence": 0.9,
+   "reason": "Internal vendor code."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "HS CODE",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "hs_code",
+   "confidence": 0.9,
+   "reason": "Customs code."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "UPD DATE",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "updated",
+   "confidence": 0.95,
+   "reason": "Update date."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "QTY/PK",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "pack_qty",
+   "confidence": 0.8,
+   "reason": "Pack quantity."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "PROMO Y/N",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "promo",
+   "confidence": 0.9,
+   "reason": "Internal promo flag."
+  },
+  {
+   "feed": "s07-grisedale",
+   "column": "COMMENTS",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "no_target"
+   ],
+   "concept": "notes",
+   "confidence": 0.95,
+   "reason": "Internal note."
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "sku",
+   "predicted": [
+    "sku"
+   ],
+   "gold": [
+    "sku"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "sku",
+   "confidence": 0.97,
+   "reason": "Supplier's own product code"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "product_title",
+   "predicted": [
+    "name"
+   ],
+   "gold": [
+    "name"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "name",
+   "confidence": 0.96,
+   "reason": "Product title"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "dept_category",
+   "predicted": [
+    "category"
+   ],
+   "gold": [
+    "category"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "category",
+   "confidence": 0.94,
+   "reason": "Category hierarchy"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "mfr_part_no",
+   "predicted": [
+    "mpn"
+   ],
+   "gold": [
+    "mpn"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "mpn",
+   "confidence": 0.96,
+   "reason": "Manufacturer part number"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "make",
+   "predicted": [
+    "brand"
+   ],
+   "gold": [
+    "brand"
+   ],
+   "alternatives": [
+    [
+     "manufacturer"
+    ]
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "brand",
+   "confidence": 0.9,
+   "reason": "Brand name"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "mdl",
+   "predicted": [
+    "model"
+   ],
+   "gold": [
+    "model"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "model",
+   "confidence": 0.93,
+   "reason": "Model name"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "gtin",
+   "predicted": [
+    "gtin"
+   ],
+   "gold": [
+    "gtin"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "gtin",
+   "confidence": 0.97,
+   "reason": "GTIN barcode"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "manufactured_by",
+   "predicted": [
+    "manufacturer"
+   ],
+   "gold": [
+    "manufacturer"
+   ],
+   "alternatives": [
+    [
+     "brand"
+    ]
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "manufacturer",
+   "confidence": 0.9,
+   "reason": "Manufacturer company"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "cost_ex_vat",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "trade",
+   "confidence": 0.93,
+   "reason": "Cost price, internal"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "qty_avail",
+   "predicted": [
+    "inventoryLevel"
+   ],
+   "gold": [
+    "inventoryLevel"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "inventoryLevel",
+   "confidence": 0.9,
+   "reason": "Stock quantity"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "currency",
+   "predicted": [
+    "priceCurrency"
+   ],
+   "gold": [
+    "priceCurrency"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "priceCurrency",
+   "confidence": 0.93,
+   "reason": "Price currency"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "gp_pct",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "unit_in_name",
+    "no_target"
+   ],
+   "concept": "margin",
+   "confidence": 0.95,
+   "reason": "Margin, internal"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "rrp_inc_vat",
+   "predicted": [
+    "price"
+   ],
+   "gold": [
+    "price"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "near_duplicate"
+   ],
+   "concept": "price_pair",
+   "confidence": 0.92,
+   "reason": "Consumer price inc VAT"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "rrp_ex_vat",
+   "predicted": [],
+   "gold": [
+    "price"
+   ],
+   "alternatives": [
+    []
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "near_duplicate"
+   ],
+   "concept": "price_pair",
+   "confidence": 0.85,
+   "reason": "Price ex VAT not used"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "cond",
+   "predicted": [
+    "itemCondition"
+   ],
+   "gold": [
+    "itemCondition"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "itemCondition",
+   "confidence": 0.93,
+   "reason": "Item condition"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "coo",
+   "predicted": [
+    "countryOfOrigin"
+   ],
+   "gold": [
+    "countryOfOrigin"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "countryOfOrigin",
+   "confidence": 0.94,
+   "reason": "Country of origin"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "finish",
+   "predicted": [
+    "chain-coating-finish"
+   ],
+   "gold": [
+    "chain-coating-finish"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "chain-coating-finish",
+   "confidence": 0.85,
+   "reason": "Chain coating values"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "lead_time_days",
+   "predicted": [
+    "deliveryLeadTime"
+   ],
+   "gold": [
+    "deliveryLeadTime"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "unit_in_name"
+   ],
+   "concept": "deliveryLeadTime",
+   "confidence": 0.88,
+   "reason": "Lead time"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "tpi",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "tpi",
+   "confidence": 0.75,
+   "reason": "Tyre TPI has no target"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "size_and_colour",
+   "predicted": [
+    "color",
+    "size"
+   ],
+   "gold": [
+    "color",
+    "size"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "merged"
+   ],
+   "concept": "size_colour",
+   "confidence": 0.85,
+   "reason": "Combined size and colour"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "speeds",
+   "predicted": [
+    "cassette-speed-compatibility"
+   ],
+   "gold": [
+    "cassette-speed-compatibility"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "cassette-speed-compatibility",
+   "confidence": 0.65,
+   "reason": "Speed count for cassettes/chains"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "avail",
+   "predicted": [
+    "availability"
+   ],
+   "gold": [
+    "availability"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "availability",
+   "confidence": 0.85,
+   "reason": "Availability flag"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "p_p",
+   "predicted": [
+    "puncture-protection-technology"
+   ],
+   "gold": [
+    "puncture-protection-technology"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "puncture-protection-technology",
+   "confidence": 0.85,
+   "reason": "Puncture protection values"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "min_qty",
+   "predicted": [
+    "eligibleQuantity"
+   ],
+   "gold": [
+    "eligibleQuantity"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "eligibleQuantity",
+   "confidence": 0.7,
+   "reason": "Minimum order quantity"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "hub_interface",
+   "predicted": [
+    "rotor-mounting-interface"
+   ],
+   "gold": [
+    "rotor-mounting-interface"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "rotor-mounting-interface",
+   "confidence": 0.9,
+   "reason": "Rotor mount standard"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "e_bike_rating",
+   "predicted": [
+    "e-bike-speed-rating"
+   ],
+   "gold": [
+    "e-bike-speed-rating"
+   ],
+   "alternatives": [
+    [
+     "e-bike-certification-class"
+    ]
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "e-bike-speed-rating",
+   "confidence": 0.55,
+   "reason": "E-bike E25/E50 rating"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "brake_system",
+   "predicted": [
+    "bicycle-brake-type"
+   ],
+   "gold": [
+    "bicycle-brake-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "bicycle-brake-type",
+   "confidence": 0.8,
+   "reason": "Brake type"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "net_weight",
+   "predicted": [
+    "weight"
+   ],
+   "gold": [
+    "weight"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "split"
+   ],
+   "concept": "weight_split",
+   "confidence": 0.92,
+   "reason": "Weight value"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "weight_unit",
+   "predicted": [
+    "weight"
+   ],
+   "gold": [
+    "weight"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "split"
+   ],
+   "concept": "weight_split",
+   "confidence": 0.85,
+   "reason": "Weight unit"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "discipline",
+   "predicted": [
+    "cycling-style"
+   ],
+   "gold": [
+    "cycling-style"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "cycling-style",
+   "confidence": 0.88,
+   "reason": "Riding style"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "cogs",
+   "predicted": [],
+   "gold": [
+    "size"
+   ],
+   "alternatives": [
+    []
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "cassette_range",
+   "confidence": 0.6,
+   "reason": "Cassette range, no specific target"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "folding_wire",
+   "predicted": [],
+   "gold": [
+    "tire-bead-type"
+   ],
+   "alternatives": [],
+   "correct": false,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "tire-bead-type",
+   "confidence": 0.0,
+   "reason": "missing from the reply"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "size_in",
+   "predicted": [],
+   "gold": [
+    "size"
+   ],
+   "alternatives": [],
+   "correct": false,
+   "partial": false,
+   "mess": [
+    "unit_in_name"
+   ],
+   "concept": "tyre_size",
+   "confidence": 0.45,
+   "reason": "Tyre size duplicate of size column"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "links",
+   "predicted": [],
+   "gold": [
+    "size"
+   ],
+   "alternatives": [
+    []
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "chain_links",
+   "confidence": 0.7,
+   "reason": "Chain link count, no target"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "rotor_size",
+   "predicted": [],
+   "gold": [
+    "size"
+   ],
+   "alternatives": [],
+   "correct": false,
+   "partial": false,
+   "mess": [],
+   "concept": "rotor_diameter",
+   "confidence": 0.55,
+   "reason": "Rotor diameter, covered by size column"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "connector",
+   "predicted": [
+    "chain-connection-type"
+   ],
+   "gold": [
+    "chain-connection-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon",
+    "inconsistent_values"
+   ],
+   "concept": "chain-connection-type",
+   "confidence": 0.9,
+   "reason": "Chain closure method"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "construction",
+   "predicted": [
+    "rotor-construction-type"
+   ],
+   "gold": [
+    "rotor-construction-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon"
+   ],
+   "concept": "rotor-construction-type",
+   "confidence": 0.88,
+   "reason": "Rotor build style"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "pad_compat",
+   "predicted": [
+    "compatible-brake-pad"
+   ],
+   "gold": [
+    "compatible-brake-pad"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "compatible-brake-pad",
+   "confidence": 0.9,
+   "reason": "Approved pad compounds"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "max_pressure_psi",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "unit_in_name",
+    "no_target"
+   ],
+   "concept": "max_psi",
+   "confidence": 0.75,
+   "reason": "No pressure target"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "tread",
+   "predicted": [
+    "tread-pattern-type"
+   ],
+   "gold": [
+    "tread-pattern-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "tread-pattern-type",
+   "confidence": 0.9,
+   "reason": "Tread pattern"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "bike_type",
+   "predicted": [
+    "compatible-bike-type"
+   ],
+   "gold": [
+    "compatible-bike-type"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "inconsistent_values"
+   ],
+   "concept": "compatible-bike-type",
+   "confidence": 0.88,
+   "reason": "Compatible bike type"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "box_size_lxwxh",
+   "predicted": [
+    "depth",
+    "height",
+    "width"
+   ],
+   "gold": [
+    "depth",
+    "height",
+    "width"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "merged",
+    "jargon"
+   ],
+   "concept": "dims",
+   "confidence": 0.8,
+   "reason": "LxWxH dimensions"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "desc_line_1",
+   "predicted": [
+    "description"
+   ],
+   "gold": [
+    "description"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "desc_split",
+   "confidence": 0.9,
+   "reason": "Description part 1"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "desc_line_2",
+   "predicted": [
+    "description"
+   ],
+   "gold": [
+    "description"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "split"
+   ],
+   "concept": "desc_split",
+   "confidence": 0.88,
+   "reason": "Description part 2"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "url",
+   "predicted": [
+    "url"
+   ],
+   "gold": [
+    "url"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "url",
+   "confidence": 0.95,
+   "reason": "Product URL"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "img_1",
+   "predicted": [
+    "image"
+   ],
+   "gold": [
+    "image"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation"
+   ],
+   "concept": "image",
+   "confidence": 0.95,
+   "reason": "Image URL"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "tags",
+   "predicted": [
+    "keywords"
+   ],
+   "gold": [
+    "keywords"
+   ],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [],
+   "concept": "keywords",
+   "confidence": 0.9,
+   "reason": "Tags"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "commodity_code",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "no_target"
+   ],
+   "concept": "hs_code",
+   "confidence": 0.9,
+   "reason": "Customs code, internal"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "vendor_no",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "supplier_id",
+   "confidence": 0.9,
+   "reason": "Supplier vendor id"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "on_offer",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "promo",
+   "confidence": 0.8,
+   "reason": "Promo flag, no target"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "ctn_qty",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "carton_qty",
+   "confidence": 0.93,
+   "reason": "Carton quantity"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "int_notes",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "notes",
+   "confidence": 0.95,
+   "reason": "Internal notes"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "vat_code",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "jargon",
+    "no_target"
+   ],
+   "concept": "vat",
+   "confidence": 0.95,
+   "reason": "Tax rate"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "discontinued",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [
+    [
+     "availability"
+    ]
+   ],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "no_target"
+   ],
+   "concept": "discontinued",
+   "confidence": 0.75,
+   "reason": "Internal status flag"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "internal_bin_loc",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "bin",
+   "confidence": 0.97,
+   "reason": "Bin location"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "upd_date",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "updated",
+   "confidence": 0.95,
+   "reason": "Update date"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "buyer",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "no_target"
+   ],
+   "concept": "buyer",
+   "confidence": 0.96,
+   "reason": "Buyer initials"
+  },
+  {
+   "feed": "s08-hartcliffe",
+   "column": "qty_pk",
+   "predicted": [],
+   "gold": [],
+   "alternatives": [],
+   "correct": true,
+   "partial": false,
+   "mess": [
+    "abbreviation",
+    "no_target"
+   ],
+   "concept": "pack_qty",
+   "confidence": 0.8,
+   "reason": "Pack quantity"
+  }
+ ]
+}

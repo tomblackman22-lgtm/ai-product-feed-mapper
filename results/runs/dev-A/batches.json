@@ -1,0 +1,35 @@
+{
+ "batches": [
+  {
+   "id": "msgbatch_019JPRShuF7XKo236Qqmwapq",
+   "keys": [
+    "s01-alder-r1",
+    "s02-brennick-r1",
+    "s03-coldharbour-r1",
+    "s04-dunmore-r1",
+    "s05-elsworth-r1",
+    "s06-farrowlane-r1",
+    "s07-grisedale-r1",
+    "s08-hartcliffe-r1",
+    "s01-alder-r2",
+    "s02-brennick-r2",
+    "s03-coldharbour-r2",
+    "s04-dunmore-r2",
+    "s05-elsworth-r2",
+    "s06-farrowlane-r2",
+    "s07-grisedale-r2",
+    "s08-hartcliffe-r2",
+    "s01-alder-r3",
+    "s02-brennick-r3",
+    "s03-coldharbour-r3",
+    "s04-dunmore-r3",
+    "s05-elsworth-r3",
+    "s06-farrowlane-r3",
+    "s07-grisedale-r3",
+    "s08-hartcliffe-r3"
+   ],
+   "collected": true,
+   "failed": []
+  }
+ ]
+}
