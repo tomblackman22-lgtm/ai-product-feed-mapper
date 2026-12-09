@@ -1,4 +1,4 @@
-"""Command line: `feedmapper preflight | generate | schema | evaluate | estimate | trial | run | report`."""
+"""Command line: `feedmapper preflight | generate | schema | evaluate | estimate | trial | run | publish | report`."""
 
 from __future__ import annotations
 
@@ -33,6 +33,8 @@ def main(argv: list[str] | None = None) -> int:
     rn = sub.add_parser("run", help="PAID: every development feed three times in one batch; resumable")
     rn.add_argument("variant", choices=["A", "B", "C"])
     rn.add_argument("--no-wait", action="store_true", help="submit or check the batch, then exit")
+    pb = sub.add_parser("publish", help="write the Shopify, WooCommerce and Google files and the review queue (free)")
+    pb.add_argument("--decisions", help="a person's review decisions (default data/review/decisions.csv)")
     sub.add_parser("report", help="regenerate every figure in the documents from results/")
     a = p.parse_args(argv)
     if a.cmd == "enrich":
@@ -56,6 +58,21 @@ def main(argv: list[str] | None = None) -> int:
         for path in build():
             print(f"wrote {path.relative_to(ROOT).as_posix()}")
         return 0
+    if a.cmd == "publish":
+        from feedmapper.config import load_settings
+        from feedmapper.publish import DECISIONS, OUT_DIR, publish
+
+        r = publish(load_settings(), decisions=Path(a.decisions) if a.decisions else DECISIONS)
+        for f in r["formats"].values():
+            print(f"  {f['file']:<30} {f['rows']} products, {len(f['problems'])} problems")
+            for row, col, msg in f["problems"][:10]:
+                print(f"    row {row} {col}: {msg}")
+        pub, cov, q = r["published"], r["coverage"], r["queue"]
+        print(
+            f"published {cov['k']}/{cov['n']} wanted values; {pub['k']}/{pub['n']} right; "
+            f"{q['rows']} for review in {OUT_DIR.name}/review-queue.csv; {r['decisions_applied']} decisions applied"
+        )
+        return 1 if any(f["problems"] for f in r["formats"].values()) else 0
     if a.cmd == "report":
         from feedmapper.report import write_all
 

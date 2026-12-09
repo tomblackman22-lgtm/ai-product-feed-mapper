@@ -31,7 +31,7 @@ def test_same_seed_gives_identical_files_and_committed_files_are_fresh(tmp_path)
     write_world(tmp_path / "a", seed=SEED)
     write_world(tmp_path / "b", seed=SEED)
     a = files(tmp_path / "a")
-    assert a == files(tmp_path / "b") and len(a) == 3
+    assert a == files(tmp_path / "b") and len(a) == 4
     assert a == files(ENRICH_DIR), "data/enrich is stale: run `feedmapper world` and commit"
 
 

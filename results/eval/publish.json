@@ -1,0 +1,63 @@
+{
+ "source": {
+  "run": "enrich-run-K",
+  "repeat": 1,
+  "threshold": 0.75
+ },
+ "decisions_applied": 0,
+ "formats": {
+  "shopify": {
+   "file": "shopify-products.csv",
+   "rows": 40,
+   "problems": []
+  },
+  "woocommerce": {
+   "file": "woocommerce-products.csv",
+   "rows": 40,
+   "problems": []
+  },
+  "google": {
+   "file": "google-merchant-products.tsv",
+   "rows": 40,
+   "problems": []
+  }
+ },
+ "products": 40,
+ "wanted": 416,
+ "published": {
+  "k": 355,
+  "n": 355,
+  "rate": 1.0,
+  "wilson95": [
+   0.9893,
+   1.0
+  ]
+ },
+ "coverage": {
+  "k": 355,
+  "n": 416,
+  "rate": 0.8534,
+  "wilson95": [
+   0.8161,
+   0.8841
+  ]
+ },
+ "queue": {
+  "rows": 61,
+  "reasons": {
+   "confidence below 0.75": 48,
+   "no value found": 13
+  }
+ },
+ "queue_proposed_right": 43,
+ "category": {
+  "k": 40,
+  "n": 40,
+  "rate": 1.0,
+  "wilson95": [
+   0.9124,
+   1.0
+  ]
+ },
+ "wrong": []
+}

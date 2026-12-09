@@ -194,3 +194,25 @@ run on Opus at about £46 (D27). Enrichment therefore runs on Haiku 5.5, the che
 (D28): about £0.10 for the research trial and £1.14 for a full research run (40 products × 3). The
 10-product trial measures the real cost before any full run. If the runs would take total spend past
 £15, I stop and ask.
+
+## 14. Phase 6: platform outputs and review queue (acceptance tests)
+
+Input: the variant K enrichment (run 1 of 3, D31) plus a synthetic supplier offers file (price, stock,
+SKU) written by `feedmapper world`. No model calls; nothing paid.
+
+- **P1 Valid files.** `feedmapper publish` writes a Shopify product CSV, a WooCommerce product CSV
+  and a Google Merchant product feed for all 40 products. Each passes its own validator with no
+  errors. The validators encode the rules read from each platform's documentation (D32).
+- **P2 Validators catch faults.** For every rule, a test feeds a broken row and the validator flags
+  it.
+- **P3 Only checked values go out.** A value is published only if the agent gave it with confidence
+  at or above the review threshold, and it is readable and allowed (a real unit, a valid barcode, a
+  value the taxonomy lists). Everything else goes to the review queue, with the reason. No value is
+  both published and queued.
+- **P4 A person's decisions are applied.** Accept, reject or replace in a decisions file changes the
+  next publish, and a test proves each one.
+- **P5 Measured end to end.** Against the synthetic truth: the share of published values that are
+  right, the share of wanted values published, the queue size and the category match rate. All
+  reported through auto blocks (rule E7).
+- **P6 Repeatable and offline.** Two publishes give byte-identical files; tests make no network or
+  API calls.

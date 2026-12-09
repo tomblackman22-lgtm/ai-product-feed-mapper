@@ -189,7 +189,7 @@ def build_world(seed: int = SEED, n: int = PRODUCTS, labels: dict[str, str] | No
     r = Random(seed)
     cats = list(CATEGORIES)
     pages: list[Page] = []
-    records, truth_records = [], {}
+    records, truth_records, offers = [], {}, []
     page_owner: dict[str, dict] = {}
 
     def add(page: Page) -> None:
@@ -233,6 +233,8 @@ def build_world(seed: int = SEED, n: int = PRODUCTS, labels: dict[str, str] | No
         if status["mpn"] == "missing" and r.random() < 0.5:
             fields["mpn"], status["mpn"] = truth["mpn"], "correct"
         records.append({"id": key, "given": given, "fields": fields, "wanted": list(truth)})
+        # The supplier's commercial details: not researched, so kept apart from the record.
+        offers.append({"id": key, "sku": p.sku, "price_gbp": f"{p.rrp:.2f}", "stock": p.stock})
         truth_records[key] = {
             "category": p.cat,
             "values": truth,
@@ -243,7 +245,12 @@ def build_world(seed: int = SEED, n: int = PRODUCTS, labels: dict[str, str] | No
             "decoy_values": decoy_values if decoy_key else {},
         }
     pages.sort(key=lambda pg: pg.id)
-    return {"pages": pages, "records": records, "truth": {"records": truth_records, "pages": page_owner}}
+    return {
+        "pages": pages,
+        "records": records,
+        "offers": offers,
+        "truth": {"records": truth_records, "pages": page_owner},
+    }
 
 
 def write_world(out: Path = ENRICH_DIR, seed: int = SEED) -> list[Path]:
@@ -263,6 +270,7 @@ def write_world(out: Path = ENRICH_DIR, seed: int = SEED) -> list[Path]:
             [{"id": p.id, "url": p.url, "title": p.title, "text": p.text} for p in w["pages"]]
         ),
         out / "records.jsonl": jsonl(w["records"]),
+        out / "offers.jsonl": jsonl(w["offers"]),
         out / "truth" / "truth.json": json.dumps(
             {"notice": NOTICE, "synthetic": True, "seed": seed, **w["truth"]}, indent=1, ensure_ascii=False
         )
