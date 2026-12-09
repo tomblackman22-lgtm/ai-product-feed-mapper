@@ -16,7 +16,12 @@ SRC = Path(feedmapper.__file__).parent
 
 
 def files(d):
-    return {p.relative_to(d).as_posix(): p.read_bytes() for p in sorted(d.rglob("*")) if p.is_file()}
+    """Every generated file under d (the hand-written README is not generated)."""
+    return {
+        p.relative_to(d).as_posix(): p.read_bytes()
+        for p in sorted(d.rglob("*"))
+        if p.is_file() and p.name != "README.md"
+    }
 
 
 # --------------------------------------------------------------------------- the world
