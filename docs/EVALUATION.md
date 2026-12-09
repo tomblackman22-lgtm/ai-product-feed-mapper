@@ -172,7 +172,7 @@ No reply was cut off, and none had missing, duplicated or invalid entries.
   column. "Vendor part number" is still a genuinely ambiguous header, and it is watched in the full
   runs. The gold file is not changed after a run.
 
-**Confidence.** The three wrong answers had confidence 0.55–0.60. Twenty-two of the 27 right
+**Confidence.** The three wrong answers had confidence 0.55–0.60. Twenty-three of the 27 right
 answers had 0.85 or more. That is an early sign for H2, from far too few columns to rely on.
 
 **Decision: no change to the mapper before the full runs.** No failure pointed to a fault in the
