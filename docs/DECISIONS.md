@@ -240,3 +240,38 @@ was built in Phase 3: `feedmapper report` renders every figure in `docs/EVALUATI
 results files, and tests fail on a stale block or on a percentage, decimal or sum of money written
 by hand outside one. Both tests were shown to fail on planted figures. The README joins the check
 when it is written.
+
+## Phase 4 (9 Dec 2026)
+
+**D23 The held-out layouts copy published export formats; the owner writes only the answers.** The
+brief has the owner write three layouts (rule E6). The owner has no supplier files of their own and
+may not use any from a real supplier or employer. The owner chose (9 Dec) to build the layouts from
+the column headers of three published formats instead:
+
+| Layout | Format | Header source (read 9 Dec 2026) | Products |
+|---|---|---|---|
+| h1-shopify | Shopify product CSV | help.shopify.com/en/manual/products/import-export/using-csv | saddles, pedals |
+| h2-woocommerce | WooCommerce product CSV | woocommerce.com/document/product-csv-importer-exporter | cassettes, chains, chainrings |
+| h3-google-merchant | Google Merchant Center product data | support.google.com/merchants/answer/7052112 | tyres, tubes, lights |
+
+eBay's bulk-listing template was considered, but its field list could not be read from a public page.
+The headers were written by people at those companies, not by the model being tested. Category
+columns follow each format's own mechanism: Shopify custom metafields, WooCommerce numbered
+attributes and `meta:` columns, Google's `product_detail`. Those names, and every value, were written
+by Claude Code and are synthetic (`feedmapper heldout`, seed 4). The owner writes every correct answer
+on the marking page, seeing only the column and the five samples the mapper sees, before any run.
+WooCommerce's guide writes the unit in its dimension headers as a placeholder; `(kg)` and `(cm)` were
+filled in.
+
+Two weaknesses are accepted and will be reported with the results. Published formats are tidier
+than most supplier spreadsheets, so accuracy may come out higher than on real files. The model may
+also have seen these formats in training. D20's expectation that the held-out layouts would be
+harder than the development ones no longer holds as written; the threshold stays at 0.75 regardless.
+
+**D24 The project switches to research and enrichment (owner, 9 Dec 2026).** The owner's notes on
+the held-out columns showed that most gaps need research rather than mapping. They chose to switch
+the project now instead of finishing the held-out test. The new plan is `docs/PLAN.md`, sections
+8–13, approved on 9 Dec with the live demo on real products included. Enrichment is measured
+against truth known by construction on a synthetic offline web, so no owner answer key is needed.
+The development mapping results stand, labelled as development figures only. The 41 held-out
+answers written before the switch are not used.

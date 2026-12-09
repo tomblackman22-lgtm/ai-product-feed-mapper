@@ -116,3 +116,79 @@ nothing has to be edited in a CSV.
 
 **Alternative:** a fixed chat template. It's quicker to set up but error-prone over 120 fields
 and gives no blind view.
+
+---
+
+# Revised plan: research and enrich, then map (approved by the owner, 9 Dec 2026, with the live demo)
+
+The owner decided on 9 Dec 2026 to switch the project from measuring column mapping to
+**research and enrichment**. New or changed product records are researched by an LLM, which fills
+missing attributes and corrects wrong ones, each with a source and a confidence. The enriched record
+is then mapped to several platforms' formats, and low-confidence values go to a person.
+
+## 8. What stays and what goes
+
+- **Stays:** the target schema, the development feeds, the baseline, `mapper-v1` and its development
+  results. Those results are reported as development figures only: the held-out mapping test was
+  not run, and the write-up says so.
+- **Goes:** the owner-written held-out answers, and H1 to H3 as held-out claims.
+- **Reused:** the three published export formats (Shopify, WooCommerce, Google Merchant) become
+  the output platforms.
+
+## 9. How results are checked without anyone writing answers
+
+The generator already knows every synthetic product's true attributes, so the answers exist by
+construction.
+
+1. **A synthetic web, offline.** For each product: a manufacturer page that is right, one to three
+   retailer pages that leave values out, word them differently or get some wrong, and decoy pages
+   for similar products with nearby part numbers. These are plain files in the repo.
+2. **Damaged input records.** Each record has some attributes removed and some made wrong (wrong
+   unit, wrong value, swapped fields), as supplier data often is.
+3. **The agent's tools:** `search(query)` over the synthetic web, and `fetch(page)`. The same two
+   tools can later be pointed at the real web.
+4. **Scores**, each with a 95% interval:
+   - share of missing values filled correctly;
+   - share of wrong values corrected;
+   - **harm:** correct values made wrong;
+   - **wrong product:** values taken from a decoy;
+   - share left blank for a person;
+   - whether each cited page really says the value;
+   - whether confidence is high only when right, which sets the review threshold.
+
+## 10. Hypotheses (to approve)
+
+- **E1:** above the review threshold, at least 95% of filled values are correct, and at least 80%
+  of missing values are filled.
+- **E2:** harm stays at or below 1%.
+- **E3:** with decoys present, values from the wrong product stay at or below 2%.
+- **E4:** research beats a no-research baseline (the same model guessing from the record alone)
+  by at least 20 points.
+
+## 11. Output to platforms
+
+The enriched record is written as a Shopify CSV, a WooCommerce CSV and a Google Merchant feed by
+plain code, not the model. Each output is checked against its format's rules.
+
+## 12. Real products (owner's call)
+
+The measured test uses the synthetic web only. Optionally, the same agent could also run live web
+search on a handful of real, publicly listed products as an unscored demonstration with sources.
+This would relax the rule "nothing from any real supplier", so it is built only if the owner says
+yes.
+
+## 13. Phases and cost
+
+| Phase | Work | Paid? |
+|---|---|---|
+| 4 | Synthetic web, damaged records, scoring, tests | No |
+| 5 | Agent trial on 10 products, then 3 runs each with and without research | Yes |
+| 6 | Platform outputs and review queue | No |
+| 7 | Demo page | No |
+| 8 | Docs | No |
+| 9 | Pre-publication check (owner), HANDBACK.md | No |
+
+**Cost.** Each product takes several model turns, so runs cost more than mapping did. A rough
+estimate on Opus 5.5 with caching, for 30 products × 3 repeats, is £6–11. With £12.82 left under the
+cap, the 10-product trial measures the real cost before any full run. If the runs would take total
+spend past £15, I stop and ask; the fallbacks are fewer products, or Sonnet 5.5 at half the price.

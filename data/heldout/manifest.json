@@ -1,0 +1,51 @@
+{
+ "notice": "SYNTHETIC DATA. Every brand, product, code and price here is invented.",
+ "synthetic": true,
+ "seed": 4,
+ "suppliers": [
+  {
+   "slug": "h1-shopify",
+   "format": "Shopify product CSV",
+   "header_source": "https://help.shopify.com/en/manual/products/import-export/using-csv",
+   "categories": [
+    "saddles",
+    "pedals"
+   ],
+   "split": "heldout",
+   "rows": 16,
+   "columns": 45,
+   "feed": "feeds/h1-shopify.csv",
+   "gold": "gold/h1-shopify.json"
+  },
+  {
+   "slug": "h2-woocommerce",
+   "format": "WooCommerce product CSV",
+   "header_source": "https://woocommerce.com/document/product-csv-importer-exporter/",
+   "categories": [
+    "cassettes",
+    "chains",
+    "chainrings"
+   ],
+   "split": "heldout",
+   "rows": 18,
+   "columns": 46,
+   "feed": "feeds/h2-woocommerce.csv",
+   "gold": "gold/h2-woocommerce.json"
+  },
+  {
+   "slug": "h3-google-merchant",
+   "format": "Google Merchant Center product data",
+   "header_source": "https://support.google.com/merchants/answer/7052112",
+   "categories": [
+    "tyres",
+    "tubes",
+    "lights"
+   ],
+   "split": "heldout",
+   "rows": 18,
+   "columns": 41,
+   "feed": "feeds/h3-google-merchant.csv",
+   "gold": "gold/h3-google-merchant.json"
+  }
+ ]
+}

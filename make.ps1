@@ -14,6 +14,8 @@ switch ($Target) {
     "commits"   { Invoke-Step @("python", "scripts/check_commits.py") }
     "preflight" { Invoke-Step @("feedmapper", "preflight") }
     "feeds"     { Invoke-Step @("feedmapper", "generate") }
+    "heldout"   { Invoke-Step @("feedmapper", "heldout") }
+    "world"     { Invoke-Step @("feedmapper", "world") }
     "schema"    { Invoke-Step @("python", "scripts/build_target_schema.py") }
     "baseline"  { Invoke-Step @("feedmapper", "evaluate", "baseline") }
     "estimate"  { Invoke-Step @("feedmapper", "estimate") }
@@ -21,5 +23,5 @@ switch ($Target) {
     "run"       { Invoke-Step @("feedmapper", "run", $Variant) }
     "report"    { Invoke-Step @("feedmapper", "report") }
     "check"     { foreach ($t in "lint", "test", "personal", "commits") { & $PSCommandPath $t; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE } } }
-    default     { Write-Error "Unknown target '$Target'. Use: check, lint, test, personal, commits, preflight, feeds, schema, baseline, estimate, trial <A|B|C>, run <A|B|C>, report"; exit 2 }
+    default     { Write-Error "Unknown target '$Target'. Use: check, lint, test, personal, commits, preflight, feeds, heldout, world, schema, baseline, estimate, trial <A|B|C>, run <A|B|C>, report"; exit 2 }
 }
