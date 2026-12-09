@@ -119,7 +119,7 @@ and gives no blind view.
 
 ---
 
-# Revised plan: research and enrich, then map (DRAFT, awaiting the owner's approval)
+# Revised plan: research and enrich, then map (approved by the owner, 9 Dec 2026, with the live demo)
 
 The owner decided on 9 Dec 2026 to switch the project from measuring column mapping to
 **research and enrichment**. New or changed product records are researched by an LLM, which fills

@@ -15,6 +15,7 @@ def main(argv: list[str] | None = None) -> int:
     g.add_argument("--seed", type=int, default=None, help="default: the committed development seed")
     g.add_argument("--out", type=Path, default=None, help="default: data/dev")
     sub.add_parser("heldout", help="write the three held-out feeds (no gold: the owner writes it)")
+    sub.add_parser("world", help="write the synthetic web, damaged records and truth for enrichment")
     sub.add_parser("schema", help="summarise the target schema")
     e = sub.add_parser("evaluate", help="score a mapper on the development feeds and write a results file")
     e.add_argument("mapper", choices=["baseline"])
@@ -26,6 +27,18 @@ def main(argv: list[str] | None = None) -> int:
     rn.add_argument("--no-wait", action="store_true", help="submit or check the batch, then exit")
     sub.add_parser("report", help="regenerate every figure in the documents from results/")
     a = p.parse_args(argv)
+    if a.cmd == "world":
+        from feedmapper.config import ROOT
+        from feedmapper.enrich.score import score_all
+        from feedmapper.enrich.world import write_world
+
+        for path in write_world():
+            print(f"wrote {path.relative_to(ROOT).as_posix()}")
+        _, s = score_all({})
+        o = s["outcomes"]
+        print(f"{s['fields']} fields: {s['fill']['n']} missing, {s['correction']['n']} wrong, {s['harm']['n']} correct")
+        print(f"missing values findable on the web: {s['fill_findable']['n']}; unchanged records score {o}")
+        return 0
     if a.cmd == "heldout":
         from feedmapper.config import ROOT
         from feedmapper.heldout import build

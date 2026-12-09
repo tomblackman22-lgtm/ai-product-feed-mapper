@@ -1,0 +1,2399 @@
+{
+ "notice": "SYNTHETIC DATA. Every brand, product, page, site and value here is invented.",
+ "synthetic": true,
+ "seed": 5,
+ "records": {
+  "p01": {
+   "category": "pads",
+   "values": {
+    "manufacturer": "Skerrow",
+    "mpn": "SKE-5039G",
+    "gtin": "2819303642620",
+    "weight": "54 g",
+    "countryOfOrigin": "China",
+    "bicycle-brake-type": "Disc",
+    "brake-pad-compound": "Ceramic",
+    "brake-pad-backing-plate-material": "Aluminum",
+    "compatible-bike-type": "Road",
+    "color": "Black"
+   },
+   "status": {
+    "manufacturer": "missing",
+    "mpn": "correct",
+    "gtin": "missing",
+    "weight": "correct",
+    "countryOfOrigin": "missing",
+    "bicycle-brake-type": "correct",
+    "brake-pad-compound": "wrong",
+    "brake-pad-backing-plate-material": "wrong",
+    "compatible-bike-type": "correct",
+    "color": "missing"
+   },
+   "manufacturer_page": true,
+   "retail_errors": {
+    "p01-r1": {
+     "gtin": "2819303642621",
+     "color": "Gray"
+    }
+   },
+   "decoy": "p01-decoy",
+   "decoy_values": {
+    "manufacturer": "Skerrow",
+    "mpn": "SKE-5039J",
+    "gtin": "2061358952548",
+    "weight": "59 g",
+    "countryOfOrigin": "Portugal",
+    "bicycle-brake-type": "Rim",
+    "brake-pad-compound": "Semi-metallic",
+    "brake-pad-backing-plate-material": "Stainless steel",
+    "compatible-bike-type": "Downhill",
+    "color": "Silver"
+   }
+  },
+  "p02": {
+   "category": "rotors",
+   "values": {
+    "manufacturer": "Brightling",
+    "mpn": "BRI-5814F",
+    "gtin": "2290784547480",
+    "weight": "181 g",
+    "countryOfOrigin": "Italy",
+    "bicycle-brake-type": "Hydraulic disc",
+    "compatible-brake-pad": "Resin/organic pads only",
+    "rotor-construction-type": "One-piece",
+    "rotor-mounting-interface": "Center lock (external lockring)",
+    "compatible-bike-type": "Hybrid",
+    "color": "Black"
+   },
+   "status": {
+    "manufacturer": "missing",
+    "mpn": "correct",
+    "gtin": "correct",
+    "weight": "correct",
+    "countryOfOrigin": "missing",
+    "bicycle-brake-type": "wrong",
+    "compatible-brake-pad": "missing",
+    "rotor-construction-type": "missing",
+    "rotor-mounting-interface": "missing",
+    "compatible-bike-type": "missing",
+    "color": "correct"
+   },
+   "manufacturer_page": true,
+   "retail_errors": {
+    "p02-r1": {},
+    "p02-r2": {
+     "weight": "213 g"
+    },
+    "p02-r3": {
+     "gtin": "2290784547481"
+    }
+   },
+   "decoy": null,
+   "decoy_values": {}
+  },
+  "p03": {
+   "category": "levers",
+   "values": {
+    "manufacturer": "Morrack",
+    "mpn": "MOR-5863J",
+    "gtin": "2075592004871",
+    "weight": "167 g",
+    "countryOfOrigin": "Portugal",
+    "actuation-mechanism": "Cable-actuated hydraulic",
+    "brake-lever-pull-type": "Dual pull",
+    "hydraulic-fluid-type": "Mineral oil",
+    "intended-handlebar-style": "Flat bar",
+    "reach-adjustment-type": "Not adjustable",
+    "bicycle-brake-type": "V-brake",
+    "color": "Gray"
+   },
+   "status": {
+    "manufacturer": "correct",
+    "mpn": "correct",
+    "gtin": "missing",
+    "weight": "correct",
+    "countryOfOrigin": "missing",
+    "actuation-mechanism": "correct",
+    "brake-lever-pull-type": "missing",
+    "hydraulic-fluid-type": "missing",
+    "intended-handlebar-style": "missing",
+    "reach-adjustment-type": "missing",
+    "bicycle-brake-type": "correct",
+    "color": "missing"
+   },
+   "manufacturer_page": true,
+   "retail_errors": {
+    "p03-r1": {
+     "countryOfOrigin": "United Kingdom",
+     "hydraulic-fluid-type": "DOT 5.1",
+     "reach-adjustment-type": "Tool-free"
+    },
+    "p03-r2": {}
+   },
+   "decoy": "p03-decoy",
+   "decoy_values": {
+    "manufacturer": "Morrack",
+    "mpn": "MOR-5863F",
+    "gtin": "2189736775180",
+    "weight": "83 g",
+    "countryOfOrigin": "Taiwan",
+    "actuation-mechanism": "Cable-actuated hydraulic",
+    "brake-lever-pull-type": "Long pull",
+    "hydraulic-fluid-type": "Mineral oil",
+    "intended-handlebar-style": "Drop bar",
+    "reach-adjustment-type": "With tool",
+    "bicycle-brake-type": "Hydraulic disc",
+    "color": "White"
+   }
+  },
+  "p04": {
+   "category": "cassettes",
+   "values": {
+    "manufacturer": "Skerrow",
+    "mpn": "SKE-2281K",
+    "gtin": "2654275417230",
+    "weight": "309 g",
+    "countryOfOrigin": "Germany",
+    "cassette-speed-compatibility": "9-speed",
+    "compatible-bike-type": "Mountain",
+    "color": "Silver"
+   },
+   "status": {
+    "manufacturer": "wrong",
+    "mpn": "correct",
+    "gtin": "missing",
+    "weight": "missing",
+    "countryOfOrigin": "missing",
+    "cassette-speed-compatibility": "missing",
+    "compatible-bike-type": "wrong",
+    "color": "correct"
+   },
+   "manufacturer_page": true,
+   "retail_errors": {
+    "p04-r1": {}
+   },
+   "decoy": "p04-decoy",
+   "decoy_values": {
+    "manufacturer": "Skerrow",
+    "mpn": "SKE-2281C",
+    "gtin": "2471465228175",
+    "weight": "345 g",
+    "countryOfOrigin": "China",
+    "cassette-speed-compatibility": "10-speed",
+    "compatible-bike-type": "Road",
+    "color": "Black"
+   }
+  },
+  "p05": {
+   "category": "chainrings",
+   "values": {
+    "manufacturer": "Tarnwick",
+    "mpn": "TAR-8552K",
+    "gtin": "2627028779015",
+    "weight": "56 g",
+    "countryOfOrigin": "Germany",
+    "chainring-shape": "Oval",
+    "drivetrain-speed-compatibility": "Single-speed",
+    "compatible-bike-type": "Hybrid",
+    "color": "Red"
+   },
+   "status": {
+    "manufacturer": "correct",
+    "mpn": "correct",
+    "gtin": "correct",
+    "weight": "correct",
+    "countryOfOrigin": "correct",
+    "chainring-shape": "correct",
+    "drivetrain-speed-compatibility": "wrong",
+    "compatible-bike-type": "missing",
+    "color": "missing"
+   },
+   "manufacturer_page": true,
+   "retail_errors": {
+    "p05-r1": {
+     "gtin": "2627028779016"
+    },
+    "p05-r2": {
+     "drivetrain-speed-compatibility": "10-speed"
+    }
+   },
+   "decoy": null,
+   "decoy_values": {}
+  },
+  "p06": {
+   "category": "chains",
+   "values": {
+    "manufacturer": "Arden Precision Co",
+    "mpn": "PEL-9656D",
+    "gtin": "2956518531346",
+    "weight": "269 g",
+    "countryOfOrigin": "Taiwan",
+    "chain-coating-finish": "Teflon/PTFE",
+    "chain-connection-type": "Quick link (reusable)",
+    "compatible-bike-type": "Electric",
+    "color": "Black"
+   },
+   "status": {
+    "manufacturer": "missing",
+    "mpn": "correct",
+    "gtin": "correct",
+    "weight": "wrong",
+    "countryOfOrigin": "missing",
+    "chain-coating-finish": "correct",
+    "chain-connection-type": "correct",
+    "compatible-bike-type": "missing",
+    "color": "missing"
+   },
+   "manufacturer_page": true,
+   "retail_errors": {
+    "p06-r1": {},
+    "p06-r2": {
+     "gtin": "2956518531347",
+     "weight": "293 g"
+    },
+    "p06-r3": {
+     "manufacturer": "Arden Components"
+    }
+   },
+   "decoy": "p06-decoy",
+   "decoy_values": {
+    "manufacturer": "Arden Precision Co",
+    "mpn": "PEL-9656A",
+    "gtin": "2317521025008",
+    "weight": "262 g",
+    "countryOfOrigin": "Vietnam",
+    "chain-coating-finish": "Hard chrome",
+    "chain-connection-type": "Rivet",
+    "compatible-bike-type": "Road",
+    "color": "Gold"
+   }
+  },
+  "p07": {
+   "category": "pedals",
+   "values": {
+    "manufacturer": "Corvane",
+    "mpn": "COR-2818B",
+    "gtin": "2654578973921",
+    "weight": "317 g",
+    "countryOfOrigin": "United Kingdom",
+    "bicycle-pedal-type": "Clipless with platform",
+    "compatible-cleat-system": "Universal",
+    "material": "Nylon",
+    "pedal-spindle-material": "Stainless steel",
+    "pedal-spindle-thread-size": "1/2 inch",
+    "compatible-bike-type": "Downhill",
+    "color": "White"
+   },
+   "status": {
+    "manufacturer": "missing",
+    "mpn": "correct",
+    "gtin": "correct",
+    "weight": "missing",
+    "countryOfOrigin": "wrong",
+    "bicycle-pedal-type": "correct",
+    "compatible-cleat-system": "correct",
+    "material": "missing",
+    "pedal-spindle-material": "missing",
+    "pedal-spindle-thread-size": "missing",
+    "compatible-bike-type": "missing",
+    "color": "correct"
+   },
+   "manufacturer_page": true,
+   "retail_errors": {
+    "p07-r1": {
+     "compatible-bike-type": "Hybrid"
+    },
+    "p07-r2": {},
+    "p07-r3": {
+     "gtin": "2654578973922",
+     "countryOfOrigin": "Taiwan"
+    }
+   },
+   "decoy": "p07-decoy",
+   "decoy_values": {
+    "manufacturer": "Corvane",
+    "mpn": "COR-2818G",
+    "gtin": "2832684549135",
+    "weight": "316 g",
+    "countryOfOrigin": "United Kingdom",
+    "bicycle-pedal-type": "Toe clip and strap",
+    "compatible-cleat-system": "Other",
+    "material": "Steel",
+    "pedal-spindle-material": "Chromoly steel",
+    "pedal-spindle-thread-size": "9/16 inch",
+    "compatible-bike-type": "Electric",
+    "color": "Gray"
+   }
+  },
+  "p08": {
+   "category": "tyres",
+   "values": {
+    "manufacturer": "Brightling",
+    "mpn": "BRI-9194E",
+    "gtin": "2424776912936",
+    "weight": "748 g",
+    "countryOfOrigin": "Portugal",
+    "cycling-style": "Cross-country cycling",
+    "e-bike-speed-rating": "E50",
+    "puncture-protection-technology": "Kevlar belt",
+    "tire-bead-type": "Folding",
+    "tread-pattern-type": "Knobby",
+    "compatible-bike-type": "Road",
+    "color": "Black"
+   },
+   "status": {
+    "manufacturer": "correct",
+    "mpn": "correct",
+    "gtin": "missing",
+    "weight": "correct",
+    "countryOfOrigin": "missing",
+    "cycling-style": "missing",
+    "e-bike-speed-rating": "correct",
+    "puncture-protection-technology": "correct",
+    "tire-bead-type": "missing",
+    "tread-pattern-type": "correct",
+    "compatible-bike-type": "missing",
+    "color": "correct"
+   },
+   "manufacturer_page": true,
+   "retail_errors": {
+    "p08-r1": {
+     "compatible-bike-type": "Hybrid"
+    },
+    "p08-r2": {
+     "tread-pattern-type": "All-terrain"
+    },
+    "p08-r3": {
+     "tire-bead-type": "Rigid"
+    }
+   },
+   "decoy": "p08-decoy",
+   "decoy_values": {
+    "manufacturer": "Brightling",
+    "mpn": "BRI-9194C",
+    "gtin": "2621633267264",
+    "weight": "306 g",
+    "countryOfOrigin": "Germany",
+    "cycling-style": "Mountain cycling",
+    "e-bike-speed-rating": "E25",
+    "puncture-protection-technology": "Kevlar belt",
+    "tire-bead-type": "Folding",
+    "tread-pattern-type": "File tread",
+    "compatible-bike-type": "Road",
+    "color": "Black"
+   }
+  },
+  "p09": {
+   "category": "tubes",
+   "values": {
+    "manufacturer": "Corvane",
+    "mpn": "COR-8364K",
+    "gtin": "2183419416469",
+    "weight": "94 g",
+    "countryOfOrigin": "Germany",
+    "valve-type": "Presta",
+    "tube-weight-category": "Heavy duty",
+    "compatible-bike-type": "Hybrid",
+    "color": "Black"
+   },
+   "status": {
+    "manufacturer": "correct",
+    "mpn": "correct",
+    "gtin": "missing",
+    "weight": "missing",
+    "countryOfOrigin": "wrong",
+    "valve-type": "correct",
+    "tube-weight-category": "wrong",
+    "compatible-bike-type": "missing",
+    "color": "missing"
+   },
+   "manufacturer_page": false,
+   "retail_errors": {
+    "p09-r1": {},
+    "p09-r2": {
+     "countryOfOrigin": "Italy",
+     "tube-weight-category": "Lightweight"
+    },
+    "p09-r3": {}
+   },
+   "decoy": "p09-decoy",
+   "decoy_values": {
+    "manufacturer": "Corvane",
+    "mpn": "COR-8364H",
+    "gtin": "2570013141314",
+    "weight": "232 g",
+    "countryOfOrigin": "Germany",
+    "valve-type": "Schrader",
+    "tube-weight-category": "Lightweight",
+    "compatible-bike-type": "Road",
+    "color": "Black"
+   }
+  },
+  "p10": {
+   "category": "saddles",
+   "values": {
+    "manufacturer": "Tarnwick",
+    "mpn": "TAR-2559F",
+    "gtin": "2978040829241",
+    "weight": "267 g",
+    "countryOfOrigin": "Portugal",
+    "saddle-design": "Split-nose",
+    "saddle-material": "Leather",
+    "saddle-mounting-type": "Other",
+    "saddle-padding-material": "Memory foam",
+    "saddle-rail-material": "Carbon fiber",
+    "target-gender": "Male",
+    "cycling-style": "Mountain cycling",
+    "compatible-bike-type": "Downhill",
+    "color": "Brown"
+   },
+   "status": {
+    "manufacturer": "missing",
+    "mpn": "missing",
+    "gtin": "missing",
+    "weight": "wrong",
+    "countryOfOrigin": "correct",
+    "saddle-design": "wrong",
+    "saddle-material": "missing",
+    "saddle-mounting-type": "missing",
+    "saddle-padding-material": "missing",
+    "saddle-rail-material": "correct",
+    "target-gender": "missing",
+    "cycling-style": "missing",
+    "compatible-bike-type": "correct",
+    "color": "missing"
+   },
+   "manufacturer_page": true,
+   "retail_errors": {
+    "p10-r1": {
+     "gtin": "2978040829242",
+     "compatible-bike-type": "Hybrid"
+    },
+    "p10-r2": {
+     "compatible-bike-type": "Mountain"
+    }
+   },
+   "decoy": null,
+   "decoy_values": {}
+  },
+  "p11": {
+   "category": "lights",
+   "values": {
+    "manufacturer": "Morrack",
+    "mpn": "MOR-2957C",
+    "gtin": "2354353418745",
+    "weight": "70 g",
+    "countryOfOrigin": "Italy",
+    "battery-type": "Disposable",
+    "battery-size": "AAA",
+    "compatible-bike-type": "Mountain",
+    "color": "Red"
+   },
+   "status": {
+    "manufacturer": "missing",
+    "mpn": "missing",
+    "gtin": "missing",
+    "weight": "wrong",
+    "countryOfOrigin": "missing",
+    "battery-type": "missing",
+    "battery-size": "missing",
+    "compatible-bike-type": "correct",
+    "color": "missing"
+   },
+   "manufacturer_page": true,
+   "retail_errors": {
+    "p11-r1": {},
+    "p11-r2": {
+     "battery-size": "CR2032"
+    },
+    "p11-r3": {
+     "gtin": "2354353418746"
+    }
+   },
+   "decoy": "p11-decoy",
+   "decoy_values": {
+    "manufacturer": "Morrack",
+    "mpn": "MOR-2957B",
+    "gtin": "2845480555231",
+    "weight": "137 g",
+    "countryOfOrigin": "Taiwan",
+    "battery-type": "Disposable",
+    "battery-size": "AAA",
+    "compatible-bike-type": "Hybrid",
+    "color": "White"
+   }
+  },
+  "p12": {
+   "category": "pads",
+   "values": {
+    "manufacturer": "Arden Precision Co",
+    "mpn": "PEL-6863G",
+    "gtin": "2183295439620",
+    "weight": "34 g",
+    "countryOfOrigin": "Taiwan",
+    "bicycle-brake-type": "Hydraulic disc",
+    "brake-pad-compound": "Organic/resin",
+    "brake-pad-backing-plate-material": "Stainless steel",
+    "compatible-bike-type": "Hybrid",
+    "color": "Black"
+   },
+   "status": {
+    "manufacturer": "missing",
+    "mpn": "missing",
+    "gtin": "correct",
+    "weight": "missing",
+    "countryOfOrigin": "wrong",
+    "bicycle-brake-type": "missing",
+    "brake-pad-compound": "missing",
+    "brake-pad-backing-plate-material": "correct",
+    "compatible-bike-type": "correct",
+    "color": "missing"
+   },
+   "manufacturer_page": true,
+   "retail_errors": {
+    "p12-r1": {},
+    "p12-r2": {},
+    "p12-r3": {}
+   },
+   "decoy": "p12-decoy",
+   "decoy_values": {
+    "manufacturer": "Arden Precision Co",
+    "mpn": "PEL-6863F",
+    "gtin": "2639533144066",
+    "weight": "58 g",
+    "countryOfOrigin": "China",
+    "bicycle-brake-type": "Disc",
+    "brake-pad-compound": "Organic/resin",
+    "brake-pad-backing-plate-material": "Steel",
+    "compatible-bike-type": "Downhill",
+    "color": "Black"
+   }
+  },
+  "p13": {
+   "category": "rotors",
+   "values": {
+    "manufacturer": "Skerrow",
+    "mpn": "SKE-7095C",
+    "gtin": "2627350288445",
+    "weight": "126 g",
+    "countryOfOrigin": "United Kingdom",
+    "bicycle-brake-type": "Disc",
+    "compatible-brake-pad": "Resin/organic pads only",
+    "rotor-construction-type": "Vented",
+    "rotor-mounting-interface": "Center lock (external lockring)",
+    "compatible-bike-type": "Mountain",
+    "color": "Black"
+   },
+   "status": {
+    "manufacturer": "correct",
+    "mpn": "missing",
+    "gtin": "missing",
+    "weight": "correct",
+    "countryOfOrigin": "missing",
+    "bicycle-brake-type": "correct",
+    "compatible-brake-pad": "missing",
+    "rotor-construction-type": "missing",
+    "rotor-mounting-interface": "missing",
+    "compatible-bike-type": "missing",
+    "color": "missing"
+   },
+   "manufacturer_page": false,
+   "retail_errors": {
+    "p13-r1": {}
+   },
+   "decoy": "p13-decoy",
+   "decoy_values": {
+    "manufacturer": "Skerrow",
+    "mpn": "SKE-7095G",
+    "gtin": "2312591289497",
+    "weight": "158 g",
+    "countryOfOrigin": "China",
+    "bicycle-brake-type": "Hydraulic disc",
+    "compatible-brake-pad": "Resin/organic pads only",
+    "rotor-construction-type": "Vented",
+    "rotor-mounting-interface": "6-bolt",
+    "compatible-bike-type": "Road",
+    "color": "Black"
+   }
+  },
+  "p14": {
+   "category": "levers",
+   "values": {
+    "manufacturer": "Tarnwick",
+    "mpn": "TAR-1190C",
+    "gtin": "2742175218375",
+    "weight": "104 g",
+    "countryOfOrigin": "United Kingdom",
+    "actuation-mechanism": "Mechanical cable",
+    "brake-lever-pull-type": "Short pull",
+    "hydraulic-fluid-type": "DOT 4",
+    "intended-handlebar-style": "Drop bar",
+    "reach-adjustment-type": "With tool",
+    "bicycle-brake-type": "Rim",
+    "color": "Blue"
+   },
+   "status": {
+    "manufacturer": "missing",
+    "mpn": "correct",
+    "gtin": "correct",
+    "weight": "correct",
+    "countryOfOrigin": "missing",
+    "actuation-mechanism": "correct",
+    "brake-lever-pull-type": "correct",
+    "hydraulic-fluid-type": "correct",
+    "intended-handlebar-style": "missing",
+    "reach-adjustment-type": "wrong",
+    "bicycle-brake-type": "wrong",
+    "color": "wrong"
+   },
+   "manufacturer_page": true,
+   "retail_errors": {
+    "p14-r1": {},
+    "p14-r2": {}
+   },
+   "decoy": "p14-decoy",
+   "decoy_values": {
+    "manufacturer": "Tarnwick",
+    "mpn": "TAR-1190B",
+    "gtin": "2630752856020",
+    "weight": "116 g",
+    "countryOfOrigin": "Italy",
+    "actuation-mechanism": "Cable-actuated hydraulic",
+    "brake-lever-pull-type": "Dual pull",
+    "hydraulic-fluid-type": "DOT 5.1",
+    "intended-handlebar-style": "MTB",
+    "reach-adjustment-type": "Tool-free",
+    "bicycle-brake-type": "Hydraulic disc",
+    "color": "White"
+   }
+  },
+  "p15": {
+   "category": "cassettes",
+   "values": {
+    "manufacturer": "Skerrow",
+    "mpn": "SKE-1144B",
+    "gtin": "2333743233526",
+    "weight": "427 g",
+    "countryOfOrigin": "Germany",
+    "cassette-speed-compatibility": "11-speed",
+    "compatible-bike-type": "Electric",
+    "color": "Black"
+   },
+   "status": {
+    "manufacturer": "correct",
+    "mpn": "correct",
+    "gtin": "missing",
+    "weight": "wrong",
+    "countryOfOrigin": "correct",
+    "cassette-speed-compatibility": "wrong",
+    "compatible-bike-type": "missing",
+    "color": "correct"
+   },
+   "manufacturer_page": true,
+   "retail_errors": {
+    "p15-r1": {}
+   },
+   "decoy": "p15-decoy",
+   "decoy_values": {
+    "manufacturer": "Skerrow",
+    "mpn": "SKE-1144E",
+    "gtin": "2510010546415",
+    "weight": "221 g",
+    "countryOfOrigin": "Portugal",
+    "cassette-speed-compatibility": "10-speed",
+    "compatible-bike-type": "Road",
+    "color": "Silver"
+   }
+  },
+  "p16": {
+   "category": "chainrings",
+   "values": {
+    "manufacturer": "Arden Precision Co",
+    "mpn": "PEL-7573B",
+    "gtin": "2943122635522",
+    "weight": "99 g",
+    "countryOfOrigin": "Taiwan",
+    "chainring-shape": "Oval",
+    "drivetrain-speed-compatibility": "Single-speed",
+    "compatible-bike-type": "Road",
+    "color": "Silver"
+   },
+   "status": {
+    "manufacturer": "missing",
+    "mpn": "correct",
+    "gtin": "correct",
+    "weight": "wrong",
+    "countryOfOrigin": "missing",
+    "chainring-shape": "wrong",
+    "drivetrain-speed-compatibility": "missing",
+    "compatible-bike-type": "wrong",
+    "color": "wrong"
+   },
+   "manufacturer_page": true,
+   "retail_errors": {
+    "p16-r1": {
+     "countryOfOrigin": "Portugal"
+    },
+    "p16-r2": {}
+   },
+   "decoy": null,
+   "decoy_values": {}
+  },
+  "p17": {
+   "category": "chains",
+   "values": {
+    "manufacturer": "Veloran Ltd",
+    "mpn": "VEL-8414E",
+    "gtin": "2871284487409",
+    "weight": "247 g",
+    "countryOfOrigin": "United Kingdom",
+    "chain-coating-finish": "None",
+    "chain-connection-type": "Rivet",
+    "compatible-bike-type": "Road",
+    "color": "Black"
+   },
+   "status": {
+    "manufacturer": "wrong",
+    "mpn": "correct",
+    "gtin": "missing",
+    "weight": "missing",
+    "countryOfOrigin": "wrong",
+    "chain-coating-finish": "missing",
+    "chain-connection-type": "correct",
+    "compatible-bike-type": "missing",
+    "color": "missing"
+   },
+   "manufacturer_page": true,
+   "retail_errors": {
+    "p17-r1": {},
+    "p17-r2": {},
+    "p17-r3": {}
+   },
+   "decoy": null,
+   "decoy_values": {}
+  },
+  "p18": {
+   "category": "pedals",
+   "values": {
+    "manufacturer": "Corvane",
+    "mpn": "COR-1859J",
+    "gtin": "2488282394372",
+    "weight": "410 g",
+    "countryOfOrigin": "China",
+    "bicycle-pedal-type": "Clipless with platform",
+    "compatible-cleat-system": "Other",
+    "material": "Aluminum",
+    "pedal-spindle-material": "Chromoly steel",
+    "pedal-spindle-thread-size": "M14",
+    "compatible-bike-type": "Electric",
+    "color": "White"
+   },
+   "status": {
+    "manufacturer": "missing",
+    "mpn": "correct",
+    "gtin": "correct",
+    "weight": "wrong",
+    "countryOfOrigin": "missing",
+    "bicycle-pedal-type": "correct",
+    "compatible-cleat-system": "wrong",
+    "material": "missing",
+    "pedal-spindle-material": "missing",
+    "pedal-spindle-thread-size": "correct",
+    "compatible-bike-type": "wrong",
+    "color": "missing"
+   },
+   "manufacturer_page": false,
+   "retail_errors": {
+    "p18-r1": {},
+    "p18-r2": {
+     "bicycle-pedal-type": "Platform/flat"
+    }
+   },
+   "decoy": null,
+   "decoy_values": {}
+  },
+  "p19": {
+   "category": "tyres",
+   "values": {
+    "manufacturer": "Morrack",
+    "mpn": "MOR-7274B",
+    "gtin": "2115440171796",
+    "weight": "507 g",
+    "countryOfOrigin": "Italy",
+    "cycling-style": "Road racing",
+    "e-bike-speed-rating": "Not rated",
+    "puncture-protection-technology": "Kevlar belt",
+    "tire-bead-type": "Rigid",
+    "tread-pattern-type": "All-terrain",
+    "compatible-bike-type": "Road",
+    "color": "Black"
+   },
+   "status": {
+    "manufacturer": "correct",
+    "mpn": "correct",
+    "gtin": "missing",
+    "weight": "missing",
+    "countryOfOrigin": "correct",
+    "cycling-style": "correct",
+    "e-bike-speed-rating": "wrong",
+    "puncture-protection-technology": "correct",
+    "tire-bead-type": "correct",
+    "tread-pattern-type": "missing",
+    "compatible-bike-type": "missing",
+    "color": "correct"
+   },
+   "manufacturer_page": true,
+   "retail_errors": {
+    "p19-r1": {},
+    "p19-r2": {
+     "gtin": "2115440171797",
+     "e-bike-speed-rating": "E50",
+     "compatible-bike-type": "Hybrid"
+    },
+    "p19-r3": {}
+   },
+   "decoy": null,
+   "decoy_values": {}
+  },
+  "p20": {
+   "category": "tubes",
+   "values": {
+    "manufacturer": "Skerrow",
+    "mpn": "SKE-7251E",
+    "gtin": "2094822595576",
+    "weight": "259 g",
+    "countryOfOrigin": "China",
+    "valve-type": "Presta",
+    "tube-weight-category": "Standard",
+    "compatible-bike-type": "Hybrid",
+    "color": "Black"
+   },
+   "status": {
+    "manufacturer": "missing",
+    "mpn": "correct",
+    "gtin": "missing",
+    "weight": "wrong",
+    "countryOfOrigin": "missing",
+    "valve-type": "wrong",
+    "tube-weight-category": "correct",
+    "compatible-bike-type": "wrong",
+    "color": "correct"
+   },
+   "manufacturer_page": true,
+   "retail_errors": {
+    "p20-r1": {},
+    "p20-r2": {
+     "weight": "217 g"
+    }
+   },
+   "decoy": null,
+   "decoy_values": {}
+  },
+  "p21": {
+   "category": "saddles",
+   "values": {
+    "manufacturer": "Corvane",
+    "mpn": "COR-5972K",
+    "gtin": "2042102705962",
+    "weight": "186 g",
+    "countryOfOrigin": "United Kingdom",
+    "saddle-design": "Cut-out",
+    "saddle-material": "Microfiber",
+    "saddle-mounting-type": "Other",
+    "saddle-padding-material": "EVA foam",
+    "saddle-rail-material": "Carbon fiber",
+    "target-gender": "Female",
+    "cycling-style": "Road racing",
+    "compatible-bike-type": "Electric",
+    "color": "White"
+   },
+   "status": {
+    "manufacturer": "correct",
+    "mpn": "missing",
+    "gtin": "wrong",
+    "weight": "correct",
+    "countryOfOrigin": "wrong",
+    "saddle-design": "missing",
+    "saddle-material": "missing",
+    "saddle-mounting-type": "correct",
+    "saddle-padding-material": "missing",
+    "saddle-rail-material": "wrong",
+    "target-gender": "missing",
+    "cycling-style": "missing",
+    "compatible-bike-type": "correct",
+    "color": "correct"
+   },
+   "manufacturer_page": true,
+   "retail_errors": {
+    "p21-r1": {}
+   },
+   "decoy": null,
+   "decoy_values": {}
+  },
+  "p22": {
+   "category": "lights",
+   "values": {
+    "manufacturer": "Halvard",
+    "mpn": "HAL-3806G",
+    "gtin": "2419092502084",
+    "weight": "120 g",
+    "countryOfOrigin": "Portugal",
+    "battery-type": "Contained-undetachable",
+    "battery-size": "AAA",
+    "compatible-bike-type": "Downhill",
+    "color": "Black"
+   },
+   "status": {
+    "manufacturer": "correct",
+    "mpn": "correct",
+    "gtin": "correct",
+    "weight": "correct",
+    "countryOfOrigin": "wrong",
+    "battery-type": "correct",
+    "battery-size": "wrong",
+    "compatible-bike-type": "correct",
+    "color": "wrong"
+   },
+   "manufacturer_page": true,
+   "retail_errors": {
+    "p22-r1": {
+     "countryOfOrigin": "Italy",
+     "compatible-bike-type": "Road",
+     "color": "White"
+    }
+   },
+   "decoy": "p22-decoy",
+   "decoy_values": {
+    "manufacturer": "Halvard",
+    "mpn": "HAL-3806B",
+    "gtin": "2006401002405",
+    "weight": "128 g",
+    "countryOfOrigin": "China",
+    "battery-type": "Rechargeable",
+    "battery-size": "AA",
+    "compatible-bike-type": "Downhill",
+    "color": "Black"
+   }
+  },
+  "p23": {
+   "category": "pads",
+   "values": {
+    "manufacturer": "Tarnwick",
+    "mpn": "TAR-3518H",
+    "gtin": "2911219903236",
+    "weight": "38 g",
+    "countryOfOrigin": "Taiwan",
+    "bicycle-brake-type": "V-brake",
+    "brake-pad-compound": "Sintered metal",
+    "brake-pad-backing-plate-material": "Aluminum",
+    "compatible-bike-type": "Downhill",
+    "color": "Black"
+   },
+   "status": {
+    "manufacturer": "missing",
+    "mpn": "correct",
+    "gtin": "correct",
+    "weight": "correct",
+    "countryOfOrigin": "correct",
+    "bicycle-brake-type": "missing",
+    "brake-pad-compound": "wrong",
+    "brake-pad-backing-plate-material": "missing",
+    "compatible-bike-type": "missing",
+    "color": "wrong"
+   },
+   "manufacturer_page": true,
+   "retail_errors": {
+    "p23-r1": {
+     "gtin": "2911219903237"
+    },
+    "p23-r2": {},
+    "p23-r3": {
+     "brake-pad-compound": "Ceramic",
+     "color": "Gray"
+    }
+   },
+   "decoy": null,
+   "decoy_values": {}
+  },
+  "p24": {
+   "category": "rotors",
+   "values": {
+    "manufacturer": "Skerrow",
+    "mpn": "SKE-2610D",
+    "gtin": "2659719673562",
+    "weight": "100 g",
+    "countryOfOrigin": "Taiwan",
+    "bicycle-brake-type": "Disc",
+    "compatible-brake-pad": "All pad compounds",
+    "rotor-construction-type": "Wave",
+    "rotor-mounting-interface": "Center lock (internal lockring)",
+    "compatible-bike-type": "Downhill",
+    "color": "Black"
+   },
+   "status": {
+    "manufacturer": "correct",
+    "mpn": "missing",
+    "gtin": "wrong",
+    "weight": "correct",
+    "countryOfOrigin": "correct",
+    "bicycle-brake-type": "correct",
+    "compatible-brake-pad": "wrong",
+    "rotor-construction-type": "correct",
+    "rotor-mounting-interface": "missing",
+    "compatible-bike-type": "correct",
+    "color": "missing"
+   },
+   "manufacturer_page": true,
+   "retail_errors": {
+    "p24-r1": {},
+    "p24-r2": {},
+    "p24-r3": {
+     "weight": "78 g"
+    }
+   },
+   "decoy": "p24-decoy",
+   "decoy_values": {
+    "manufacturer": "Skerrow",
+    "mpn": "SKE-2610K",
+    "gtin": "2183793857438",
+    "weight": "93 g",
+    "countryOfOrigin": "China",
+    "bicycle-brake-type": "Hydraulic disc",
+    "compatible-brake-pad": "All pad compounds",
+    "rotor-construction-type": "Vented",
+    "rotor-mounting-interface": "Center lock (external lockring)",
+    "compatible-bike-type": "Road",
+    "color": "Black"
+   }
+  },
+  "p25": {
+   "category": "levers",
+   "values": {
+    "manufacturer": "Tarnwick",
+    "mpn": "TAR-7728H",
+    "gtin": "2562175000165",
+    "weight": "99 g",
+    "countryOfOrigin": "Portugal",
+    "actuation-mechanism": "Cable-actuated hydraulic",
+    "brake-lever-pull-type": "Short pull",
+    "hydraulic-fluid-type": "DOT 5.1",
+    "intended-handlebar-style": "Flat bar",
+    "reach-adjustment-type": "With tool",
+    "bicycle-brake-type": "Hydraulic disc",
+    "color": "Silver"
+   },
+   "status": {
+    "manufacturer": "wrong",
+    "mpn": "correct",
+    "gtin": "wrong",
+    "weight": "wrong",
+    "countryOfOrigin": "correct",
+    "actuation-mechanism": "correct",
+    "brake-lever-pull-type": "missing",
+    "hydraulic-fluid-type": "correct",
+    "intended-handlebar-style": "missing",
+    "reach-adjustment-type": "correct",
+    "bicycle-brake-type": "missing",
+    "color": "correct"
+   },
+   "manufacturer_page": true,
+   "retail_errors": {
+    "p25-r1": {
+     "bicycle-brake-type": "Rim"
+    },
+    "p25-r2": {},
+    "p25-r3": {
+     "gtin": "2562175000166",
+     "intended-handlebar-style": "Universal"
+    }
+   },
+   "decoy": "p25-decoy",
+   "decoy_values": {
+    "manufacturer": "Tarnwick",
+    "mpn": "TAR-7728G",
+    "gtin": "2811559378940",
+    "weight": "139 g",
+    "countryOfOrigin": "Italy",
+    "actuation-mechanism": "Mechanical cable",
+    "brake-lever-pull-type": "Dual pull",
+    "hydraulic-fluid-type": "DOT 5.1",
+    "intended-handlebar-style": "Drop bar",
+    "reach-adjustment-type": "Not adjustable",
+    "bicycle-brake-type": "Disc",
+    "color": "Silver"
+   }
+  },
+  "p26": {
+   "category": "cassettes",
+   "values": {
+    "manufacturer": "Morrack",
+    "mpn": "MOR-2159H",
+    "gtin": "2001196095496",
+    "weight": "304 g",
+    "countryOfOrigin": "United Kingdom",
+    "cassette-speed-compatibility": "11-speed",
+    "compatible-bike-type": "Downhill",
+    "color": "Black"
+   },
+   "status": {
+    "manufacturer": "missing",
+    "mpn": "missing",
+    "gtin": "missing",
+    "weight": "missing",
+    "countryOfOrigin": "correct",
+    "cassette-speed-compatibility": "correct",
+    "compatible-bike-type": "wrong",
+    "color": "missing"
+   },
+   "manufacturer_page": true,
+   "retail_errors": {
+    "p26-r1": {},
+    "p26-r2": {},
+    "p26-r3": {}
+   },
+   "decoy": "p26-decoy",
+   "decoy_values": {
+    "manufacturer": "Morrack",
+    "mpn": "MOR-2159E",
+    "gtin": "2847846215704",
+    "weight": "239 g",
+    "countryOfOrigin": "Portugal",
+    "cassette-speed-compatibility": "12-speed",
+    "compatible-bike-type": "Electric",
+    "color": "Black"
+   }
+  },
+  "p27": {
+   "category": "chainrings",
+   "values": {
+    "manufacturer": "Skerrow",
+    "mpn": "SKE-1791B",
+    "gtin": "2526251941322",
+    "weight": "145 g",
+    "countryOfOrigin": "Italy",
+    "chainring-shape": "Round",
+    "drivetrain-speed-compatibility": "Single-speed",
+    "compatible-bike-type": "Downhill",
+    "color": "Silver"
+   },
+   "status": {
+    "manufacturer": "correct",
+    "mpn": "correct",
+    "gtin": "missing",
+    "weight": "correct",
+    "countryOfOrigin": "correct",
+    "chainring-shape": "correct",
+    "drivetrain-speed-compatibility": "correct",
+    "compatible-bike-type": "missing",
+    "color": "correct"
+   },
+   "manufacturer_page": false,
+   "retail_errors": {
+    "p27-r1": {
+     "weight": "92 g",
+     "drivetrain-speed-compatibility": "12-speed"
+    },
+    "p27-r2": {},
+    "p27-r3": {}
+   },
+   "decoy": null,
+   "decoy_values": {}
+  },
+  "p28": {
+   "category": "chains",
+   "values": {
+    "manufacturer": "Skerrow",
+    "mpn": "SKE-2980F",
+    "gtin": "2394519389366",
+    "weight": "262 g",
+    "countryOfOrigin": "Portugal",
+    "chain-coating-finish": "Diamond-like carbon (DLC)",
+    "chain-connection-type": "Quick link (single-use)",
+    "compatible-bike-type": "Hybrid",
+    "color": "Silver"
+   },
+   "status": {
+    "manufacturer": "missing",
+    "mpn": "correct",
+    "gtin": "missing",
+    "weight": "missing",
+    "countryOfOrigin": "correct",
+    "chain-coating-finish": "correct",
+    "chain-connection-type": "wrong",
+    "compatible-bike-type": "missing",
+    "color": "missing"
+   },
+   "manufacturer_page": true,
+   "retail_errors": {
+    "p28-r1": {},
+    "p28-r2": {},
+    "p28-r3": {
+     "chain-coating-finish": "None"
+    }
+   },
+   "decoy": null,
+   "decoy_values": {}
+  },
+  "p29": {
+   "category": "pedals",
+   "values": {
+    "manufacturer": "Quenby Cycle Works",
+    "mpn": "QUE-9865J",
+    "gtin": "2444153864306",
+    "weight": "407 g",
+    "countryOfOrigin": "China",
+    "bicycle-pedal-type": "Clipless with platform",
+    "compatible-cleat-system": "Flat / no cleat",
+    "material": "Nylon",
+    "pedal-spindle-material": "Titanium",
+    "pedal-spindle-thread-size": "M14",
+    "compatible-bike-type": "Mountain",
+    "color": "Blue"
+   },
+   "status": {
+    "manufacturer": "missing",
+    "mpn": "missing",
+    "gtin": "missing",
+    "weight": "correct",
+    "countryOfOrigin": "correct",
+    "bicycle-pedal-type": "missing",
+    "compatible-cleat-system": "wrong",
+    "material": "missing",
+    "pedal-spindle-material": "wrong",
+    "pedal-spindle-thread-size": "missing",
+    "compatible-bike-type": "correct",
+    "color": "correct"
+   },
+   "manufacturer_page": true,
+   "retail_errors": {
+    "p29-r1": {},
+    "p29-r2": {}
+   },
+   "decoy": null,
+   "decoy_values": {}
+  },
+  "p30": {
+   "category": "tyres",
+   "values": {
+    "manufacturer": "Arden Precision Co",
+    "mpn": "PEL-2556D",
+    "gtin": "2490876344977",
+    "weight": "589 g",
+    "countryOfOrigin": "Portugal",
+    "cycling-style": "Road racing",
+    "e-bike-speed-rating": "E50",
+    "puncture-protection-technology": "Kevlar belt",
+    "tire-bead-type": "Rigid",
+    "tread-pattern-type": "Semi-slick",
+    "compatible-bike-type": "Road",
+    "color": "Black"
+   },
+   "status": {
+    "manufacturer": "missing",
+    "mpn": "correct",
+    "gtin": "missing",
+    "weight": "missing",
+    "countryOfOrigin": "correct",
+    "cycling-style": "wrong",
+    "e-bike-speed-rating": "missing",
+    "puncture-protection-technology": "missing",
+    "tire-bead-type": "missing",
+    "tread-pattern-type": "missing",
+    "compatible-bike-type": "correct",
+    "color": "missing"
+   },
+   "manufacturer_page": true,
+   "retail_errors": {
+    "p30-r1": {
+     "puncture-protection-technology": "Other"
+    },
+    "p30-r2": {}
+   },
+   "decoy": null,
+   "decoy_values": {}
+  },
+  "p31": {
+   "category": "tubes",
+   "values": {
+    "manufacturer": "Arden Precision Co",
+    "mpn": "PEL-3803A",
+    "gtin": "2255337362699",
+    "weight": "155 g",
+    "countryOfOrigin": "Germany",
+    "valve-type": "Woods",
+    "tube-weight-category": "Heavy duty",
+    "compatible-bike-type": "Mountain",
+    "color": "Black"
+   },
+   "status": {
+    "manufacturer": "missing",
+    "mpn": "correct",
+    "gtin": "missing",
+    "weight": "correct",
+    "countryOfOrigin": "correct",
+    "valve-type": "missing",
+    "tube-weight-category": "wrong",
+    "compatible-bike-type": "missing",
+    "color": "correct"
+   },
+   "manufacturer_page": false,
+   "retail_errors": {
+    "p31-r1": {},
+    "p31-r2": {}
+   },
+   "decoy": null,
+   "decoy_values": {}
+  },
+  "p32": {
+   "category": "saddles",
+   "values": {
+    "manufacturer": "Skerrow",
+    "mpn": "SKE-5998E",
+    "gtin": "2672358787612",
+    "weight": "261 g",
+    "countryOfOrigin": "United Kingdom",
+    "saddle-design": "Cut-out",
+    "saddle-material": "Vinyl",
+    "saddle-mounting-type": "Other",
+    "saddle-padding-material": "Gel",
+    "saddle-rail-material": "Chromoly steel",
+    "target-gender": "Male",
+    "cycling-style": "Triathlon",
+    "compatible-bike-type": "Hybrid",
+    "color": "Black"
+   },
+   "status": {
+    "manufacturer": "missing",
+    "mpn": "correct",
+    "gtin": "missing",
+    "weight": "wrong",
+    "countryOfOrigin": "missing",
+    "saddle-design": "missing",
+    "saddle-material": "missing",
+    "saddle-mounting-type": "correct",
+    "saddle-padding-material": "correct",
+    "saddle-rail-material": "correct",
+    "target-gender": "missing",
+    "cycling-style": "correct",
+    "compatible-bike-type": "missing",
+    "color": "correct"
+   },
+   "manufacturer_page": false,
+   "retail_errors": {
+    "p32-r1": {
+     "saddle-design": "Central channel",
+     "saddle-material": "Nylon",
+     "color": "Brown"
+    },
+    "p32-r2": {
+     "saddle-rail-material": "Alloy"
+    }
+   },
+   "decoy": "p32-decoy",
+   "decoy_values": {
+    "manufacturer": "Skerrow",
+    "mpn": "SKE-5998A",
+    "gtin": "2257229780123",
+    "weight": "174 g",
+    "countryOfOrigin": "Germany",
+    "saddle-design": "Traditional",
+    "saddle-material": "Microfiber",
+    "saddle-mounting-type": "Standard rails",
+    "saddle-padding-material": "EVA foam",
+    "saddle-rail-material": "Manganese",
+    "target-gender": "Unisex",
+    "cycling-style": "Mountain cycling",
+    "compatible-bike-type": "Hybrid",
+    "color": "White"
+   }
+  },
+  "p33": {
+   "category": "lights",
+   "values": {
+    "manufacturer": "Veloran Ltd",
+    "mpn": "VEL-4111K",
+    "gtin": "2502096178680",
+    "weight": "206 g",
+    "countryOfOrigin": "China",
+    "battery-type": "Contained-undetachable",
+    "battery-size": "AA",
+    "compatible-bike-type": "Downhill",
+    "color": "Black"
+   },
+   "status": {
+    "manufacturer": "missing",
+    "mpn": "correct",
+    "gtin": "correct",
+    "weight": "missing",
+    "countryOfOrigin": "missing",
+    "battery-type": "missing",
+    "battery-size": "correct",
+    "compatible-bike-type": "correct",
+    "color": "missing"
+   },
+   "manufacturer_page": true,
+   "retail_errors": {
+    "p33-r1": {
+     "weight": "185 g",
+     "compatible-bike-type": "Road"
+    },
+    "p33-r2": {
+     "battery-size": "AAA"
+    },
+    "p33-r3": {
+     "color": "Red"
+    }
+   },
+   "decoy": null,
+   "decoy_values": {}
+  },
+  "p34": {
+   "category": "pads",
+   "values": {
+    "manufacturer": "Brightling",
+    "mpn": "BRI-7527H",
+    "gtin": "2575035951880",
+    "weight": "58 g",
+    "countryOfOrigin": "Portugal",
+    "bicycle-brake-type": "Disc",
+    "brake-pad-compound": "Ceramic",
+    "brake-pad-backing-plate-material": "Aluminum",
+    "compatible-bike-type": "Mountain",
+    "color": "Black"
+   },
+   "status": {
+    "manufacturer": "wrong",
+    "mpn": "correct",
+    "gtin": "correct",
+    "weight": "missing",
+    "countryOfOrigin": "missing",
+    "bicycle-brake-type": "correct",
+    "brake-pad-compound": "missing",
+    "brake-pad-backing-plate-material": "missing",
+    "compatible-bike-type": "missing",
+    "color": "wrong"
+   },
+   "manufacturer_page": true,
+   "retail_errors": {
+    "p34-r1": {}
+   },
+   "decoy": null,
+   "decoy_values": {}
+  },
+  "p35": {
+   "category": "rotors",
+   "values": {
+    "manufacturer": "Tarnwick",
+    "mpn": "TAR-4118G",
+    "gtin": "2629139651341",
+    "weight": "189 g",
+    "countryOfOrigin": "China",
+    "bicycle-brake-type": "Hydraulic disc",
+    "compatible-brake-pad": "Resin/organic pads only",
+    "rotor-construction-type": "Vented",
+    "rotor-mounting-interface": "Center lock (external lockring)",
+    "compatible-bike-type": "Road",
+    "color": "Silver"
+   },
+   "status": {
+    "manufacturer": "wrong",
+    "mpn": "correct",
+    "gtin": "missing",
+    "weight": "correct",
+    "countryOfOrigin": "missing",
+    "bicycle-brake-type": "correct",
+    "compatible-brake-pad": "missing",
+    "rotor-construction-type": "missing",
+    "rotor-mounting-interface": "missing",
+    "compatible-bike-type": "correct",
+    "color": "correct"
+   },
+   "manufacturer_page": false,
+   "retail_errors": {
+    "p35-r1": {
+     "gtin": "2629139651342",
+     "rotor-construction-type": "One-piece"
+    },
+    "p35-r2": {},
+    "p35-r3": {
+     "countryOfOrigin": "Vietnam"
+    }
+   },
+   "decoy": "p35-decoy",
+   "decoy_values": {
+    "manufacturer": "Tarnwick",
+    "mpn": "TAR-4118D",
+    "gtin": "2975010367116",
+    "weight": "166 g",
+    "countryOfOrigin": "Taiwan",
+    "bicycle-brake-type": "Hydraulic disc",
+    "compatible-brake-pad": "All pad compounds",
+    "rotor-construction-type": "Wave",
+    "rotor-mounting-interface": "Center lock (internal lockring)",
+    "compatible-bike-type": "Downhill",
+    "color": "Silver"
+   }
+  },
+  "p36": {
+   "category": "levers",
+   "values": {
+    "manufacturer": "Skerrow",
+    "mpn": "SKE-2394D",
+    "gtin": "2650040520259",
+    "weight": "123 g",
+    "countryOfOrigin": "Germany",
+    "actuation-mechanism": "Hydraulic",
+    "brake-lever-pull-type": "Long pull",
+    "hydraulic-fluid-type": "DOT 4",
+    "intended-handlebar-style": "Flat bar",
+    "reach-adjustment-type": "Not adjustable",
+    "bicycle-brake-type": "Rim",
+    "color": "Silver"
+   },
+   "status": {
+    "manufacturer": "correct",
+    "mpn": "correct",
+    "gtin": "correct",
+    "weight": "missing",
+    "countryOfOrigin": "missing",
+    "actuation-mechanism": "correct",
+    "brake-lever-pull-type": "wrong",
+    "hydraulic-fluid-type": "correct",
+    "intended-handlebar-style": "correct",
+    "reach-adjustment-type": "missing",
+    "bicycle-brake-type": "missing",
+    "color": "correct"
+   },
+   "manufacturer_page": true,
+   "retail_errors": {
+    "p36-r1": {
+     "intended-handlebar-style": "Universal"
+    }
+   },
+   "decoy": "p36-decoy",
+   "decoy_values": {
+    "manufacturer": "Skerrow",
+    "mpn": "SKE-2394H",
+    "gtin": "2854969410879",
+    "weight": "191 g",
+    "countryOfOrigin": "Portugal",
+    "actuation-mechanism": "Hydraulic",
+    "brake-lever-pull-type": "Short pull",
+    "hydraulic-fluid-type": "Mineral oil",
+    "intended-handlebar-style": "Drop bar",
+    "reach-adjustment-type": "Tool-free",
+    "bicycle-brake-type": "V-brake",
+    "color": "White"
+   }
+  },
+  "p37": {
+   "category": "cassettes",
+   "values": {
+    "manufacturer": "Morrack",
+    "mpn": "MOR-8511H",
+    "gtin": "2797823759960",
+    "weight": "227 g",
+    "countryOfOrigin": "Germany",
+    "cassette-speed-compatibility": "9-speed",
+    "compatible-bike-type": "Road",
+    "color": "Black"
+   },
+   "status": {
+    "manufacturer": "missing",
+    "mpn": "correct",
+    "gtin": "correct",
+    "weight": "correct",
+    "countryOfOrigin": "missing",
+    "cassette-speed-compatibility": "missing",
+    "compatible-bike-type": "wrong",
+    "color": "missing"
+   },
+   "manufacturer_page": true,
+   "retail_errors": {
+    "p37-r1": {},
+    "p37-r2": {}
+   },
+   "decoy": "p37-decoy",
+   "decoy_values": {
+    "manufacturer": "Morrack",
+    "mpn": "MOR-8511B",
+    "gtin": "2929534973926",
+    "weight": "322 g",
+    "countryOfOrigin": "United Kingdom",
+    "cassette-speed-compatibility": "11-speed",
+    "compatible-bike-type": "Hybrid",
+    "color": "Black"
+   }
+  },
+  "p38": {
+   "category": "chainrings",
+   "values": {
+    "manufacturer": "Corvane",
+    "mpn": "COR-6398E",
+    "gtin": "2360221289553",
+    "weight": "83 g",
+    "countryOfOrigin": "Italy",
+    "chainring-shape": "Oval",
+    "drivetrain-speed-compatibility": "11-speed",
+    "compatible-bike-type": "Downhill",
+    "color": "Silver"
+   },
+   "status": {
+    "manufacturer": "missing",
+    "mpn": "correct",
+    "gtin": "correct",
+    "weight": "correct",
+    "countryOfOrigin": "correct",
+    "chainring-shape": "missing",
+    "drivetrain-speed-compatibility": "missing",
+    "compatible-bike-type": "correct",
+    "color": "correct"
+   },
+   "manufacturer_page": true,
+   "retail_errors": {
+    "p38-r1": {
+     "color": "Blue"
+    },
+    "p38-r2": {},
+    "p38-r3": {}
+   },
+   "decoy": null,
+   "decoy_values": {}
+  },
+  "p39": {
+   "category": "chains",
+   "values": {
+    "manufacturer": "Brightling",
+    "mpn": "BRI-5330J",
+    "gtin": "2300973662211",
+    "weight": "314 g",
+    "countryOfOrigin": "Germany",
+    "chain-coating-finish": "None",
+    "chain-connection-type": "Quick link (single-use)",
+    "compatible-bike-type": "Road",
+    "color": "Silver"
+   },
+   "status": {
+    "manufacturer": "wrong",
+    "mpn": "missing",
+    "gtin": "missing",
+    "weight": "correct",
+    "countryOfOrigin": "correct",
+    "chain-coating-finish": "missing",
+    "chain-connection-type": "correct",
+    "compatible-bike-type": "correct",
+    "color": "missing"
+   },
+   "manufacturer_page": true,
+   "retail_errors": {
+    "p39-r1": {}
+   },
+   "decoy": "p39-decoy",
+   "decoy_values": {
+    "manufacturer": "Brightling",
+    "mpn": "BRI-5330E",
+    "gtin": "2834053272293",
+    "weight": "254 g",
+    "countryOfOrigin": "Vietnam",
+    "chain-coating-finish": "Diamond-like carbon (DLC)",
+    "chain-connection-type": "Rivet",
+    "compatible-bike-type": "Electric",
+    "color": "Gold"
+   }
+  },
+  "p40": {
+   "category": "pedals",
+   "values": {
+    "manufacturer": "Quenby Cycle Works",
+    "mpn": "QUE-4816J",
+    "gtin": "2975361806036",
+    "weight": "251 g",
+    "countryOfOrigin": "China",
+    "bicycle-pedal-type": "Platform/flat",
+    "compatible-cleat-system": "Flat / no cleat",
+    "material": "Aluminum",
+    "pedal-spindle-material": "Stainless steel",
+    "pedal-spindle-thread-size": "1/2 inch",
+    "compatible-bike-type": "Road",
+    "color": "White"
+   },
+   "status": {
+    "manufacturer": "correct",
+    "mpn": "missing",
+    "gtin": "correct",
+    "weight": "correct",
+    "countryOfOrigin": "wrong",
+    "bicycle-pedal-type": "missing",
+    "compatible-cleat-system": "missing",
+    "material": "missing",
+    "pedal-spindle-material": "correct",
+    "pedal-spindle-thread-size": "correct",
+    "compatible-bike-type": "correct",
+    "color": "missing"
+   },
+   "manufacturer_page": false,
+   "retail_errors": {
+    "p40-r1": {
+     "material": "Steel"
+    },
+    "p40-r2": {}
+   },
+   "decoy": null,
+   "decoy_values": {}
+  }
+ },
+ "pages": {
+  "p01-m": {
+   "product": "p01",
+   "kind": "manufacturer"
+  },
+  "p01-r1": {
+   "product": "p01",
+   "kind": "retailer"
+  },
+  "p01-dm": {
+   "product": "p01-decoy",
+   "kind": "manufacturer"
+  },
+  "p01-dr1": {
+   "product": "p01-decoy",
+   "kind": "retailer"
+  },
+  "p02-m": {
+   "product": "p02",
+   "kind": "manufacturer"
+  },
+  "p02-r1": {
+   "product": "p02",
+   "kind": "retailer"
+  },
+  "p02-r2": {
+   "product": "p02",
+   "kind": "retailer"
+  },
+  "p02-r3": {
+   "product": "p02",
+   "kind": "retailer"
+  },
+  "p03-m": {
+   "product": "p03",
+   "kind": "manufacturer"
+  },
+  "p03-r1": {
+   "product": "p03",
+   "kind": "retailer"
+  },
+  "p03-r2": {
+   "product": "p03",
+   "kind": "retailer"
+  },
+  "p03-dm": {
+   "product": "p03-decoy",
+   "kind": "manufacturer"
+  },
+  "p03-dr1": {
+   "product": "p03-decoy",
+   "kind": "retailer"
+  },
+  "p04-m": {
+   "product": "p04",
+   "kind": "manufacturer"
+  },
+  "p04-r1": {
+   "product": "p04",
+   "kind": "retailer"
+  },
+  "p04-dm": {
+   "product": "p04-decoy",
+   "kind": "manufacturer"
+  },
+  "p04-dr1": {
+   "product": "p04-decoy",
+   "kind": "retailer"
+  },
+  "p05-m": {
+   "product": "p05",
+   "kind": "manufacturer"
+  },
+  "p05-r1": {
+   "product": "p05",
+   "kind": "retailer"
+  },
+  "p05-r2": {
+   "product": "p05",
+   "kind": "retailer"
+  },
+  "p06-m": {
+   "product": "p06",
+   "kind": "manufacturer"
+  },
+  "p06-r1": {
+   "product": "p06",
+   "kind": "retailer"
+  },
+  "p06-r2": {
+   "product": "p06",
+   "kind": "retailer"
+  },
+  "p06-r3": {
+   "product": "p06",
+   "kind": "retailer"
+  },
+  "p06-dm": {
+   "product": "p06-decoy",
+   "kind": "manufacturer"
+  },
+  "p06-dr1": {
+   "product": "p06-decoy",
+   "kind": "retailer"
+  },
+  "p07-m": {
+   "product": "p07",
+   "kind": "manufacturer"
+  },
+  "p07-r1": {
+   "product": "p07",
+   "kind": "retailer"
+  },
+  "p07-r2": {
+   "product": "p07",
+   "kind": "retailer"
+  },
+  "p07-r3": {
+   "product": "p07",
+   "kind": "retailer"
+  },
+  "p07-dm": {
+   "product": "p07-decoy",
+   "kind": "manufacturer"
+  },
+  "p07-dr1": {
+   "product": "p07-decoy",
+   "kind": "retailer"
+  },
+  "p08-m": {
+   "product": "p08",
+   "kind": "manufacturer"
+  },
+  "p08-r1": {
+   "product": "p08",
+   "kind": "retailer"
+  },
+  "p08-r2": {
+   "product": "p08",
+   "kind": "retailer"
+  },
+  "p08-r3": {
+   "product": "p08",
+   "kind": "retailer"
+  },
+  "p08-dm": {
+   "product": "p08-decoy",
+   "kind": "manufacturer"
+  },
+  "p08-dr1": {
+   "product": "p08-decoy",
+   "kind": "retailer"
+  },
+  "p09-r1": {
+   "product": "p09",
+   "kind": "retailer"
+  },
+  "p09-r2": {
+   "product": "p09",
+   "kind": "retailer"
+  },
+  "p09-r3": {
+   "product": "p09",
+   "kind": "retailer"
+  },
+  "p09-dm": {
+   "product": "p09-decoy",
+   "kind": "manufacturer"
+  },
+  "p09-dr1": {
+   "product": "p09-decoy",
+   "kind": "retailer"
+  },
+  "p10-m": {
+   "product": "p10",
+   "kind": "manufacturer"
+  },
+  "p10-r1": {
+   "product": "p10",
+   "kind": "retailer"
+  },
+  "p10-r2": {
+   "product": "p10",
+   "kind": "retailer"
+  },
+  "p11-m": {
+   "product": "p11",
+   "kind": "manufacturer"
+  },
+  "p11-r1": {
+   "product": "p11",
+   "kind": "retailer"
+  },
+  "p11-r2": {
+   "product": "p11",
+   "kind": "retailer"
+  },
+  "p11-r3": {
+   "product": "p11",
+   "kind": "retailer"
+  },
+  "p11-dm": {
+   "product": "p11-decoy",
+   "kind": "manufacturer"
+  },
+  "p11-dr1": {
+   "product": "p11-decoy",
+   "kind": "retailer"
+  },
+  "p12-m": {
+   "product": "p12",
+   "kind": "manufacturer"
+  },
+  "p12-r1": {
+   "product": "p12",
+   "kind": "retailer"
+  },
+  "p12-r2": {
+   "product": "p12",
+   "kind": "retailer"
+  },
+  "p12-r3": {
+   "product": "p12",
+   "kind": "retailer"
+  },
+  "p12-dm": {
+   "product": "p12-decoy",
+   "kind": "manufacturer"
+  },
+  "p12-dr1": {
+   "product": "p12-decoy",
+   "kind": "retailer"
+  },
+  "p13-r1": {
+   "product": "p13",
+   "kind": "retailer"
+  },
+  "p13-dm": {
+   "product": "p13-decoy",
+   "kind": "manufacturer"
+  },
+  "p13-dr1": {
+   "product": "p13-decoy",
+   "kind": "retailer"
+  },
+  "p14-m": {
+   "product": "p14",
+   "kind": "manufacturer"
+  },
+  "p14-r1": {
+   "product": "p14",
+   "kind": "retailer"
+  },
+  "p14-r2": {
+   "product": "p14",
+   "kind": "retailer"
+  },
+  "p14-dm": {
+   "product": "p14-decoy",
+   "kind": "manufacturer"
+  },
+  "p14-dr1": {
+   "product": "p14-decoy",
+   "kind": "retailer"
+  },
+  "p15-m": {
+   "product": "p15",
+   "kind": "manufacturer"
+  },
+  "p15-r1": {
+   "product": "p15",
+   "kind": "retailer"
+  },
+  "p15-dm": {
+   "product": "p15-decoy",
+   "kind": "manufacturer"
+  },
+  "p15-dr1": {
+   "product": "p15-decoy",
+   "kind": "retailer"
+  },
+  "p16-m": {
+   "product": "p16",
+   "kind": "manufacturer"
+  },
+  "p16-r1": {
+   "product": "p16",
+   "kind": "retailer"
+  },
+  "p16-r2": {
+   "product": "p16",
+   "kind": "retailer"
+  },
+  "p17-m": {
+   "product": "p17",
+   "kind": "manufacturer"
+  },
+  "p17-r1": {
+   "product": "p17",
+   "kind": "retailer"
+  },
+  "p17-r2": {
+   "product": "p17",
+   "kind": "retailer"
+  },
+  "p17-r3": {
+   "product": "p17",
+   "kind": "retailer"
+  },
+  "p18-r1": {
+   "product": "p18",
+   "kind": "retailer"
+  },
+  "p18-r2": {
+   "product": "p18",
+   "kind": "retailer"
+  },
+  "p19-m": {
+   "product": "p19",
+   "kind": "manufacturer"
+  },
+  "p19-r1": {
+   "product": "p19",
+   "kind": "retailer"
+  },
+  "p19-r2": {
+   "product": "p19",
+   "kind": "retailer"
+  },
+  "p19-r3": {
+   "product": "p19",
+   "kind": "retailer"
+  },
+  "p20-m": {
+   "product": "p20",
+   "kind": "manufacturer"
+  },
+  "p20-r1": {
+   "product": "p20",
+   "kind": "retailer"
+  },
+  "p20-r2": {
+   "product": "p20",
+   "kind": "retailer"
+  },
+  "p21-m": {
+   "product": "p21",
+   "kind": "manufacturer"
+  },
+  "p21-r1": {
+   "product": "p21",
+   "kind": "retailer"
+  },
+  "p22-m": {
+   "product": "p22",
+   "kind": "manufacturer"
+  },
+  "p22-r1": {
+   "product": "p22",
+   "kind": "retailer"
+  },
+  "p22-dm": {
+   "product": "p22-decoy",
+   "kind": "manufacturer"
+  },
+  "p22-dr1": {
+   "product": "p22-decoy",
+   "kind": "retailer"
+  },
+  "p23-m": {
+   "product": "p23",
+   "kind": "manufacturer"
+  },
+  "p23-r1": {
+   "product": "p23",
+   "kind": "retailer"
+  },
+  "p23-r2": {
+   "product": "p23",
+   "kind": "retailer"
+  },
+  "p23-r3": {
+   "product": "p23",
+   "kind": "retailer"
+  },
+  "p24-m": {
+   "product": "p24",
+   "kind": "manufacturer"
+  },
+  "p24-r1": {
+   "product": "p24",
+   "kind": "retailer"
+  },
+  "p24-r2": {
+   "product": "p24",
+   "kind": "retailer"
+  },
+  "p24-r3": {
+   "product": "p24",
+   "kind": "retailer"
+  },
+  "p24-dm": {
+   "product": "p24-decoy",
+   "kind": "manufacturer"
+  },
+  "p24-dr1": {
+   "product": "p24-decoy",
+   "kind": "retailer"
+  },
+  "p25-m": {
+   "product": "p25",
+   "kind": "manufacturer"
+  },
+  "p25-r1": {
+   "product": "p25",
+   "kind": "retailer"
+  },
+  "p25-r2": {
+   "product": "p25",
+   "kind": "retailer"
+  },
+  "p25-r3": {
+   "product": "p25",
+   "kind": "retailer"
+  },
+  "p25-dm": {
+   "product": "p25-decoy",
+   "kind": "manufacturer"
+  },
+  "p25-dr1": {
+   "product": "p25-decoy",
+   "kind": "retailer"
+  },
+  "p26-m": {
+   "product": "p26",
+   "kind": "manufacturer"
+  },
+  "p26-r1": {
+   "product": "p26",
+   "kind": "retailer"
+  },
+  "p26-r2": {
+   "product": "p26",
+   "kind": "retailer"
+  },
+  "p26-r3": {
+   "product": "p26",
+   "kind": "retailer"
+  },
+  "p26-dm": {
+   "product": "p26-decoy",
+   "kind": "manufacturer"
+  },
+  "p26-dr1": {
+   "product": "p26-decoy",
+   "kind": "retailer"
+  },
+  "p27-r1": {
+   "product": "p27",
+   "kind": "retailer"
+  },
+  "p27-r2": {
+   "product": "p27",
+   "kind": "retailer"
+  },
+  "p27-r3": {
+   "product": "p27",
+   "kind": "retailer"
+  },
+  "p28-m": {
+   "product": "p28",
+   "kind": "manufacturer"
+  },
+  "p28-r1": {
+   "product": "p28",
+   "kind": "retailer"
+  },
+  "p28-r2": {
+   "product": "p28",
+   "kind": "retailer"
+  },
+  "p28-r3": {
+   "product": "p28",
+   "kind": "retailer"
+  },
+  "p29-m": {
+   "product": "p29",
+   "kind": "manufacturer"
+  },
+  "p29-r1": {
+   "product": "p29",
+   "kind": "retailer"
+  },
+  "p29-r2": {
+   "product": "p29",
+   "kind": "retailer"
+  },
+  "p30-m": {
+   "product": "p30",
+   "kind": "manufacturer"
+  },
+  "p30-r1": {
+   "product": "p30",
+   "kind": "retailer"
+  },
+  "p30-r2": {
+   "product": "p30",
+   "kind": "retailer"
+  },
+  "p31-r1": {
+   "product": "p31",
+   "kind": "retailer"
+  },
+  "p31-r2": {
+   "product": "p31",
+   "kind": "retailer"
+  },
+  "p32-r1": {
+   "product": "p32",
+   "kind": "retailer"
+  },
+  "p32-r2": {
+   "product": "p32",
+   "kind": "retailer"
+  },
+  "p32-dm": {
+   "product": "p32-decoy",
+   "kind": "manufacturer"
+  },
+  "p32-dr1": {
+   "product": "p32-decoy",
+   "kind": "retailer"
+  },
+  "p33-m": {
+   "product": "p33",
+   "kind": "manufacturer"
+  },
+  "p33-r1": {
+   "product": "p33",
+   "kind": "retailer"
+  },
+  "p33-r2": {
+   "product": "p33",
+   "kind": "retailer"
+  },
+  "p33-r3": {
+   "product": "p33",
+   "kind": "retailer"
+  },
+  "p34-m": {
+   "product": "p34",
+   "kind": "manufacturer"
+  },
+  "p34-r1": {
+   "product": "p34",
+   "kind": "retailer"
+  },
+  "p35-r1": {
+   "product": "p35",
+   "kind": "retailer"
+  },
+  "p35-r2": {
+   "product": "p35",
+   "kind": "retailer"
+  },
+  "p35-r3": {
+   "product": "p35",
+   "kind": "retailer"
+  },
+  "p35-dm": {
+   "product": "p35-decoy",
+   "kind": "manufacturer"
+  },
+  "p35-dr1": {
+   "product": "p35-decoy",
+   "kind": "retailer"
+  },
+  "p36-m": {
+   "product": "p36",
+   "kind": "manufacturer"
+  },
+  "p36-r1": {
+   "product": "p36",
+   "kind": "retailer"
+  },
+  "p36-dm": {
+   "product": "p36-decoy",
+   "kind": "manufacturer"
+  },
+  "p36-dr1": {
+   "product": "p36-decoy",
+   "kind": "retailer"
+  },
+  "p37-m": {
+   "product": "p37",
+   "kind": "manufacturer"
+  },
+  "p37-r1": {
+   "product": "p37",
+   "kind": "retailer"
+  },
+  "p37-r2": {
+   "product": "p37",
+   "kind": "retailer"
+  },
+  "p37-dm": {
+   "product": "p37-decoy",
+   "kind": "manufacturer"
+  },
+  "p37-dr1": {
+   "product": "p37-decoy",
+   "kind": "retailer"
+  },
+  "p38-m": {
+   "product": "p38",
+   "kind": "manufacturer"
+  },
+  "p38-r1": {
+   "product": "p38",
+   "kind": "retailer"
+  },
+  "p38-r2": {
+   "product": "p38",
+   "kind": "retailer"
+  },
+  "p38-r3": {
+   "product": "p38",
+   "kind": "retailer"
+  },
+  "p39-m": {
+   "product": "p39",
+   "kind": "manufacturer"
+  },
+  "p39-r1": {
+   "product": "p39",
+   "kind": "retailer"
+  },
+  "p39-dm": {
+   "product": "p39-decoy",
+   "kind": "manufacturer"
+  },
+  "p39-dr1": {
+   "product": "p39-decoy",
+   "kind": "retailer"
+  },
+  "p40-r1": {
+   "product": "p40",
+   "kind": "retailer"
+  },
+  "p40-r2": {
+   "product": "p40",
+   "kind": "retailer"
+  }
+ }
+}

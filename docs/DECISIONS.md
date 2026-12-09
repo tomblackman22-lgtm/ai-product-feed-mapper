@@ -267,3 +267,11 @@ Two weaknesses are accepted and will be reported with the results. Published for
 than most supplier spreadsheets, so accuracy may come out higher than on real files. The model may
 also have seen these formats in training. D20's expectation that the held-out layouts would be
 harder than the development ones no longer holds as written; the threshold stays at 0.75 regardless.
+
+**D24 The project switches to research and enrichment (owner, 9 Dec 2026).** The owner's notes on
+the held-out columns showed that most gaps need research rather than mapping. They chose to switch
+the project now instead of finishing the held-out test. The new plan is `docs/PLAN.md`, sections
+8–13, approved on 9 Dec with the live demo on real products included. Enrichment is measured
+against truth known by construction on a synthetic offline web, so no owner answer key is needed.
+The development mapping results stand, labelled as development figures only. The 41 held-out
+answers written before the switch are not used.
