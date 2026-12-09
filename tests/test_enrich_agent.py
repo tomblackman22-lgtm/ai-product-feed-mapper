@@ -89,6 +89,13 @@ def test_submit_schema_is_strict_and_covers_every_wanted_field():
     assert t["strict"] and set(props["required"]) == set(rec["wanted"]) and props["additionalProperties"] is False
 
 
+def test_submit_schema_has_no_union_types_for_the_biggest_record():
+    # The API rejects strict schemas with more than 16 union-typed parameters (400 seen in the trial).
+    rec = max(RECORDS, key=lambda r: len(r["wanted"]))
+    text = json.dumps(submit_tool(rec))
+    assert len(rec["wanted"]) >= 9 and '"anyOf"' not in text and '"null"' not in text
+
+
 def test_agent_modules_import_nothing_that_knows_the_truth():
     for mod in ("agent.py", "tools.py"):
         tree = ast.parse((SRC / "enrich" / mod).read_text(encoding="utf-8"))

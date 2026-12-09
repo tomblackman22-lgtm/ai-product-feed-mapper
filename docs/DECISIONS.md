@@ -306,3 +306,10 @@ estimate gives about £0.10 for the research trial and about £1.14 for a full r
 keeps Opus 5.5, so the Phase 1–3 mapping results are unchanged. The results are reported as Haiku
 5.5 results: a weaker model may fill fewer fields or pick the decoy more often. That is part of
 what the runs measure, not a reason to change the targets in PLAN §10.
+
+**D29 The submit tool uses plain strings, with "" for unknown.** The first trial calls were
+rejected with a 400. Strict tool schemas may have at most 16 union-typed parameters, and
+`string | null` for each field's value and source gave a 10-field product 20. Records want up to 14
+fields. Value and source are now plain strings, and an empty string means "not established".
+`clean_answer` already turns blank strings into null, so scoring is unchanged. A test checks that
+the schema for the largest record has no union types.

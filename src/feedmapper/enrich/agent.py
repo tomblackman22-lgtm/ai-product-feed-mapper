@@ -33,10 +33,10 @@ the fields wanted. Details in the record may be missing, and some given details 
 {research}
 
 For every wanted field, give:
-- value: the value for this exact product, in the format shown below; or null when you cannot
-  establish it, so a person checks it.
+- value: the value for this exact product, in the format shown below; or an empty string "" when
+  you cannot establish it, so a person checks it.
 - confidence: your probability, from 0 to 1, that the value is exactly right.
-- source: the id of the page that states the value, or null if no page you read states it.
+- source: the id of the page that states the value, or "" if no page you read states it.
 
 Formats: weight in grams, as "182 g"; country of origin as the country's full English name; a field
 with listed allowed values takes one of them, spelt as listed.
@@ -52,7 +52,7 @@ record where it has them, but remember those can be wrong too."""
 
 NO_RESEARCH = """\
 You have no way to look anything up. Use only the record and what you already know. Do not invent
-values: return null for anything you cannot establish, and keep or correct given details only
+values: return "" for anything you cannot establish, and keep or correct given details only
 where you are confident."""
 
 
@@ -89,9 +89,11 @@ def submit_tool(record: dict) -> dict:
     entry = {
         "type": "object",
         "properties": {
-            "value": {"type": ["string", "null"]},
+            # Plain strings, "" for unknown: the API allows at most 16 union-typed parameters
+            # in strict schemas and a record can want 14 fields (D29).
+            "value": {"type": "string"},
             "confidence": {"type": "number"},
-            "source": {"type": ["string", "null"]},
+            "source": {"type": "string"},
         },
         "required": ["value", "confidence", "source"],
         "additionalProperties": False,
@@ -186,7 +188,7 @@ def _usage(u: Any) -> dict[str, int]:
 
 
 def clean_answer(record: dict, submitted: dict) -> dict:
-    """Keep only wanted fields; clamp confidence to 0..1; blank strings become null."""
+    """Keep only wanted fields; clamp confidence to 0..1; blank strings ("" means unknown) become null."""
     out = {}
     for f in record["wanted"]:
         a = submitted.get("fields", {}).get(f)
