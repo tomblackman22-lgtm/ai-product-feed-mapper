@@ -1,6 +1,6 @@
 """The evaluation harness: score a mapper's output against the gold mappings.
 
-Rules (docs/PLAN.md section 4, docs/EVALUATION.md):
+Rules (docs/DATA.md section 3, docs/EVALUATION.md):
 - An answer is correct when it equals the gold set or one of the alternatives fixed in the gold file.
 - Partial overlap with the gold set is counted separately and is never correct.
 - "No match" is scored like any other answer, and its precision and recall are reported as well.

@@ -66,7 +66,7 @@ byte-identical files, and a test fails if the committed files differ from the ge
 
 **Tuning and checking.** Suppliers 1–5 are used while the mapper is developed. Suppliers 6–8 are
 only used to check it, to catch over-fitting to the generator before the held-out test
-(docs/PLAN.md, section 5).
+(decision O1).
 
 ### How the generator works
 
@@ -102,7 +102,7 @@ have no mess at all.
 
 ## 3. What counts as correct
 
-These rules are from the approved plan (docs/PLAN.md, section 4).
+These rules are from the approved plan (decision O1).
 
 - **Gold is a set.** Each column's gold is a set of target fields, and an empty set means "no
   match". A merged column's gold is all its targets, e.g. `Dims LxWxH (mm)` maps to
@@ -134,8 +134,45 @@ These rules are from the approved plan (docs/PLAN.md, section 4).
 
 ## 4. Limits
 
-- The mess is designed. It covers the kinds in section 3 of the plan, as written by one person
+- The mess is designed. It covers the kinds in section 2, as written by one person
   (Claude Code), and real supplier files will contain mess it lacks. The owner's held-out layouts
   (Phase 4) exist to test that.
 - Values are generated per category, so a pad's "Brake Type" is drawn independently of its name.
   The mapper is judged on columns, not on whether each row makes physical sense.
+
+## 5. Enrichment: the synthetic web (Phases 4 to 7)
+
+`data/enrich/`, written by `uv run feedmapper world` (one seed; the same seed gives byte-identical
+files, and a test compares them with the committed copies). Everything in it is invented. The web's
+addresses use the reserved `.example` domain, which never resolves.
+
+- `records.jsonl`: 40 damaged supplier records, one per product. Each has the product's name, brand and
+  category (in a supplier's own wording), the details the record still has, and the fields wanted.
+  About half of each record's details were removed, and some were made wrong (a wrong value, a wrong
+  unit). The rest are kept as they were.
+- `web/pages.jsonl`: the synthetic web.
+  - Most products have a manufacturer page, which is right.
+  - Every product has one to three retailer pages, which word details differently, leave some out
+    and get some wrong.
+  - About half the products have a look-alike: a sibling with the same brand and model name and a part
+    number one character different, with its own manufacturer and retailer pages.
+- `offers.jsonl`: the supplier's price, stock and SKU for each product. They are kept apart from the
+  record because they are not researched; publishing needs them.
+- `truth/truth.json`: every product's true details, what was done to each field of its record, and which
+  pages belong to which product. Only the scoring code and the publish measurements read it.
+
+**How results are checked without anyone writing answers.** The truth is known because the generator
+made the damage. Each answer is scored field by field:
+- missing values filled correctly;
+- wrong values corrected;
+- harm, meaning correct values blanked or changed;
+- values taken from a look-alike;
+- values left blank for a person;
+- whether each cited page really states the value.
+
+Every rate gets a Wilson 95% interval and a range over three runs.
+
+**Real products (the live demo).** `config/live_products.yaml` lists five real, publicly listed cycling
+products, proposed by Claude and approved by the owner. `results/live/` holds what the agent found,
+with the source URL for each value. These are the only real-product data in the repository. They are
+unscored and labelled as real on the demo page (D24, D34).

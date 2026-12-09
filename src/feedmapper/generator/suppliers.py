@@ -10,7 +10,7 @@ class Supplier:
     slug: str
     name: str
     code: str
-    split: str  # "tune": used while developing the mapper; "check": only to check it (docs/PLAN.md 5.2)
+    split: str  # "tune": used while developing the mapper; "check": only to check it (docs/DATA.md section 2)
     categories: tuple[str, ...]
     rows: int
     field_range: tuple[int, int]  # the feed's column count is drawn from this range (within 40-70)
