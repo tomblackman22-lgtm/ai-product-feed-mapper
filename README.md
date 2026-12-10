@@ -222,3 +222,9 @@ hand. Every decision and its reason is in docs/DECISIONS.md; every charge is in 
 
 Documents: docs/EVALUATION.md (every result), docs/ARCHITECTURE.md, docs/DATA.md,
 docs/DECISIONS.md, docs/PLAYBOOK.md, docs/COSTS.md, docs/IDEAS.md.
+
+## Licence
+
+Code: MIT; see [LICENSE](LICENSE). The target schema (`data/schema/target_schema.json`) contains
+schema.org text and is shared under the same Creative Commons Attribution-ShareAlike licence as schema.org. Its Shopify taxonomy parts are also MIT. See
+[data/schema/LICENCES.md](data/schema/LICENCES.md).
