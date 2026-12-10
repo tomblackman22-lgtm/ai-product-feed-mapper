@@ -1,4 +1,4 @@
-"""A synthetic, offline web for measuring product enrichment (docs/PLAN.md, section 9).
+"""A synthetic, offline web for measuring product enrichment (docs/DATA.md, section 5).
 
 Every product, brand, page and site here is invented. The generator knows each product's true
 details, so the right answers exist by construction and nobody has to write an answer key.

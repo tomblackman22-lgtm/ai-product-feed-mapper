@@ -8,7 +8,7 @@ from feedmapper.report import DOCS, RENDERERS, outside_blocks, render
 FIGURE = re.compile(r"£\s?\d[\d.,]*|\d+(?:\.\d+)?\s?%|\b\d+\.\d+\b")
 # Figures that are rules or settings, not results: the Wilson interval level, the hypotheses'
 # targets, the baseline's threshold grid, and the frozen review threshold.
-ALLOWED = {"95%", "99%", "60%", "0.05", "0.30", "0.90", f"{load_settings().review_threshold:.2f}"}
+ALLOWED = {"95%", "99%", "60%", "80%", "1%", "2%", "0.05", "0.30", "0.90", f"{load_settings().review_threshold:.2f}"}
 
 
 def test_documents_match_a_fresh_render():

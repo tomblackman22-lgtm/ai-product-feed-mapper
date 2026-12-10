@@ -3,7 +3,7 @@
 A concept has one or more parts. Each part becomes one column. The gold mapping for a part is a set of
 target field ids (empty = no match), plus any alternative sets accepted in advance.
 
-Mess kinds (docs/PLAN.md section 3):
+Mess kinds (docs/DATA.md section 2):
 - Set on a header variant: abbreviation, unit_in_name, jargon.
 - Set by the concept's kind: merged, split, near_duplicate, no_target.
 - Set by the supplier: inconsistent_values, when it writes a column in mixed formats.

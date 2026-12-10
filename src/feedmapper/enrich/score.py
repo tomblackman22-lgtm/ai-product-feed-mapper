@@ -1,4 +1,4 @@
-"""Scoring enrichment against the truth known by construction (docs/PLAN.md, section 9).
+"""Scoring enrichment against the truth known by construction (docs/DATA.md, section 5).
 
 An agent's answer for one record is {"record": id, "fields": {field: {"value", "confidence", "source"}}}.
 A value of None means "leave this blank for a person". A field the agent does not mention keeps

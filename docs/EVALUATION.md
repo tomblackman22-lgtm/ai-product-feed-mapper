@@ -303,8 +303,8 @@ measured, and these cases are listed in docs/IDEAS.md for the next version of th
 
 Every wrong answer had low confidence, so in these runs a confidence threshold separates right
 from wrong almost perfectly. The model's errors are consistent rather than random, so agreement
-between the three runs is a much weaker signal than stated confidence (the extra analysis planned
-in docs/PLAN.md, section 5):
+between the three runs is a much weaker signal than stated confidence (the one extra analysis
+agreed in the plan, reusing the three runs):
 
 <!-- auto:dev-agreement -->
 | Variant | Columns where the three runs agree: correct in run 1 | Columns where they disagree: correct in run 1 | Run 1 errors flagged by disagreement | Run 1 errors flagged by confidence below 0.75 |
@@ -351,7 +351,7 @@ Development results for the frozen mapper, against the hypotheses:
 
 The project's scope changed after Phase 4 (decision D24): the model now researches each product
 and fills or corrects its record before mapping. The test is a synthetic offline web of 40 products
-(section 8 of docs/PLAN.md). Each product has a manufacturer page that is right, retailer pages that
+(docs/DATA.md, section 5). Each product has a manufacturer page that is right, retailer pages that
 leave details out or get them wrong, and for some products a look-alike with a part number one
 character different. Records were damaged on purpose, so the truth is known by construction. The
 agent runs on Claude Haiku (`claude-haiku-5-5`), the cheapest current model (decision D28), with two tools, `search` and
@@ -385,7 +385,14 @@ agent runs on Claude Haiku (`claude-haiku-5-5`), the cheapest current model (dec
 | Searches and page reads | 224 / 225 / 223 | 216 / 222 / 223 | 0 / 0 / 0 |
 <!-- /auto:enrich-headline -->
 
-Against the targets set before any run (docs/PLAN.md, section 10):
+Against the targets set before any run (owner-approved, 9 Dec 2026):
+
+- **E1:** above the review threshold, at least 95% of filled values are right, and at least 80% of
+  missing values are filled.
+- **E2:** harm (correct values damaged) stays at or below 1%.
+- **E3:** with look-alike products on the web, values taken from them stay at or below 2%.
+- **E4:** research beats the same model guessing from the record alone (variant N) by at least 20
+  points on missing values filled correctly.
 
 <!-- auto:enrich-hypotheses -->
 | Target | Test | Research (R), three runs | Research keeping unconfirmed values (K), three runs |

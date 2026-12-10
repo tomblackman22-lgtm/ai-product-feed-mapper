@@ -22,7 +22,7 @@ from pathlib import Path
 from feedmapper.config import ROOT, Settings, load_settings
 
 EVAL = ROOT / "results" / "eval"
-DOCS = (ROOT / "docs" / "EVALUATION.md",)
+DOCS = (ROOT / "docs" / "EVALUATION.md", ROOT / "README.md")
 BLOCK = re.compile(r"(<!-- auto:([a-z0-9-]+) -->\n)(.*?)(<!-- /auto:\2 -->)", re.S)
 VARIANTS = ("A", "B", "C")
 REPEATS = (1, 2, 3)
@@ -418,6 +418,78 @@ def publish_queue(s: Settings) -> str:
     return NL.join(rows)
 
 
+OUTCOME_WORDS = {
+    "lost": "correct value blanked",
+    "harmed": "correct value changed to a wrong one",
+    "filled_wrong": "gap filled with a wrong value",
+    "changed_wrong": "wrong value changed to another wrong one",
+    "kept_wrong": "wrong value kept",
+    "blanked": "wrong value blanked (not corrected)",
+}
+
+
+def _k_results() -> list[list]:
+    from feedmapper.enrich.score import score_all
+    from feedmapper.publish.prepare import load_answers
+
+    out = []
+    for r in REPEATS:
+        answers = {k: {"record": k, "fields": v} for k, v in load_answers("enrich-run-K", r).items()}
+        out.append(score_all(answers)[0])
+    return out
+
+
+def enrich_errors(s: Settings) -> str:
+    """Every value variant K got wrong in any full run, and whether it cleared the review threshold."""
+    names = {
+        json.loads(x)["id"]: json.loads(x)["given"]["name"]
+        for x in (ROOT / "data" / "enrich" / "records.jsonl").read_text(encoding="utf-8").splitlines()
+        if x
+    }
+    seen: dict[tuple[str, str, str], list[tuple[int, float | None]]] = defaultdict(list)
+    for r, results in zip(REPEATS, _k_results(), strict=True):
+        for x in results:
+            if x.outcome in OUTCOME_WORDS:
+                seen[(x.record, x.field, x.outcome)].append((r, x.confidence))
+    rows = [
+        "| Product | Field | What went wrong | Runs | Confidence | Would it be published? |",
+        "|---|---|---|---|---|---|",
+    ]
+    for (rec, f, o), xs in sorted(seen.items(), key=lambda kv: (-len(kv[1]), kv[0])):
+        confs = [c for _, c in xs if c is not None]
+        lo, hi = (min(confs), max(confs)) if confs else (None, None)
+        conf = "–" if lo is None else f"{lo:.2f}" if lo == hi else f"{lo:.2f}–{hi:.2f}"
+        pub = (
+            "yes"
+            if any(c is not None and c >= s.review_threshold for c in confs) and o not in {"lost", "blanked"}
+            else "no"
+        )
+        runs = " ".join(f"K{r}" for r, _ in xs)
+        rows.append(f"| {names[rec]} | `{f}` | {OUTCOME_WORDS[o]} | {runs} | {conf} | {pub} |")
+    return NL.join(rows)
+
+
+def enrich_blanks(s: Settings) -> str:
+    """Missing values variant K could not fill, by field, across the three full runs."""
+    counts: dict[str, list[int]] = defaultdict(lambda: [0, 0])
+    for results in _k_results():
+        for x in results:
+            if x.status == "missing":
+                counts[x.field][1] += 1
+                if x.outcome == "left_blank":
+                    counts[x.field][0] += 1
+    rows = ["| Field | Left blank / missing, three runs | Of those, the value was on a page |", "|---|---|---|"]
+    findable: dict[str, int] = defaultdict(int)
+    for results in _k_results():
+        for x in results:
+            if x.status == "missing" and x.outcome == "left_blank" and x.findable:
+                findable[x.field] += 1
+    for f, (k, n) in sorted(counts.items(), key=lambda kv: (-kv[1][0], kv[0])):
+        if k:
+            rows.append(f"| `{f}` | {k}/{n} | {findable[f]} |")
+    return NL.join(rows)
+
+
 def spend(s: Settings) -> str:
     es = costs(s)
     return (
@@ -448,6 +520,8 @@ RENDERERS: dict[str, Callable[[Settings], str]] = {
     "publish-formats": publish_formats,
     "publish-summary": publish_summary,
     "publish-queue": publish_queue,
+    "enrich-errors": enrich_errors,
+    "enrich-blanks": enrich_blanks,
     "spend": spend,
 }
 
