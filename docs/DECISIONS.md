@@ -362,3 +362,14 @@ checkable only if its source URL was among the pages the agent saw. Searches are
 fetches at six per product. Search fees (US$10 per 1,000) go in the cost ledger. Claude proposed the
 products in `config/live_products.yaml`. Nothing runs until the owner sets `approved: true`. The results
 are unscored, and the page labels them as real and sourced.
+
+**D35 Pre-publication checks (10 Dec 2026).** Both CI scans now cover the full history, not just
+the files as they stand:
+- **Secrets:** Gitleaks 8.30.1, run as the release binary (`gitleaks git`). This matches the
+  owner's other portfolio repos.
+- **Personal details:** `scripts/check_personal.py --history` reads every file version and every
+  commit message.
+
+The code is under the MIT licence, as in the owner's other portfolio repos.
+`data/schema/target_schema.json` keeps its own terms: CC BY-SA 3.0, with the Shopify parts also
+under MIT (`data/schema/LICENCES.md`).
